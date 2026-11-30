@@ -1749,6 +1749,10 @@ USFK Reg 1-44 (26 April 2021판, 사용자가 받은 PDF로 대조 2026-11-30) �
 - "The U.S. representative" 행에 현장 통칭 "(often called the “SOFA rep”)"를 병기했다 (사용자 지시). 이외 변경 없음.
 - 근거: Reg 1-44 "will provide assistance in the selection and employment of counsel", 허브 지침의 "Military attorneys are not licensed to appear before Korean courts".
 
+## 갱신 이력 — 2026-11-30 허브 표기 정렬 (공소청)
+- 허브 사무소 소개의 "prosecutors' office"를 사이트 표기 규칙(수사·기소 분리 체제, "prosecution office")에 맞춰 "prosecution office"로 고쳤다 (사용자 지시). 이외 변경 없음.
+- 같은 표현이 홈 히어로 사진 alt와 안성 페이지 사진 alt에 남아 있다 (이번 범위 밖, 보고만).
+
 ## 갱신 이력 — 2026-10-02 수사·기소 분리 체제 반영 (전수 점검)
 검찰청 폐지·공소청 출범(2026-10-02)에 맞춰 전체 가이드·사이트 페이지의
 검찰·검사 서술 30여 곳을 대조. 공소청법상 검사 직무(기소 여부 결정·공소유지·
