@@ -47,7 +47,8 @@ export default function JagRoleInAKoreanCase() {
           </li>
           <li>
             Two people from the U.S. side who look like help are <strong>not your lawyers</strong>:
-            the U.S. representative at questioning and the trial observer in court.
+            the U.S. representative at questioning — often introduced as the &ldquo;SOFA
+            rep&rdquo; — and the trial observer in court.
           </li>
           <li>
             In the Korean proceeding, the person who speaks and acts for you is the{' '}
@@ -191,8 +192,9 @@ export default function JagRoleInAKoreanCase() {
         3. Two roles that are easy to mistake for your lawyer
       </h2>
       <p className={P}>
-        <strong>The U.S. representative at questioning.</strong> The regulation requires a U.S.
-        representative to be present whenever Korean authorities question a person with SOFA
+        <strong>The U.S. representative at questioning.</strong> This is the person most people
+        actually meet, and they will usually introduce themselves as the &ldquo;SOFA rep,&rdquo;
+        not as JAG. The regulation requires a U.S. representative to be present whenever Korean authorities question a person with SOFA
         status. It also says who that person is and is not: a military member of grade E-6 or
         above, or a civilian of GS-6 or higher, normally from your own unit — not a lawyer by
         role. In the regulation&rsquo;s words, U.S. representatives represent the command, not
@@ -263,7 +265,7 @@ export default function JagRoleInAKoreanCase() {
             ),
           },
           {
-            q: 'Is the U.S. representative at my questioning a JAG officer?',
+            q: 'Is the “SOFA rep” at my questioning a JAG officer?',
             a: (
               <p>
                 Not by role. The regulation describes the representative as a mature military
