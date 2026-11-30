@@ -361,9 +361,10 @@ export default function WhoPaysForAKoreanLawyerSofa() {
           Act (art. 33) provides for a{' '}
           <Term ko="국선변호인">court-appointed defense counsel</Term> in certain situations —
           for example, where a defendant is detained, or asks for one because they cannot afford
-          a lawyer. It is a mechanism of the Korean court, decided by the court, and tied mainly
-          to the trial stage and to detention; it is not something to plan a police interview
-          around. Whether it applies to you depends on your circumstances.
+          a lawyer. It is decided by the Korean court and works in court: at trial, and at
+          court hearings on detention. It does not put a lawyer in the room with you while
+          investigators question you, whether or not you are detained. If you want a lawyer
+          there, you retain one.
         </li>
       </ul>
       <p className={P}>
