@@ -343,7 +343,10 @@ export default function DuiInKorea() {
                 policies with separate consequences on the military side. Clarify your situation
                 with your unit&rsquo;s legal office and, for the Korean proceedings, with a Korean
                 lawyer, before making decisions. The Korean statutes described here are the
-                civilian framework.
+                civilian framework. The Korean lawyer is yours to choose, and in some criminal
+                cases the U.S. Government may pay for one — your legal office handles that
+                request. See our{' '}
+                <Link href="/usfk-sofa-legal-matters-korea" className={LINK}>page for USFK and SOFA personnel</Link>.
               </p>
             ),
           },
@@ -400,7 +403,7 @@ export default function DuiInKorea() {
 
       <p className="text-sm text-gray-500 leading-relaxed mt-10">
         Written by Attorney Chulho Choi (SOL &amp; LUNA / Law Firm Myeong, KBA-registered specialist
-        in Civil and Criminal Law). Reviewed as of August 2026. Updated when laws change.
+        in Civil and Criminal Law). Reviewed as of November 2026. Updated when laws change.
       </p>
     </>
   )

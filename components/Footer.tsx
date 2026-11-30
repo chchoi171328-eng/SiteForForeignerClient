@@ -56,6 +56,7 @@ const Footer: React.FC = () => {
                                         : [link]
                                 ),
                                 { name: 'From Abroad', href: '/korea-legal-matters-from-abroad' },
+                                { name: 'USFK & SOFA', href: '/usfk-sofa-legal-matters-korea' },
                                 { name: 'Contact', href: '/contact' },
                             ].map(link => (
                                 <li key={link.name}>

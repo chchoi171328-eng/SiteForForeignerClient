@@ -204,7 +204,9 @@ export default function LeftKoreaWithACaseStillOpen() {
         Handling can also differ depending on your status, including for SOFA personnel —
         which channels are involved when a person covered by SOFA returns with a Korean matter
         open is exactly the kind of question to clarify first, through the command&rsquo;s legal
-        resources and Korean counsel together.
+        resources and Korean counsel together. Our{' '}
+        <Link href="/usfk-sofa-legal-matters-korea" className={LINK}>page for USFK and SOFA personnel</Link>{' '}
+        explains who handles which part.
       </p>
 
       <h2 id="before-you-fly" className={H2}>
@@ -396,7 +398,7 @@ export default function LeftKoreaWithACaseStillOpen() {
 
       <p className="text-sm text-gray-500 leading-relaxed mt-10">
         Written by Attorney Chulho Choi (SOL &amp; LUNA / Law Firm Myeong, KBA-registered specialist
-        in Civil and Criminal Law). Reviewed as of October 2026. Updated when laws change.
+        in Civil and Criminal Law). Reviewed as of November 2026. Updated when laws change.
       </p>
     </>
   )

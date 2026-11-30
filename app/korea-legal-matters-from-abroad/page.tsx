@@ -45,6 +45,8 @@ type Branch = {
   /** Practice-area link; omitted for inheritance (hub not built — brief PART C). */
   href?: string
   linkLabel?: string
+  /** One-line pointer under the row label (usfk-sofa brief PART B-6). */
+  pointer?: { text: string; linkText: string; href: string }
 }
 
 const BRANCHES: Branch[] = [
@@ -77,6 +79,11 @@ const BRANCHES: Branch[] = [
       "Usually, more than once. Questioning as a suspect and trial hearings generally require you to be here, and they can fall months apart — the police stage, including any follow-up questioning, and then the court. We can't promise a single trip; what we can do is prepare each stage before you fly so no trip is wasted, and tell you honestly when staying abroad is no longer an option.",
     href: '/practice-areas/criminal-defense',
     linkLabel: 'Criminal Defense',
+    pointer: {
+      text: "PCS'd with a Korean case still open?",
+      linkText: 'The SOFA page explains the roles.',
+      href: '/usfk-sofa-legal-matters-korea',
+    },
   },
   {
     matter: 'Civil — deposits, wages, money owed, lawsuits against you',
@@ -230,6 +237,17 @@ export default function Page() {
                         >
                           Request a consultation →
                         </Link>
+                      )}
+                      {b.pointer && (
+                        <span className="block mt-2 text-xs font-normal text-gray-600 leading-relaxed">
+                          {b.pointer.text}{' '}
+                          <Link
+                            href={b.pointer.href}
+                            className="font-medium text-gold-600 hover:text-gold-700 underline underline-offset-2"
+                          >
+                            {b.pointer.linkText}
+                          </Link>
+                        </span>
                       )}
                     </td>
                     <td className={TD}>{b.remotely}</td>

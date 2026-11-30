@@ -368,7 +368,9 @@ export default function ExitBansDuringInvestigation() {
                 including for SOFA personnel — this guide describes the general Immigration
                 Act mechanism, and how it interacts with a particular status is exactly what to
                 clarify first, through your chain&rsquo;s legal resources or Korean counsel,
-                before assuming either exposure or exemption.
+                before assuming either exposure or exemption. Our{' '}
+                <Link href="/usfk-sofa-legal-matters-korea" className={LINK}>page for USFK and SOFA personnel</Link>{' '}
+                explains who handles which part.
               </p>
             ),
           },
@@ -389,7 +391,7 @@ export default function ExitBansDuringInvestigation() {
 
       <p className="text-sm text-gray-500 leading-relaxed mt-10">
         Written by Attorney Chulho Choi (SOL &amp; LUNA / Law Firm Myeong, KBA-registered specialist
-        in Civil and Criminal Law). Reviewed as of September 2026. Updated when laws change.
+        in Civil and Criminal Law). Reviewed as of November 2026. Updated when laws change.
       </p>
     </>
   )
