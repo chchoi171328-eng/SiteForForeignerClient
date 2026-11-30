@@ -23,8 +23,9 @@ const TH = 'text-left text-xs font-bold uppercase tracking-wider text-gray-500 p
 const TD = 'px-4 py-3 text-sm text-gray-700 leading-relaxed align-top'
 const LINK = 'text-navy-900 underline decoration-gold-400 underline-offset-2 hover:text-gold-600'
 
+// The direct PDF address returns 404; the USFK Publications page lists the current file.
 const REG_URL =
-  'https://www.usfk.mil/Portals/105/Documents/Publications/Regulations/USFK-Reg-1-44-Criminal-Jurisdiction-Under-Art-XXII-SOFA.pdf'
+  'https://www.usfk.mil/Resources/Publications/'
 const USC_URL = 'https://www.law.cornell.edu/uscode/text/10/1037'
 const DODI_URL = 'https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/552501p.pdf'
 
