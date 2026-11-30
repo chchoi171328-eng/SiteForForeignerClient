@@ -97,8 +97,13 @@ const FUNDING: { status: string; funding: string }[] = [
 // - Reg 1-44: no edition later than 26 April 2021 was found, but the USFK
 //   publications page could not be opened from the build environment, so the
 //   edition and the regulation's body text rest on the brief. PENDING REVIEW: Reg 1-44 edition.
-// - Fines/damages: 32 CFR part 845 — expenses "will not include the payment of
-//   fines or civil damages" (search excerpt; AR 27-50 text not obtained).
+// - Fines/damages: read in the originals — 32 CFR 845.7(a) and AR 27-50 /
+//   SECNAVINST 5820.4G ch. 2: expenses "will not include the payment of fines
+//   or civil damages, directly or indirectly".
+// - Counsel chosen by the defendant and representing the defendant, not the
+//   U.S. Government; trial observer not a member of the defense team: both read
+//   in AR 27-50. Note the same paragraph says funded counsel is selected "from
+//   approved lists" — raised with the user, copy unchanged pending decision.
 // - Court-appointed counsel: Criminal Procedure Act art. 33 — requirements are
 //   deliberately not stated on the page.
 // - Step 3: non-referral (art. 245-5) and the charging decision (art. 247) remain
