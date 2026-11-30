@@ -1646,6 +1646,48 @@ Agency (중대범죄수사청)"로 병기.
 - 생성: Artlist GPT Image 2, 16:9 medium, 2장 × 150 credits — **호출 전 사용자 승인 받고 confirmCost** (정상 절차)
 - 검증: 인물·얼굴 없음 / 읽을 수 있는 글자·한글·화면 내용 없음(계산기 자판의 작은 숫자, 배경 책등의 흐린 무늬만 있음) / 법봉·저울 없음 — 통과
 
+## 41. Can JAG Represent Me in a Korean Court? (USFK·SOFA PART D-2, 소형)
+`/guides/criminal-defense/can-jag-represent-me-in-a-korean-court` · tags: usfk-sofa · Reviewed 2026-11
+
+### 작성 취지 (사용자 협의 2026-11-30)
+- "대리할 수 있나"의 답은 한 줄이므로, 초점을 **한국 사건에서 JAG가 해 주는 일과
+  못 하는 일**로 옮겼다. 제목에 "JAG"를 넣어 검색어를 잡는다 (사이트에 이 단어가
+  없었다).
+- 허브의 역할 표와 겹치지 않도록 표가 담지 못한 규정 세부만 다룬다. 조사 절차는
+  기존 경찰 조사 가이드로, 비용은 #40으로 넘긴다.
+- 소형 규격 (H2 4개, FAQ 4문항, 1,283 words).
+
+### 근거 (원문 대조 완료, 2026-11-30)
+| 본문 서술 | 원문 |
+|---|---|
+| SOFA 신분자는 모든 단계에서 한국 민간 변호사를 선택할 수 있다 | Reg 1-44 "entitled to select qualified Korean civilian attorneys to represent them at all stages" |
+| JA 기능: SOFA 권리 고지, 변호사 선임 지원 | Reg 1-44 "advising the accused of their rights under the U.S.-ROK SOFA, securing counsel"; "will provide assistance in the selection and employment of counsel" |
+| SJA가 변호사 비용 승인 권한 | Reg 1-44 "has the authority to approve funds for counsel, bail, and other costs" |
+| 군 법률 조언자: 사정이 허락하면 배정 가능, 한국 변호사와 함께 조언 | Reg 1-44 "If the occasion warrants and circumstances permit … may assign a JA officer as military legal advisor"; "will do so in conjunction with the Korean attorney" |
+| 조언자는 변호인의 책임을 맡지 않는다 | AR 27-50 "will not assume the responsibilities of the defense counsel or the trial observer. The legal advisor's primary function is to ensure that the accused is aware of his or her rights and obligations" |
+| 재판 참관인: JA 또는 정부 소속 민간 변호사, 요청 시 미국 정부 쪽 증인·증거 확보 지원, 변호인단 아님 | Reg 1-44 "U.S. Judge Advocates or civilian attorneys employed by the U.S. Government"; "Upon request, the observer will assist the court and defense counsel in obtaining witnesses and evidence available from USG sources"; "will not be a member of the defense team" |
+| 미국 측 대표: E-6 이상 또는 GS-6 이상, 통상 소속 부대, 친족 아님, command 대표·조언자 아님, 권리 확인 | Reg 1-44 해당 문단 (#40·허브 갱신 이력과 동일) |
+| 가족·군무원·계약직에도 동일 적용 | Reg 1-44 "apply equally with respect to military members, civilian component members, invited contractor employees, and dependents" |
+
+### 서술 수위 (변호사 확인 요망)
+- "Military attorneys are not licensed to appear before Korean courts" — 허브 지침
+  문구 그대로. 한국 변호사법 조문은 인용하지 않았다.
+- 군 측 변호인(TDS)은 역할 이름만. UCMJ·Article 15·행정 조치의 내용은 0건.
+- §2 끝 "미국 쪽 증인·기록이 필요하면 한국 변호사가 그 경로로 도움을 청할 수
+  있다" — 참관인 조항에서 끌어낸 실무 제안. 결과는 약속하지 않음.
+- §4 "두 변호사에게 서로의 존재를 알려라" — 규정의 "in conjunction with" 취지.
+  비밀유지·특권 범위는 서술하지 않았다.
+- 구금 시 방문은 지휘관 책임으로 적혀 있어 JAG의 일로 쓰지 않았다.
+- 관할 문장은 기준표의 허용 문장만 사용. 통보·군 측 조치 예측 0건, 판례 0건,
+  수행 경험 서술 0건, KATUSA 서술 0건.
+- 기한 박스 없음(해당 기한 없음). 목차 없음(H2 4개, 소형).
+
+### 보류(PENDING REVIEW) 항목
+- 없음
+
+### 이미지
+- (생성 승인 대기)
+
 ## 갱신 이력 — 2026-11 USFK·SOFA 허브 연결 (기존 가이드 6편 보강)
 
 신규 가이드가 아니라 기존 SOFA 문단·FAQ의 부분 수정이다. 6편 모두 reviewed 2026-11.

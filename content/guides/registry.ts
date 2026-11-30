@@ -46,6 +46,7 @@ import PaternityAndChildSupportFromAbroad from './bodies/paternity-and-child-sup
 import ConsensualVsMediatedDivorce from './bodies/consensual-vs-mediated-divorce'
 import DivorcingAKoreanSpouseFromAbroad from './bodies/divorcing-a-korean-spouse-from-abroad'
 import WhoPaysForAKoreanLawyerSofa from './bodies/who-pays-for-a-korean-lawyer-sofa'
+import CanJagRepresentMeInAKoreanCourt from './bodies/can-jag-represent-me-in-a-korean-court'
 
 /** The six field keys — identical to the core practice-area slugs. */
 export const GUIDE_FIELDS = [
@@ -565,6 +566,20 @@ export const GUIDES: Guide[] = [
     related: ['received-a-police-summons', 'hapui-settlement-in-criminal-cases', 'police-interview-rights-and-interpreters'],
     tags: ['usfk-sofa'],
     body: WhoPaysForAKoreanLawyerSofa,
+  },
+  {
+    slug: 'can-jag-represent-me-in-a-korean-court',
+    field: 'criminal-defense',
+    listingTitle: 'Can JAG Represent Me in a Korean Court?',
+    metaTitle:
+      'Can JAG Represent You in a Korean Court? — What Military Lawyers Do in a Korean Case, and Where a Korean Attorney Takes Over',
+    metaDescription:
+      'A judge advocate cannot appear for you before Korean police or courts. What JAG does in a Korean case under SOFA, and where a Korean attorney takes over.',
+    reviewed: '2026-11',
+    thumbnail: '/assets/guides/jag-korean-court-hero.jpg',
+    related: ['who-pays-for-a-korean-lawyer-sofa', 'police-interview-rights-and-interpreters', 'received-a-police-summons'],
+    tags: ['usfk-sofa'],
+    body: CanJagRepresentMeInAKoreanCourt,
   },
   {
     slug: 'move-out-checklist-and-deadlines',
