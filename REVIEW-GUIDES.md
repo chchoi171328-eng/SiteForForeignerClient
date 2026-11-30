@@ -1740,7 +1740,10 @@ Agency (중대범죄수사청)"로 병기.
 - 없음
 
 ### 이미지
-- (생성 승인 대기)
+- 히어로 `/assets/guides/sofa-family-hero.jpg` — 아침 빛의 식탁 위에 엎어 둔 휴대폰과 컵 (1600×900)
+- 본문 `/assets/guides/sofa-family-waiting.jpg` — 사무실 대기 공간의 빈 의자 둘과 화분 (1600×900)
+- 생성: Artlist GPT Image 2, 16:9 medium, 2장 × 150 credits — **호출 전 사용자 승인 받고 confirmCost** (정상 절차)
+- 검증: 인물·얼굴 없음 / 읽을 수 있는 글자·한글·화면 내용 없음 / 법봉·저울·수갑 없음 — 통과
 
 ## 갱신 이력 — 2026-11 USFK·SOFA 허브 연결 (기존 가이드 6편 보강)
 
