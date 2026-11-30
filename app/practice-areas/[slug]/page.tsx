@@ -270,6 +270,19 @@ export default async function PracticeAreaDetailPage({
           </section>
         )}
 
+        {/* usfk-sofa brief PART B-5 — one-line pointer, criminal-defense only */}
+        {area.slug === 'criminal-defense' && (
+          <p className="mb-10 text-gray-700 leading-relaxed">
+            USFK or SOFA status?{' '}
+            <Link
+              href="/usfk-sofa-legal-matters-korea"
+              className="text-gold-600 hover:text-gold-700 font-bold underline underline-offset-2"
+            >
+              See who handles what — and who pays.
+            </Link>
+          </p>
+        )}
+
         {/* 7. Consultation CTA */}
         <section className="mb-10 bg-navy-900 text-white p-8 rounded-xl">
           <h2 className="text-2xl font-serif font-bold mb-4">Discuss Your Case</h2>

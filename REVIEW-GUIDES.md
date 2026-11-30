@@ -1599,6 +1599,52 @@ Agency (중대범죄수사청)"로 병기.
 - 검증: 인물·얼굴 없음 / 텍스트·화면 내용·한글 없음 / 법봉·저울 없음 — 통과
 
 
+## 갱신 이력 — 2026-11 USFK·SOFA 허브 연결 (기존 가이드 6편 보강)
+
+신규 가이드가 아니라 기존 SOFA 문단·FAQ의 부분 수정이다. 6편 모두 reviewed 2026-11.
+
+| 가이드 | 변경 |
+|---|---|
+| received-a-police-summons | SOFA FAQ 답변 교체 (지침 문구), 허브 링크 |
+| dui-in-korea | SOFA FAQ 끝에 2문장 추가 (선택권·비용 지원 may), 허브 링크 |
+| hapui-settlement-in-criminal-cases | FAQ 1문항 신설 (합의금은 미국 정부 지원 대상 아님 취지) |
+| police-interview-rights-and-interpreters | 1번 H2 끝에 Callout (미국 측 대표는 조언자 아님) |
+| exit-bans-during-investigation, left-korea-with-a-case-still-open | 기존 SOFA 문단 끝에 허브 링크 1줄 |
+
+원문 대조 (2026-11-30, 원문 직접 열람):
+
+| 페이지 서술 | 원문 | 결과 |
+|---|---|---|
+| 미국 정부가 변호사 보수 등을 부담할 수 있다 (may) | 10 U.S.C. § 1037(a) "the Secretary concerned may employ counsel, and pay counsel fees, court costs, bail, and other expenses incident to the representation" — UCMJ 대상자와 "employed by or accompanying the armed forces" 포함 | 일치 |
+| 벌금·배상은 지원 대상이 아니다 | 32 CFR 845.7(a), AR 27-50/SECNAVINST 5820.4G 2장 "Expenses will not include the payment of fines or civil damages, directly or indirectly"; "Payment of fines is not authorized" | 일치 |
+| 변호사는 본인이 고르고, 본인을 대리한다 | AR 27-50 "The selection of individual trial or appellate counsel will be made by the defendant. Such counsel will represent the individual defendant and not the U.S. Government." | 일치 — 단 아래 ① |
+| 재판 참관인은 변호인단이 아니다 | AR 27-50 "Not be considered as members of the defense team" | 일치 |
+| 군무원·가족도 대상이 될 수 있다 / 계약직은 불가 | AR 27-50 2장: civilian personnel·dependents 포함, "will not be used to provide legal representation to indirect hire and contractor employees, or their dependents" | 일치 ("U.S. law prohibits"는 Reg 1-44 표현으로 미확인) |
+| 중대·공무 사건 | AR 27-50·32 CFR 845.4: 공무 수행 중 행위, 통상 구금형이 선고되는 사건, 사형 가능 사건 등 6개 기준 | 방향 일치 |
+
+USFK Reg 1-44 (26 April 2021판, 사용자가 받은 PDF로 대조 2026-11-30) · DoDI 5525.01 (2019-05-31 시행):
+
+| 페이지 서술 | Reg 1-44 원문 | 결과 |
+|---|---|---|
+| 모든 단계에서 한국 민간 변호사를 선택할 수 있다 | "Persons with SOFA status are entitled to select qualified Korean civilian attorneys to represent them at all stages of the proceedings" | 일치 |
+| legal office가 절차를 돕는다 | "The Office of the Judge Advocate, USFK, will provide assistance in the selection and employment of counsel" | 일치 |
+| 미국 측 대표는 조사에 입회하며 command 측 참관인, 조언자 아님, 권리 인지 확인 | "A U.S. representative must be present whenever persons having SOFA status … are questioned by ROK authorities. U.S. representatives represent the command, not suspects. Representatives serve as impartial observers, not as advisors for suspects." + 권리 6개 항목 확인 | 일치 |
+| 가족·군무원·계약직에도 같은 규칙 | "These provisions apply equally with respect to military members, civilian component members, invited contractor employees, and dependents." | 일치 |
+| 재판 참관인은 변호인단이 아니다 | "Trial observers will not be a member of the defense team" | 일치 |
+| 장병: 요청 시, 중대·공무 사건 | "If the accused requests and the criteria … are met, the attorney may be retained at USG expense"; "in certain serious or official duty cases" | 일치 |
+| 군무원·가족: 중대·공무 사건에서 가능, 가벼운 비공무 사건은 대체로 자비 | "may qualify … in certain cases … Generally, these are serious offenses which may result in a prison sentence or official duty cases. In less serious non-duty cases, civilians having SOFA status will generally retain Korean counsel at their own expense" | 일치 |
+| 계약직: 미국 법이 금지, 변호사 소개 명단 | "U.S. law prohibits providing legal counsel at U.S. expense for contractor employees or their dependents; however, Korean lawyer selection assistance is available in the form of lawyer referral lists." | 일치 |
+| SJA가 결정 | "The Staff Judge Advocate (SJA) for the respective general court-martial authority has the authority to approve funds for counsel, bail, and other costs" | 일치 |
+| 출석 요구는 대개 미군 채널 경유 | Agreed View: 요청은 서면으로 "delivered to the nearest area provost marshal/security police officer", 이후 지휘관·감독자·고용주·스폰서에게 연락 | 일치 |
+| 한국 국선변호인 | 계약직 관련: "may be appointed a Korean lawyer free of charge by the ROKG, under currently applicable provisions of ROK domestic law" | 방향 일치 |
+
+남은 확인 사항 (변호사 확인 요청):
+- **Reg 1-44 링크**: 지침서의 PDF 직접 주소가 404여서, 사용자가 실제로 파일을 받은 USFK 발행물 목록 페이지(https://www.usfk.mil/Resources/Publications/)로 교체했다 (2026-11-30).
+- **피해자·고소인**: Reg 1-44의 지원 조항에 없어 "What the published regulation says" 표에서 빼고 표 아래 별도 문단으로 옮겼다 (사용자 지시 2026-11-30). 허브 비용 표는 3행.
+- **"approved lists"**: Reg 1-44는 "Korean counsel of their choice"로 적고 명단 요건을 직접 말하지 않지만, 선임·고용은 AR 27-50 2장에 따른다고 하고 그 장은 "approved lists"에서 고른다고 적는다. 실무 확인 필요.
+- **DoDI 5525.01**: 6개 기준·"may" 일치. UCMJ 비적용자는 "cases of exceptional interest"로 적혀 있으나 Reg 1-44가 주한미군에 대해 위와 같이 구체화하고 있어 페이지는 Reg 1-44 문구를 따른다.
+- 국선변호인: 형사소송법 제33조. 본문에서 요건을 단정하지 않았다.
+
 ## 갱신 이력 — 2026-10-02 수사·기소 분리 체제 반영 (전수 점검)
 검찰청 폐지·공소청 출범(2026-10-02)에 맞춰 전체 가이드·사이트 페이지의
 검찰·검사 서술 30여 곳을 대조. 공소청법상 검사 직무(기소 여부 결정·공소유지·

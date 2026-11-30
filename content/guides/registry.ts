@@ -135,7 +135,7 @@ export const GUIDES: Guide[] = [
       'Received a Police Summons in Korea — What It Means and What to Do Before You Go',
     metaDescription:
       'What a Korean police summons (출석요구) means for a foreigner: suspect vs. witness status, your rights at the interview, and how to prepare.',
-    reviewed: '2026-08',
+    reviewed: '2026-11',
     thumbnail: '/assets/guides/police-summons-hero.jpg',
     related: ['police-interview-rights-and-interpreters', 'hapui-settlement-in-criminal-cases', 'dui-in-korea'],
     body: ReceivedAPoliceSummons,
@@ -148,7 +148,7 @@ export const GUIDES: Guide[] = [
       'Hapui (합의): How Settlement Works in Korean Criminal Cases — Timing, Terms, and Limits',
     metaDescription:
       'How hapui (합의), the Korean criminal settlement, actually works: when it ends a case, when it only helps, the deadline, and the mistakes to avoid.',
-    reviewed: '2026-08',
+    reviewed: '2026-11',
     thumbnail: '/assets/guides/hapui-hero.jpg',
     related: ['received-a-police-summons', 'dui-in-korea', 'exit-bans-during-investigation', 'filing-a-criminal-complaint-from-abroad'],
     body: HapuiSettlementInCriminalCases,
@@ -161,7 +161,7 @@ export const GUIDES: Guide[] = [
       'DUI in Korea — The 0.03% Limit, Penalties by Level, and What Happens to Your License',
     metaDescription:
       "Korea's DUI limit is 0.03% BAC. Penalties by blood alcohol level, license suspension and revocation, test refusal, and the appeal deadlines that follow.",
-    reviewed: '2026-08',
+    reviewed: '2026-11',
     thumbnail: '/assets/guides/dui-hero.jpg',
     related: ['received-a-police-summons', 'hapui-settlement-in-criminal-cases'],
     body: DuiInKorea,
@@ -343,7 +343,7 @@ export const GUIDES: Guide[] = [
       'Exit Bans in Korea (출국정지) — Who Can Be Stopped from Leaving, for How Long, and What You Can Do',
     metaDescription:
       'How Korean exit bans and departure suspensions work for foreigners: the statutory grounds, time limits, why notice can be withheld, the 10-day objection, and what private debt cannot do.',
-    reviewed: '2026-09',
+    reviewed: '2026-11',
     thumbnail: '/assets/guides/exit-ban-hero.jpg',
     related: ['received-a-police-summons', 'police-interview-rights-and-interpreters', 'hapui-settlement-in-criminal-cases', 'left-korea-with-a-case-still-open'],
     body: ExitBansDuringInvestigation,
@@ -384,7 +384,7 @@ export const GUIDES: Guide[] = [
       'You Left Korea With a Case Still Open — What Happened to the File, and Whether You Can Come Back',
     metaDescription:
       'Left Korea with a police matter open? The file is suspended, not closed; the limitation clock can stop; the file may carry a warrant or a notice. What the border does, and what to do before you fly.',
-    reviewed: '2026-10',
+    reviewed: '2026-11',
     thumbnail: '/assets/guides/case-open-hero.jpg',
     related: ['exit-bans-during-investigation', 'received-a-police-summons', 'hapui-settlement-in-criminal-cases'],
     tags: ['from-abroad'],
@@ -533,7 +533,7 @@ export const GUIDES: Guide[] = [
       'The Korean Police Interview — Your Rights, the Written Record, and How Interpretation Works',
     metaDescription:
       'Inside a Korean police interview: silence and counsel rights, the record you sign, interpreter rules for foreigners, video recording, and the time limits.',
-    reviewed: '2026-08',
+    reviewed: '2026-11',
     thumbnail: '/assets/guides/police-interview-hero.jpg',
     related: ['received-a-police-summons', 'hapui-settlement-in-criminal-cases', 'exit-bans-during-investigation'],
     body: PoliceInterviewRightsAndInterpreters,

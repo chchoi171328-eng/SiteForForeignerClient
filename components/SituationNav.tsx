@@ -45,6 +45,13 @@ const GROUPS: SituationGroup[] = [
         field: 'Criminal Defense',
       },
       {
+        // usfk-sofa brief PART B-3 — routes to the SOFA hub.
+        id: 'usfk-sofa',
+        sentence: "I'm with USFK — or my family member is — and Korean police are involved.",
+        href: '/usfk-sofa-legal-matters-korea',
+        field: 'USFK & SOFA',
+      },
+      {
         id: 'criminal-dui',
         sentence: 'I was stopped for drunk driving.',
         href: '/practice-areas/criminal-defense',

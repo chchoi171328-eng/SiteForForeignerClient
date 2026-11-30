@@ -130,6 +130,14 @@ export const LANDING_PAGES: LandingPage[] = [
         ],
       },
       {
+        // usfk-sofa brief PART B-1 — pointer to the SOFA hub.
+        heading: 'Under SOFA: who handles what',
+        paragraphs: [
+          'A Korean case and your command\'s process run side by side, and different people handle each. Your legal office and military defense counsel cover the U.S. side; a Korean attorney represents you before Korean police, prosecutors, and courts — and in some criminal cases the U.S. Government may pay for that attorney.',
+        ],
+        sectionLink: { text: '→', linkText: 'How it works for USFK and SOFA personnel', href: '/usfk-sofa-legal-matters-korea' },
+      },
+      {
         heading: 'Military service, on a U.S. Army post',
         paragraphs: [
           "Attorney Choi served his own military service as a KATUSA with the 2nd Infantry Division — the same division now headquartered at Camp Humphreys. Two years living and working inside a U.S. Army unit means the culture around an American base doesn't need to be explained to him: the ranks, the rhythms, and the kinds of trouble that can find a soldier off-post. That's part of why this firm serves this community.",
@@ -254,6 +262,12 @@ export const LANDING_PAGES: LandingPage[] = [
           'A landlord in Songtan holding your deposit, a police call after an argument outside the gate, a marriage ending in a Korean family court — none of it is decided on base. These matters run through Korean police stations, Korean procedure, and Korean courts, whatever your nationality or status.',
           'For anything arising around the base, the courthouse in question is the Pyeongtaek branch court — in our city, across the street from our windows. Working within sight of the building where local cases are heard is not a slogan; it is our commute.',
         ],
+        // usfk-sofa brief PART B-2 — two sentences + hub link.
+        sectionLink: {
+          text: 'If you have SOFA status, the Korean case and your command\'s process run side by side: your legal office covers the U.S. side, and a Korean attorney represents you before Korean police, prosecutors, and courts. In some criminal cases the U.S. Government may pay for that attorney.',
+          linkText: 'How it works for USFK and SOFA personnel',
+          href: '/usfk-sofa-legal-matters-korea',
+        },
       },
       {
         heading: 'English, directly with the attorney',

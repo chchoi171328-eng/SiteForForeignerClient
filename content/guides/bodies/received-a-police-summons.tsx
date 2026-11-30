@@ -312,11 +312,12 @@ export default function ReceivedAPoliceSummons() {
             q: "I'm U.S. military / SOFA-status personnel at Camp Humphreys. Does any of this change?",
             a: (
               <p>
-                Possibly — notification and handling can differ depending on your status, including
-                for SOFA personnel, and your chain of command or legal office may have its own
-                procedures. Clarify your status situation first, with your unit&rsquo;s legal
-                office, a Korean lawyer, or both, before attending. The rights described in this
-                guide concern Korean police procedure generally.
+                Possibly. For people with SOFA status, a request to appear usually comes through
+                U.S. military channels, a U.S. representative is present at questioning, and your
+                command may have its own process. The Korean-side rights in this guide still apply.
+                You may choose your own Korean lawyer, and in some cases the U.S. Government may
+                pay for one — ask your legal office early. See our{' '}
+                <Link href="/usfk-sofa-legal-matters-korea" className={LINK}>page for USFK and SOFA personnel</Link>.
               </p>
             ),
           },
@@ -369,7 +370,7 @@ export default function ReceivedAPoliceSummons() {
 
       <p className="text-sm text-gray-500 leading-relaxed mt-10">
         Written by Attorney Chulho Choi (SOL &amp; LUNA / Law Firm Myeong, KBA-registered specialist
-        in Civil and Criminal Law). Reviewed as of August 2026. Updated when laws change.
+        in Civil and Criminal Law). Reviewed as of November 2026. Updated when laws change.
       </p>
     </>
   )

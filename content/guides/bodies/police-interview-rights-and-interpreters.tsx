@@ -104,6 +104,16 @@ export default function PoliceInterviewRightsAndInterpreters() {
         than fearing it.
       </p>
 
+      <Callout title="SOFA status: one more person in the room">
+        <p>
+          When Korean authorities question someone with SOFA status, a U.S. representative is
+          present. Under the published USFK regulation, that person is there for the command — an
+          observer, not your adviser and not your lawyer. The person who represents you in the
+          Korean proceeding is the Korean attorney you choose. See our{' '}
+          <Link href="/usfk-sofa-legal-matters-korea" className={LINK}>page for USFK and SOFA personnel</Link>.
+        </p>
+      </Callout>
+
       <h2 id="rights-mechanics" className={H2}>
         2. Your rights, mechanically
       </h2>
@@ -353,7 +363,7 @@ export default function PoliceInterviewRightsAndInterpreters() {
 
       <p className="text-sm text-gray-500 leading-relaxed mt-10">
         Written by Attorney Chulho Choi (SOL &amp; LUNA / Law Firm Myeong, KBA-registered specialist
-        in Civil and Criminal Law). Reviewed as of August 2026. Updated when laws change.
+        in Civil and Criminal Law). Reviewed as of November 2026. Updated when laws change.
       </p>
     </>
   )

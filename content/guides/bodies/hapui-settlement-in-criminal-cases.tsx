@@ -391,6 +391,23 @@ export default function HapuiSettlementInCriminalCases() {
               </p>
             ),
           },
+          {
+            // usfk-sofa brief PART C-3. Fines/damages exclusion: 32 CFR part 845
+            // ("will not include the payment of fines or civil damages") — see REVIEW-GUIDES.md.
+            q: 'I’m SOFA-status. Will the U.S. Government pay the settlement?',
+            a: (
+              <p>
+                Expect not. In some criminal cases the U.S. Government may pay for your Korean
+                lawyer, but the published U.S. rules on that funding do not extend to fines or
+                damages — so plan on settlement money being your own cost, and confirm with your
+                legal office. Our{' '}
+                <Link href="/usfk-sofa-legal-matters-korea" className={LINK}>
+                  page for USFK and SOFA personnel
+                </Link>{' '}
+                explains who pays for what.
+              </p>
+            ),
+          },
         ]}
       />
 
@@ -405,7 +422,7 @@ export default function HapuiSettlementInCriminalCases() {
 
       <p className="text-sm text-gray-500 leading-relaxed mt-10">
         Written by Attorney Chulho Choi (SOL &amp; LUNA / Law Firm Myeong, KBA-registered specialist
-        in Civil and Criminal Law). Reviewed as of August 2026. Updated when laws change.
+        in Civil and Criminal Law). Reviewed as of November 2026. Updated when laws change.
       </p>
     </>
   )
