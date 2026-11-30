@@ -93,6 +93,18 @@ const FUNDING: { status: string; funding: string }[] = [
   },
 ]
 
+// Verification notes (2026-11):
+// - Reg 1-44: no edition later than 26 April 2021 was found, but the USFK
+//   publications page could not be opened from the build environment, so the
+//   edition and the regulation's body text rest on the brief. PENDING REVIEW: Reg 1-44 edition.
+// - Fines/damages: 32 CFR part 845 — expenses "will not include the payment of
+//   fines or civil damages" (search excerpt; AR 27-50 text not obtained).
+// - Court-appointed counsel: Criminal Procedure Act art. 33 — requirements are
+//   deliberately not stated on the page.
+// - Step 3: non-referral (art. 245-5) and the charging decision (art. 247) remain
+//   after the 2026-10-02 reform; summary orders arts. 448-450.
+// - Step 4: Pyeongtaek Branch covers Pyeongtaek-si and Anseong-si (court
+//   jurisdiction act, table 3).
 const KOREAN_SIDE = [
   'A request to appear reaches you. For people with SOFA status this usually comes through U.S. military channels — your command, the provost marshal’s office, or the legal office — rather than straight to your door.',
   'Korean police question you. A U.S. representative is present. You may have an interpreter, and you may have your Korean lawyer with you. Your answers are written into a Korean-language statement that you will be asked to sign.',

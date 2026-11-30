@@ -1599,6 +1599,24 @@ Agency (중대범죄수사청)"로 병기.
 - 검증: 인물·얼굴 없음 / 텍스트·화면 내용·한글 없음 / 법봉·저울 없음 — 통과
 
 
+## 갱신 이력 — 2026-11 USFK·SOFA 허브 연결 (기존 가이드 6편 보강)
+
+신규 가이드가 아니라 기존 SOFA 문단·FAQ의 부분 수정이다. 6편 모두 reviewed 2026-11.
+
+| 가이드 | 변경 |
+|---|---|
+| received-a-police-summons | SOFA FAQ 답변 교체 (지침 문구), 허브 링크 |
+| dui-in-korea | SOFA FAQ 끝에 2문장 추가 (선택권·비용 지원 may), 허브 링크 |
+| hapui-settlement-in-criminal-cases | FAQ 1문항 신설 (합의금은 미국 정부 지원 대상 아님 취지) |
+| police-interview-rights-and-interpreters | 1번 H2 끝에 Callout (미국 측 대표는 조언자 아님) |
+| exit-bans-during-investigation, left-korea-with-a-case-still-open | 기존 SOFA 문단 끝에 허브 링크 1줄 |
+
+검증·변호사 확인 요청:
+- USFK Reg 1-44 본문은 작업 환경에서 usfk.mil 접속이 막혀 직접 열람하지 못했다. 2021-04-26판 이후 개정판은 검색으로 발견되지 않았으나 발행물 페이지 확인은 못 했다. 규정 내용 서술(선택권, 미국 측 대표, 재판 참관인, 신분별 지원)은 지침서 문구에 의존한다.
+- 미국 측 대표를 "command 측 참관인"으로 쓴 부분: USFK Reg 190-50(2017)은 "impartial observer"로 적는다는 검색 결과가 있다. Reg 1-44 원문 표현과 대조 필요.
+- 벌금·배상 제외: 32 CFR part 845의 "will not include the payment of fines or civil damages" (검색 발췌로 확인, eCFR 직접 열람 불가). AR 27-50 원문은 미확인.
+- 국선변호인: 형사소송법 제33조. 본문에서 요건을 단정하지 않았다.
+
 ## 갱신 이력 — 2026-10-02 수사·기소 분리 체제 반영 (전수 점검)
 검찰청 폐지·공소청 출범(2026-10-02)에 맞춰 전체 가이드·사이트 페이지의
 검찰·검사 서술 30여 곳을 대조. 공소청법상 검사 직무(기소 여부 결정·공소유지·

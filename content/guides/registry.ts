@@ -148,7 +148,7 @@ export const GUIDES: Guide[] = [
       'Hapui (합의): How Settlement Works in Korean Criminal Cases — Timing, Terms, and Limits',
     metaDescription:
       'How hapui (합의), the Korean criminal settlement, actually works: when it ends a case, when it only helps, the deadline, and the mistakes to avoid.',
-    reviewed: '2026-08',
+    reviewed: '2026-11',
     thumbnail: '/assets/guides/hapui-hero.jpg',
     related: ['received-a-police-summons', 'dui-in-korea', 'exit-bans-during-investigation', 'filing-a-criminal-complaint-from-abroad'],
     body: HapuiSettlementInCriminalCases,
