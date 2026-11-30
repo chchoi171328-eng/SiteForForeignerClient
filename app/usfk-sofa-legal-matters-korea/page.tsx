@@ -87,10 +87,6 @@ const FUNDING: { status: string; funding: string }[] = [
     funding:
       'Not available — the regulation states that U.S. law prohibits it. Lawyer referral lists are provided',
   },
-  {
-    status: 'Victims and complainants',
-    funding: 'Generally at your own expense. Ask your legal office whether any exception applies',
-  },
 ]
 
 // Verification notes (2026-11):
@@ -321,6 +317,14 @@ export default function Page() {
               </tbody>
             </table>
           </div>
+
+          {/* Victims/complainants are not in Reg 1-44's funding provisions, so this
+              sits outside the "what the regulation says" table (user decision 2026-11-30). */}
+          <p className="text-gray-700 leading-relaxed mt-4">
+            Those provisions are written for people suspected or accused of an offense. If you are
+            a victim or a complainant, expect to retain a Korean lawyer at your own expense, and
+            ask your legal office whether any exception applies.
+          </p>
 
           <Callout title="Ask early">
             <p>
