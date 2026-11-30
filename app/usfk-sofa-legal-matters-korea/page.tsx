@@ -94,9 +94,10 @@ const FUNDING: { status: string; funding: string }[] = [
 ]
 
 // Verification notes (2026-11):
-// - Reg 1-44: no edition later than 26 April 2021 was found, but the USFK
-//   publications page could not be opened from the build environment, so the
-//   edition and the regulation's body text rest on the brief. PENDING REVIEW: Reg 1-44 edition.
+// - Reg 1-44 (26 April 2021): body text checked against the PDF supplied by the
+//   user — selection of counsel, the U.S. representative, the trial observer,
+//   funding by status, SJA approval and routing of requests all match. The
+//   usfk.mil link below returned 404 in the user's browser and needs replacing.
 // - Fines/damages: read in the originals — 32 CFR 845.7(a) and AR 27-50 /
 //   SECNAVINST 5820.4G ch. 2: expenses "will not include the payment of fines
 //   or civil damages, directly or indirectly".
