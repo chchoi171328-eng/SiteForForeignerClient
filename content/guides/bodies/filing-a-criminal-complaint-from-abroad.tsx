@@ -205,7 +205,7 @@ export default function FilingACriminalComplaintFromAbroad() {
       <p className={P}>
         <strong>A prosecutor&rsquo;s non-indictment</strong> has its own ladder. First, an appeal
         within <strong>30 days</strong> of the notice, filed through the office that decided and
-        heard by the regional office above it (Public Prosecution Service Act{' '}
+        heard by the regional office above it (Prosecution Service Act{' '}
         <span lang="ko">(공소청법)</span> art. 57). If that is rejected, a complainant may apply to the High Court within{' '}
         <strong>10 days</strong> of the rejection notice for a judicial order to prosecute
         (Criminal Procedure Act art. 260). Each step is a written filing your representative
@@ -355,7 +355,7 @@ export default function FilingACriminalComplaintFromAbroad() {
           },
           {
             when: '30 days',
-            what: 'From notice of a non-indictment — the appeal to the regional office of the Public Prosecution Service (Public Prosecution Service Act art. 57).',
+            what: 'From notice of a non-indictment — the appeal to the regional office of the Public Prosecution Service (Prosecution Service Act art. 57).',
           },
           {
             when: '10 days',

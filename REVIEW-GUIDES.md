@@ -1758,7 +1758,7 @@ USFK Reg 1-44 (26 April 2021판, 사용자가 받은 PDF로 대조 2026-11-30) �
 |---|---|---|
 | 건물 표기 | 홈 히어로 캡션·alt, 오시는 길 첫 문단, 안성 페이지 사진 alt, USFK·SOFA 허브 | "prosecutors' office" → "Public Prosecution Service office" |
 | 기관 표기 | #30 고소 가이드 9곳, #27 출국금지 1곳, #32 사건 남기고 출국 1곳, #3 출석요구 1곳 | "prosecution office" → "Public Prosecution Service" |
-| 법령명 | #30 고소 가이드 2곳 | "Public Prosecution Office Act" → "Public Prosecution Service Act (공소청법)" |
+| 법령명 | #30 고소 가이드 2곳 | "Public Prosecution Office Act" → "Prosecution Service Act (공소청법)" — 법제처 영문 법령 제명 |
 | 서술 | #4 합의 가이드 도입부 | "prosecutors ask whether you have settled" → "police and prosecutors look at whether you have settled" (검사가 피의자에게 직접 묻는 것으로 읽힘) |
 | 서술 | #40 Who Pays §6 국선변호인 | 법원 절차(공판·구속 관련 심문)에서만 활동하고, 구금 여부와 무관하게 조사에는 동석하지 않는다 (변호사 확인) |
 | 내부 문서 | docs/REVIEW.md, public/assets/README.md, docs/guides-handoff.md §6 | 옛 체제 서술 정정, 표기 규칙 갱신 |
@@ -1766,7 +1766,12 @@ USFK Reg 1-44 (26 April 2021판, 사용자가 받은 PDF로 대조 2026-11-30) �
 - #30 고소 가이드는 검토월을 2026-11로 올렸다 (나머지 편은 이미 2026-11).
 - 변경하지 않은 것: 검사를 기소 결정·벌금 집행·인지청구 상대방으로 쓴 문장(현행과 일치).
 - **남은 것**: 홈 히어로 사진·영상 속 건물 간판이 "수원지방검찰청 평택지청"으로 찍혀 있다 (재촬영은 사용자 판단, 이번 범위 밖).
-- **확인 요망**: 법령 영문명 "Public Prosecution Service Act"는 기관 영문명에 맞춘 표기이고 법제처 영문 법령으로 대조하지 못했다. 광역공소청·지방공소청·지청의 공식 영문명도 미확인이라 "regional office", "the office that decided"로 풀어 썼다. "Serious Crimes Investigation Agency (중대범죄수사청)"는 손대지 않았다.
+- **법제처 영문 법령 대조 (2026-11-30, 국가법령정보센터 원문 열람)**: 공소청법(법률 제21490호, 2026-03-24 제정, 2026-10-02 시행)의 영문 제명은 **"PROSECUTION SERVICE ACT"**. 영문 본문은 공소청을 "Prosecution Service"로, 하위 기관을 Supreme / High / District Prosecutors' Office·Branch Office로 옮긴다(한국법제연구원 번역, "어떠한 법적 효력이나 공식적 효력이 없음" 고지). 한글 원문은 공소청·광역공소청·지방공소청·지청.
+  - 법령명은 스킬 규칙(법제연구원 영문법령 표기 우선)에 따라 "Prosecution Service Act"로 고쳤다.
+  - 기관명은 보도의 공식 영문 명칭 "Public Prosecution Service"를 유지했다. 법령명과 "Public" 한 단어가 다르다 — **변호사 판단 요망** (법제처 표기 "Prosecution Service"로 통일할지).
+  - **제57조 원문 확인**: 불기소 통지일부터 30일 이내, 지방공소청·지청을 거쳐 관할 광역공소청장에게 항고 — #30 본문과 일치. 재항고(검찰총장)는 재정신청 가능자 제외 — #30에서 미기재로 둔 것과 일치.
+  - **제4조 원문 확인**: 검사 직무는 공소 제기 여부 결정·유지, 영장 청구, 수사에 관한 사법경찰관리와의 협의·지원, 재판 집행 지휘·감독 등 — 직접 수사 없음. 사이트 서술과 일치.
+  - "Serious Crimes Investigation Agency (중대범죄수사청)"는 영문 법령 검색에서 나오지 않아 손대지 않았다.
 
 ## 갱신 이력 — 2026-10-02 수사·기소 분리 체제 반영 (전수 점검)
 검찰청 폐지·공소청 출범(2026-10-02)에 맞춰 전체 가이드·사이트 페이지의

@@ -104,11 +104,16 @@
   수사하지 않는다. 경찰은 원칙적으로 3개월 내 송치 여부 결정, 불송치 이의신청
   3개월, 불기소 항고 30일, 재정신청 10일.
   **영문 표기 (2026-11-30 확정)**: 기관은 "Public Prosecution Service (공소청)",
-  건물·지청은 "Public Prosecution Service office", 법령은 "Public Prosecution
-  Service Act (공소청법)". "prosecutors' office" / "prosecution office"는 쓰지
-  않는다. 검사 개인은 그대로 "prosecutor". 근거는 공식 영문 명칭이 Public
-  Prosecution Service(PPS)라는 보도이며, 광역·지방공소청 등 하위 기관의 공식
-  영문명은 확인하지 못해 "regional office" 식으로 풀어 쓴다.
+  건물·지청은 "Public Prosecution Service office". "prosecution office"는 쓰지
+  않는다. 검사 개인은 그대로 "prosecutor".
+  **법령명은 "Prosecution Service Act (공소청법)"** — 법제처 국가법령정보센터
+  영문 법령의 제명이다 ("Public"이 없다). 기관명과 법령명이 다른 것은 출처가
+  달라서다: 기관명은 공식 영문 명칭이 Public Prosecution Service(PPS)라는 보도,
+  법령명은 법제처 영문 법령(한국법제연구원 번역, 참고용).
+  그 번역은 하위 기관을 Supreme / High / District Prosecutors' Office, Branch
+  Office로 옮기고 있어(공소청·광역공소청·지방공소청·지청) 기관 공식 명칭과
+  어긋난다. 본문에서는 하위 기관명을 쓰지 않고 "regional office", "the office
+  that decided"로 풀어 쓴다.
 - **자주 틀리는 수치** (검증하다 교정한 것):
   - 외국인 체류지 변경신고는 **15일** (출입국관리법 §36). 14일이 아니다.
   - 친권·양육 국제관할은 국제사법 **§59**. §61은 후견이다.
