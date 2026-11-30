@@ -176,9 +176,9 @@ export default function JagRoleInAKoreanCase() {
           conjunction with that attorney.
         </li>
         <li>
-          <strong>Observing the trial.</strong> Trial observers are judge advocates or civilian
-          attorneys employed by the U.S. Government. They attend the Korean trial and report on
-          it. On request, an observer will assist the court and defense counsel in obtaining
+          <strong>Observing the trial.</strong> The regulation says trial observers are to be
+          judge advocates or civilian attorneys employed by the U.S. Government. They attend the
+          Korean trial and report on it. On request, an observer will assist the court and defense counsel in obtaining
           witnesses and evidence available from U.S. Government sources.
         </li>
       </ul>
