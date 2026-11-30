@@ -1646,13 +1646,15 @@ Agency (중대범죄수사청)"로 병기.
 - 생성: Artlist GPT Image 2, 16:9 medium, 2장 × 150 credits — **호출 전 사용자 승인 받고 confirmCost** (정상 절차)
 - 검증: 인물·얼굴 없음 / 읽을 수 있는 글자·한글·화면 내용 없음(계산기 자판의 작은 숫자, 배경 책등의 흐린 무늬만 있음) / 법봉·저울 없음 — 통과
 
-## 41. Can JAG Represent Me in a Korean Court? (USFK·SOFA PART D-2, 소형)
-`/guides/criminal-defense/can-jag-represent-me-in-a-korean-court` · tags: usfk-sofa · Reviewed 2026-11
+## 41. JAG's Role in a Korean Case (USFK·SOFA PART D-2, 소형)
+`/guides/criminal-defense/jag-role-in-a-korean-case` · tags: usfk-sofa · Reviewed 2026-11
 
 ### 작성 취지 (사용자 협의 2026-11-30)
 - "대리할 수 있나"의 답은 한 줄이므로, 초점을 **한국 사건에서 JAG가 해 주는 일과
-  못 하는 일**로 옮겼다. 제목에 "JAG"를 넣어 검색어를 잡는다 (사이트에 이 단어가
-  없었다).
+  못 하는 일**로 옮겼다. 지침서의 가제 "Can JAG Represent Me in a Korean Court?"는
+  초점이 바뀌어 맞지 않고 질문형이라 listingTitle 규칙(짧은 주제명)에도 어긋나
+  "JAG's Role in a Korean Case"로 바꿨다. 검색 질의 "Can JAG represent you in a
+  Korean court"는 metaTitle과 본문 첫 문단에 남겼다.
 - 허브의 역할 표와 겹치지 않도록 표가 담지 못한 규정 세부만 다룬다. 조사 절차는
   기존 경찰 조사 가이드로, 비용은 #40으로 넘긴다.
 - 소형 규격 (H2 4개, FAQ 4문항, 1,283 words).

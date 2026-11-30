@@ -1,4 +1,4 @@
-// Guide body: Can JAG Represent Me in a Korean Court?
+// Guide body: JAG's Role in a Korean Case
 // Authored via the english-guide-writer skill workflow (usfk-sofa brief PART D-2, small format).
 // Focus agreed with the user (2026-11-30): what judge advocates do and do not do in a
 // Korean case, rather than the one-line "no". Wording ceiling: references/usfk-sofa.md.
@@ -20,7 +20,7 @@ const LINK = 'text-navy-900 underline decoration-gold-400 underline-offset-2 hov
 const REG_URL = 'https://www.usfk.mil/Resources/Publications/'
 const AR_URL = 'https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/r27_50.pdf'
 
-export default function CanJagRepresentMeInAKoreanCourt() {
+export default function JagRoleInAKoreanCase() {
   return (
     <>
       <Image
