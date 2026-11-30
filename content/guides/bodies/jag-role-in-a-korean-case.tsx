@@ -35,8 +35,9 @@ export default function JagRoleInAKoreanCase() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            <strong>No.</strong> A judge advocate (JAG) cannot represent you before Korean police,
-            prosecutors, or courts. Military attorneys are not licensed to appear there.
+            <strong>No.</strong> JAG — the Judge Advocate General&rsquo;s Corps, the
+            military&rsquo;s own lawyers — cannot represent you before Korean police, prosecutors,
+            or courts. Military attorneys are not licensed to appear there.
           </li>
           <li>
             JAG still does real work in a Korean case: explaining your{' '}
@@ -58,9 +59,11 @@ export default function JagRoleInAKoreanCase() {
 
       <p className={P}>
         If you have SOFA status and a Korean case has started, the natural first question is
-        whether JAG can represent you in a Korean court. The short answer is no. The useful
-        answer is longer, because judge advocates are involved in a Korean case in several ways —
-        only not as your advocate in the Korean room.
+        whether JAG can represent you in a Korean court. &ldquo;JAG&rdquo; is short for the Judge
+        Advocate General&rsquo;s Corps; an individual military lawyer is a judge advocate, and
+        the ones you can walk in and see work at your installation legal office. The short answer
+        is no. The useful answer is longer, because judge advocates are involved in a Korean case
+        in several ways — only not as your advocate in the Korean room.
       </p>
       <p className={P}>
         This guide sets out what the published regulations say military lawyers do in a Korean
