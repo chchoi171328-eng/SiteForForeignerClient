@@ -1697,6 +1697,54 @@ Agency (중대범죄수사청)"로 병기.
 - 생성: Artlist GPT Image 2, 16:9 medium, 2장 × 150 credits — **호출 전 사용자 승인 받고 confirmCost** (정상 절차)
 - 검증: 인물·얼굴 없음 / 읽을 수 있는 글자·한글 없음(배경 책등은 흐린 무늬) / 법봉·저울·수갑 없음 / 위협적 구도 아님 — 통과
 
+## 42. SOFA Families, Civilians, and Contractors (USFK·SOFA PART D-3·4 통합)
+`/guides/criminal-defense/sofa-family-civilians-contractors-korean-police` · tags: usfk-sofa · Reviewed 2026-11
+
+### 작성 취지 (사용자 협의 2026-11-30)
+- 지침서 3번(계약직·군무원)과 4번(가족)은 내용의 대부분이 서로 겹치고 #40의
+  신분별 표와도 겹쳐, **한 편으로 합쳤다**. 독자는 "군복을 입지 않은 SOFA 신분자".
+- 주제를 비용이 아니라 "한국 경찰이 연락했을 때 첫 단계"로 잡았다: 연락 경로,
+  먼저 연락할 곳, 신분별 차이. 비용 세부는 #40으로, SOFA rep 세부는 #41로 넘긴다.
+- 제목에 SOFA를 넣어 일반 외국인 가족용 글로 읽히지 않게 했다 (사용자 지적).
+  metaTitle에 "Military Spouses, DoD Civilians, and Contractors" 세 검색어.
+- PART D는 5편이 아니라 4편으로 끝난다 (남은 것: 교통사고).
+
+### 근거 (Reg 1-44 2021-04-26판·AR 27-50 원문 대조, 2026-11-30)
+| 본문 서술 | 원문 |
+|---|---|
+| 적용 대상, 가족은 국적 무관 | Reg 1-44 용어 "SOFA Persons. U.S. military personnel, members of the U.S. civilian component … and their dependents, U.S. residents who are employees of invited contractors, and their dependents, regardless of the dependents' nationality" |
+| SOFA rep 규정은 모든 신분에 동일 | "apply equally with respect to military members, civilian component members, invited contractor employees, and dependents" |
+| 요청 경로: 헌병대 → 지휘관·감독자·고용주·스폰서 | Agreed View: "delivered to the nearest area provost marshal/security police officer … will contact the commanding officer, supervisor, or employer of the individual, or the individual's sponsor"; 요청서에 성명·장소·시간 기재; 증인·피의자 모두 |
+| 출석 불가 시 다른 시간 제안 | 같은 Agreed View 4항 "illness or other similar reason … will propose … a time when the witness or suspect will be available" |
+| SOFA rep은 통상 스폰서 부대에서 | "normally be from the same assigned or attached unit of the suspect or the suspect's sponsor" |
+| 가족·군무원: 중대·공무 사건에서 가능, 가벼운 사건은 대체로 자비 | Reg 1-44 (#40 대조와 동일) |
+| 군무원 요청은 고용된 부대에서 처리, 요청은 본인이 | AR 27-50 "Requests … will be made by the eligible individual"; "for civilian employees and their dependents, to the GCM authority, or his designee, in the command in which the civilian is employed" |
+| 계약직: 불가, 소개 명단, 한국 정부의 변호인 선정 가능 | Reg 1-44 "U.S. law prohibits …; lawyer referral lists. Contractor employees or dependents who cannot afford a Korean lawyer may be appointed a Korean lawyer free of charge by the ROKG, under currently applicable provisions of ROK domestic law" |
+| 국선변호인 | 형사소송법 §33 — 예시 2개만, 요건 단정 안 함 (#40과 같은 수위). **규정은 제도명을 적지 않는다** ("appointed a Korean lawyer free of charge by the ROKG, under currently applicable provisions of ROK domestic law"). 이를 국선변호인으로 연결한 것은 작성자의 해석이며 본문에 그렇게 밝혔다. **변호사 확인(2026-11-30)**: 해당하는 제도는 국선변호인뿐이고, 법률구조공단을 포함해 경찰 조사 단계에 무료로 변호인을 붙여 주는 제도는 없다 구속된 경우에도 국선변호인은 구속적부심 등 법원 절차에서만 활동하고 조사에 동석하지 않는다 → 본문에 "구금 여부와 무관하게 경찰·검찰 조사에는 동석하지 않는다"를 명시 |
+
+### 서술 수위 (변호사 확인 요망)
+- **미성년 자녀 사건**: 지침서 금지 → 도입부에 "다루지 않는다"고만 밝혔다.
+- **고용·계약·체류 영향, 부대·회사의 조치**: 0건. 요청이 고용주를 거친다는 것은
+  규정이 적은 경로로만 서술했다.
+- **신분 판정**: "legal office에 확인"으로만. 한국인·제3국 배우자 FAQ도 규정의
+  정의 문구 + 확인 권고.
+- **경찰이 직접 연락한 경우(콜아웃)**: 담당자 정보를 받고 통상 경로로 요청해 달라고
+  한 뒤 legal office·변호사에게 연락하라는 실무 조언. 규정 문구가 아니다.
+- **참고인의 SOFA rep**: 규정의 입회 요건은 "accused or suspected"에 대해 적혀
+  있음을 그대로 썼다. 참고인의 변호사 동행은 "can ask to have"로 완충.
+- **가족의 legal office 이용 범위**: 단정하지 않고 "직접 물어라"로 썼다.
+- 관할·통보 예측 0건, 군법 조언 0건, 판례 0건, 수행 경험 서술 0건, KATUSA 0건.
+- 기한 박스 없음(해당 기한 없음).
+
+### 보류(PENDING REVIEW) 항목
+- 없음
+
+### 이미지
+- 히어로 `/assets/guides/sofa-family-hero.jpg` — 아침 빛의 식탁 위에 엎어 둔 휴대폰과 컵 (1600×900)
+- 본문 `/assets/guides/sofa-family-waiting.jpg` — 사무실 대기 공간의 빈 의자 둘과 화분 (1600×900)
+- 생성: Artlist GPT Image 2, 16:9 medium, 2장 × 150 credits — **호출 전 사용자 승인 받고 confirmCost** (정상 절차)
+- 검증: 인물·얼굴 없음 / 읽을 수 있는 글자·한글·화면 내용 없음 / 법봉·저울·수갑 없음 — 통과
+
 ## 갱신 이력 — 2026-11 USFK·SOFA 허브 연결 (기존 가이드 6편 보강)
 
 신규 가이드가 아니라 기존 SOFA 문단·FAQ의 부분 수정이다. 6편 모두 reviewed 2026-11.

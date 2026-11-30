@@ -47,6 +47,7 @@ import ConsensualVsMediatedDivorce from './bodies/consensual-vs-mediated-divorce
 import DivorcingAKoreanSpouseFromAbroad from './bodies/divorcing-a-korean-spouse-from-abroad'
 import WhoPaysForAKoreanLawyerSofa from './bodies/who-pays-for-a-korean-lawyer-sofa'
 import SofaRepAtKoreanPoliceQuestioning from './bodies/sofa-rep-at-korean-police-questioning'
+import SofaFamilyCiviliansContractorsKoreanPolice from './bodies/sofa-family-civilians-contractors-korean-police'
 
 /** The six field keys — identical to the core practice-area slugs. */
 export const GUIDE_FIELDS = [
@@ -580,6 +581,20 @@ export const GUIDES: Guide[] = [
     related: ['police-interview-rights-and-interpreters', 'who-pays-for-a-korean-lawyer-sofa', 'received-a-police-summons'],
     tags: ['usfk-sofa'],
     body: SofaRepAtKoreanPoliceQuestioning,
+  },
+  {
+    slug: 'sofa-family-civilians-contractors-korean-police',
+    field: 'criminal-defense',
+    listingTitle: 'SOFA Families, Civilians, and Contractors',
+    metaTitle:
+      'Military Spouses, DoD Civilians, and Contractors Under SOFA — When Korean Police Contact You, and What Differs by Status',
+    metaDescription:
+      'Under SOFA but not in uniform? How a Korean police request reaches a military spouse, DoD civilian or contractor, who to call first, and what differs.',
+    reviewed: '2026-11',
+    thumbnail: '/assets/guides/sofa-family-hero.jpg',
+    related: ['sofa-rep-at-korean-police-questioning', 'who-pays-for-a-korean-lawyer-sofa', 'police-interview-rights-and-interpreters'],
+    tags: ['usfk-sofa'],
+    body: SofaFamilyCiviliansContractorsKoreanPolice,
   },
   {
     slug: 'move-out-checklist-and-deadlines',
