@@ -1692,6 +1692,12 @@ USFK Reg 1-44 (26 April 2021판, 사용자가 받은 PDF로 대조 2026-11-30) �
 - **DoDI 5525.01**: 6개 기준·"may" 일치. UCMJ 비적용자는 "cases of exceptional interest"로 적혀 있으나 Reg 1-44가 주한미군에 대해 위와 같이 구체화하고 있어 페이지는 Reg 1-44 문구를 따른다.
 - 국선변호인: 형사소송법 제33조. 본문에서 요건을 단정하지 않았다.
 
+## 갱신 이력 — 2026-11-30 허브에 "JAG" 용어 추가
+- 사이트에 "JAG"라는 단어가 없어 "Can JAG represent me in a Korean court" 질의를 받을 곳이 없었다 (사용자 협의).
+- 허브 역할 표의 행 이름을 "Your installation legal office (JAG)"로, 표 아래에 질문과 답 한 문단을 추가했다.
+- "The U.S. representative" 행에 현장 통칭 "(often called the “SOFA rep”)"를 병기했다 (사용자 지시). 이외 변경 없음.
+- 근거: Reg 1-44 "will provide assistance in the selection and employment of counsel", 허브 지침의 "Military attorneys are not licensed to appear before Korean courts".
+
 ## 갱신 이력 — 2026-10-02 수사·기소 분리 체제 반영 (전수 점검)
 검찰청 폐지·공소청 출범(2026-10-02)에 맞춰 전체 가이드·사이트 페이지의
 검찰·검사 서술 30여 곳을 대조. 공소청법상 검사 직무(기소 여부 결정·공소유지·

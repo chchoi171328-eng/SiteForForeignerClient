@@ -50,7 +50,7 @@ const ROLES: { who: string; sub?: string; does: string; doesNot: string }[] = [
     doesNot: 'Does not advise on the UCMJ, Article 15, or administrative action',
   },
   {
-    who: 'Your installation legal office',
+    who: 'Your installation legal office (JAG)',
     does: 'Explains your rights under the SOFA and the U.S.-side process; handles the request if you ask for U.S.-funded Korean counsel',
     doesNot: 'Military attorneys are not licensed to appear before Korean courts',
   },
@@ -62,6 +62,7 @@ const ROLES: { who: string; sub?: string; does: string; doesNot: string }[] = [
   },
   {
     who: 'The U.S. representative',
+    sub: '(often called the “SOFA rep”)',
     does: 'Is present whenever Korean authorities question someone with SOFA status, and makes sure you know your rights',
     doesNot: 'Is an observer for the command — not your adviser, and not your lawyer',
   },
@@ -274,6 +275,13 @@ export default function Page() {
             representative who sits in on Korean police questioning represents the command, and a
             trial observer is expressly not a member of the defense. In the Korean proceeding, the
             one person whose job is to represent you is the Korean attorney you choose.
+          </p>
+          {/* "JAG" search term (user decision 2026-11-30): the question and its answer in plain words. */}
+          <p className="text-gray-700 leading-relaxed mt-4">
+            So can JAG — the Judge Advocate General&rsquo;s Corps, the military lawyers at your
+            legal office — represent you in a Korean court? No. Military attorneys are not licensed
+            to appear there. What they do is explain your rights and the U.S.-side process, and
+            help you select and retain a Korean attorney who can.
           </p>
         </section>
 
