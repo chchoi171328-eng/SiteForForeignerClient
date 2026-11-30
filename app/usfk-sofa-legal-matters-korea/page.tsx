@@ -62,6 +62,7 @@ const ROLES: { who: string; sub?: string; does: string; doesNot: string }[] = [
   },
   {
     who: 'The U.S. representative',
+    sub: '(often called the “SOFA rep”)',
     does: 'Is present whenever Korean authorities question someone with SOFA status, and makes sure you know your rights',
     doesNot: 'Is an observer for the command — not your adviser, and not your lawyer',
   },
