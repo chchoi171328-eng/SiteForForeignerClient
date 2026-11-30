@@ -37,7 +37,7 @@ Procedural assertions:
 - [ ] A suspect may read the written record of their interview before signing and request corrections.
 - [ ] Evidence and written statements can be submitted before the police refer/close decision.
 - [ ] Sentencing material, restitution/settlement with a complainant, and written arguments can be submitted before the prosecutor's disposition.
-- [ ] Prosecutors sometimes question suspects directly after referral.
+- [ ] Prosecutors do not question suspects directly (investigation/indictment split in force from 2026-10-02); they decide on the police file and may ask for an account only to confirm facts.
 - [ ] A departure restriction can be imposed during an investigation in some cases. ⚠️ (FAQ: "Can I leave Korea while the investigation is ongoing?")
 - [ ] Police interviews are conducted in Korean, with interpretation arranged where needed. ⚠️
 - [ ] A person is not obliged to answer questions in a way that incriminates them. ⚠️

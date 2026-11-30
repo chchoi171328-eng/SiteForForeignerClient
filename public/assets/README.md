@@ -5,7 +5,7 @@
 
 | 파일 | 슬롯 | 비고 |
 |---|---|---|
-| hero-window-court.jpg (1920x1080) | 홈 히어로 | 법원·검찰청 정면 와이드. 시네마그래프 소스 겸용 |
+| hero-window-court.jpg (1920x1080) | 홈 히어로 | 법원·공소청 정면 와이드(촬영 당시 건물 간판은 검찰청). 시네마그래프 소스 겸용 |
 | window-court-night.jpg (1920x1080) | 예비 (분야 헤더 대안·무드 변주) | 야간 점등 버전 |
 | office-consult-wide.jpg (1600x900) | About 상단 | 상담실 + 창밖 법원 |
 | office-consult-detail.jpg (1200x628) | Contact | 화이트보드룸 (Sol & Luna 레터링) |

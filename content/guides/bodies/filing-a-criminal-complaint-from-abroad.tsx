@@ -1,7 +1,7 @@
 // Guide body: Filing a Criminal Complaint in Korea From Abroad
 // Authored via the english-guide-writer skill workflow (#30, from-abroad series).
 // Written against the investigation/prosecution separation in force from 2026-10-02
-// (complaints go to the police; the prosecution office decides charges) — see REVIEW-GUIDES.md.
+// (complaints go to the police; the Public Prosecution Service decides charges) — see REVIEW-GUIDES.md.
 
 import Image from 'next/image'
 import Link from 'next/link'
@@ -43,8 +43,8 @@ export default function FilingACriminalComplaintFromAbroad() {
           </li>
           <li>
             Complaints are filed <strong>with the police</strong>, who investigate and are expected
-            to decide within <strong>3 months</strong> whether to send the case to the prosecution
-            office; the prosecution office then decides whether to charge.
+            to decide within <strong>3 months</strong> whether to send the case to the Public
+            Prosecution Service, which then decides whether to charge.
           </li>
           <li>
             For offences prosecutable only on complaint, the clock is{' '}
@@ -76,7 +76,7 @@ export default function FilingACriminalComplaintFromAbroad() {
         Procedure Act <span lang="ko">(형사소송법)</span>, together with the Criminal Act{' '}
         <span lang="ko">(형법)</span> that defines the offences. One structural fact matters
         before anything else: as of October 2026, Korea separates investigation from
-        prosecution — the police investigate; a prosecution office{' '}
+        prosecution — the police investigate; the Public Prosecution Service{' '}
         <span lang="ko">(공소청)</span> decides whether to charge. This guide follows that
         sequence from a complainant&rsquo;s chair abroad.
       </p>
@@ -167,11 +167,11 @@ export default function FilingACriminalComplaintFromAbroad() {
           },
           {
             title: 'Referral — or non-referral',
-            body: 'The police either send the case to the prosecution office or decide not to. A non-referral must be notified to you in writing within 7 days of the record being forwarded (art. 245-6) — the notice that starts your objection clock (section 4).',
+            body: 'The police either send the case to the Public Prosecution Service or decide not to. A non-referral must be notified to you in writing within 7 days of the record being forwarded (art. 245-6) — the notice that starts your objection clock (section 4).',
           },
           {
             title: 'The charging decision',
-            body: 'The prosecution office decides whether to indict, and must notify you of its decision within 7 days (art. 258); you can demand written reasons for a non-indictment (art. 259).',
+            body: 'The Public Prosecution Service decides whether to indict, and must notify you of its decision within 7 days (art. 258); you can demand written reasons for a non-indictment (art. 259).',
           },
           {
             title: 'Trial',
@@ -199,14 +199,14 @@ export default function FilingACriminalComplaintFromAbroad() {
         <strong>A police non-referral</strong> is not the end. As complainant you may object to
         the head of the police unit within <strong>3 months</strong> of receiving the notice —
         extendable for good cause, but never beyond 6 months of the record&rsquo;s forwarding —
-        and the case must then be sent to the prosecution office (art. 245-7). The prosecutor,
+        and the case must then be sent to the Public Prosecution Service (art. 245-7). The prosecutor,
         in turn, can require the police to reinvestigate.
       </p>
       <p className={P}>
         <strong>A prosecutor&rsquo;s non-indictment</strong> has its own ladder. First, an appeal
-        within <strong>30 days</strong> of the notice, filed through the prosecution office that
-        decided and heard by the regional office above it (Public Prosecution Office Act art.
-        57). If that is rejected, a complainant may apply to the High Court within{' '}
+        within <strong>30 days</strong> of the notice, filed through the office that decided and
+        heard by the regional office above it (Prosecution Service Act{' '}
+        <span lang="ko">(공소청법)</span> art. 57). If that is rejected, a complainant may apply to the High Court within{' '}
         <strong>10 days</strong> of the rejection notice for a judicial order to prosecute
         (Criminal Procedure Act art. 260). Each step is a written filing your representative
         makes; none requires you in Korea.
@@ -355,7 +355,7 @@ export default function FilingACriminalComplaintFromAbroad() {
           },
           {
             when: '30 days',
-            what: 'From notice of a non-indictment — the appeal to the regional prosecution office (Public Prosecution Office Act art. 57).',
+            what: 'From notice of a non-indictment — the appeal to the regional office of the Public Prosecution Service (Prosecution Service Act art. 57).',
           },
           {
             when: '10 days',
@@ -405,7 +405,7 @@ export default function FilingACriminalComplaintFromAbroad() {
             a: (
               <p>
                 The police are expected to decide on referral within 3 months of receipt, and
-                the prosecution office then has its own review; straightforward cases with a
+                the Public Prosecution Service then has its own review; straightforward cases with a
                 reachable suspect can move within that frame, while cases needing bank records,
                 multiple victims, or an absent suspect run longer. A case with no real step for
                 6 months without good reason can be challenged, and that right is worth using.
@@ -441,7 +441,7 @@ export default function FilingACriminalComplaintFromAbroad() {
 
       <p className="text-sm text-gray-500 leading-relaxed mt-10">
         Written by Attorney Chulho Choi (SOL &amp; LUNA / Law Firm Myeong, KBA-registered specialist
-        in Civil and Criminal Law). Reviewed as of October 2026. Updated when laws change.
+        in Civil and Criminal Law). Reviewed as of November 2026. Updated when laws change.
       </p>
     </>
   )

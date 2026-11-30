@@ -469,7 +469,7 @@ export const GUIDES: Guide[] = [
       'Filing a Criminal Complaint in Korea From Abroad — Who Can File, Where It Goes, and What Follows',
     metaDescription:
       'How to file a Korean criminal complaint from abroad: filing through a representative, the police investigation, the 3-month and 30-day review deadlines, compensation orders, and what needs you in Korea.',
-    reviewed: '2026-10',
+    reviewed: '2026-11',
     thumbnail: '/assets/guides/complaint-abroad-hero.jpg',
     related: ['hapui-settlement-in-criminal-cases', 'received-a-police-summons', 'summary-orders-and-formal-trial'],
     tags: ['from-abroad'],

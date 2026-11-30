@@ -104,7 +104,7 @@ export default function LeftKoreaWithACaseStillOpen() {
         An investigation needs a reachable suspect. When the police cannot locate you — or know
         you to be abroad for an extended period — they do not close the case; they{' '}
         <Term ko="수사중지">suspend it (susa jungji)</Term>, and a file already with the
-        prosecution office can likewise be placed on hold rather than decided. A suspended file
+        Public Prosecution Service can likewise be placed on hold rather than decided. A suspended file
         is dormant, not dead: it carries the facts gathered so far and resumes when the reason
         for suspending it — your absence — ends.
       </p>

@@ -153,7 +153,7 @@ const NON_CRIMINAL_LINKS = [
 const WHY_US = [
   'You speak with the attorney himself, in English — no staff intake, no interpreter in between.',
   'Attorney Choi did his own military service as a KATUSA — a Korean Army soldier assigned to a U.S. Army unit — with the 2nd Infantry Division. A chain of command and a legal office are not things you will have to explain to him.',
-  'Our office is across the street from the Pyeongtaek courthouse and prosecutors’ office, where cases from the Humphreys and Osan Air Base areas are handled.',
+  'Our office is across the street from the Pyeongtaek courthouse and Public Prosecution Service office, where cases from the Humphreys and Osan Air Base areas are handled.',
   'He is a KBA-registered specialist in Civil Law and Criminal Law, and our fees are published.',
   'Stationed elsewhere — Daegu, Kunsan, Camp Casey? Consultations are available by video or phone. Whether we are the right firm for a case in a distant court is something we tell you honestly at the consultation.',
 ]

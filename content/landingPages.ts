@@ -347,7 +347,7 @@ export const LANDING_PAGES: LandingPage[] = [
         ],
         image: {
           src: '/assets/hero-window-court.jpg',
-          alt: 'The Pyeongtaek courthouse and prosecutors’ office — the court with jurisdiction over Anseong — seen from the SOL & LUNA office window',
+          alt: 'The Pyeongtaek courthouse and Public Prosecution Service office — the court with jurisdiction over Anseong — seen from the SOL & LUNA office window',
           caption:
             'The court that hears Anseong cases, photographed from our office window. When your case has a hearing, this is the building.',
         },
