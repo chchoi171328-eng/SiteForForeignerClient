@@ -45,6 +45,7 @@ import UnpaidWagesAfterLeavingKorea from './bodies/unpaid-wages-after-leaving-ko
 import PaternityAndChildSupportFromAbroad from './bodies/paternity-and-child-support-from-abroad'
 import ConsensualVsMediatedDivorce from './bodies/consensual-vs-mediated-divorce'
 import DivorcingAKoreanSpouseFromAbroad from './bodies/divorcing-a-korean-spouse-from-abroad'
+import WhoPaysForAKoreanLawyerSofa from './bodies/who-pays-for-a-korean-lawyer-sofa'
 
 /** The six field keys — identical to the core practice-area slugs. */
 export const GUIDE_FIELDS = [
@@ -550,6 +551,20 @@ export const GUIDES: Guide[] = [
     thumbnail: '/assets/guides/summary-order-hero.jpg',
     related: ['received-a-police-summons', 'dui-in-korea', 'hapui-settlement-in-criminal-cases'],
     body: SummaryOrdersAndFormalTrial,
+  },
+  {
+    slug: 'who-pays-for-a-korean-lawyer-sofa',
+    field: 'criminal-defense',
+    listingTitle: 'Who Pays for a Korean Lawyer?',
+    metaTitle:
+      "Who Pays for a Korean Lawyer in a SOFA Criminal Case — U.S.-Funded Counsel, Who Qualifies, and What It Doesn't Cover",
+    metaDescription:
+      'In a Korean criminal case under SOFA, the U.S. Government may pay for your Korean lawyer. Who may qualify by status, who decides, and what it never covers.',
+    reviewed: '2026-11',
+    thumbnail: '/assets/guides/who-pays-hero.jpg',
+    related: ['received-a-police-summons', 'hapui-settlement-in-criminal-cases', 'police-interview-rights-and-interpreters'],
+    tags: ['usfk-sofa'],
+    body: WhoPaysForAKoreanLawyerSofa,
   },
   {
     slug: 'move-out-checklist-and-deadlines',
