@@ -1658,10 +1658,21 @@ Agency (중대범죄수사청)"로 병기.
 | police-interview-rights-and-interpreters | 1번 H2 끝에 Callout (미국 측 대표는 조언자 아님) |
 | exit-bans-during-investigation, left-korea-with-a-case-still-open | 기존 SOFA 문단 끝에 허브 링크 1줄 |
 
-검증·변호사 확인 요청:
-- USFK Reg 1-44 본문은 작업 환경에서 usfk.mil 접속이 막혀 직접 열람하지 못했다. 2021-04-26판 이후 개정판은 검색으로 발견되지 않았으나 발행물 페이지 확인은 못 했다. 규정 내용 서술(선택권, 미국 측 대표, 재판 참관인, 신분별 지원)은 지침서 문구에 의존한다.
-- 미국 측 대표를 "command 측 참관인"으로 쓴 부분: USFK Reg 190-50(2017)은 "impartial observer"로 적는다는 검색 결과가 있다. Reg 1-44 원문 표현과 대조 필요.
-- 벌금·배상 제외: 32 CFR part 845의 "will not include the payment of fines or civil damages" (검색 발췌로 확인, eCFR 직접 열람 불가). AR 27-50 원문은 미확인.
+원문 대조 (2026-11-30, 원문 직접 열람):
+
+| 페이지 서술 | 원문 | 결과 |
+|---|---|---|
+| 미국 정부가 변호사 보수 등을 부담할 수 있다 (may) | 10 U.S.C. § 1037(a) "the Secretary concerned may employ counsel, and pay counsel fees, court costs, bail, and other expenses incident to the representation" — UCMJ 대상자와 "employed by or accompanying the armed forces" 포함 | 일치 |
+| 벌금·배상은 지원 대상이 아니다 | 32 CFR 845.7(a), AR 27-50/SECNAVINST 5820.4G 2장 "Expenses will not include the payment of fines or civil damages, directly or indirectly"; "Payment of fines is not authorized" | 일치 |
+| 변호사는 본인이 고르고, 본인을 대리한다 | AR 27-50 "The selection of individual trial or appellate counsel will be made by the defendant. Such counsel will represent the individual defendant and not the U.S. Government." | 일치 — 단 아래 ① |
+| 재판 참관인은 변호인단이 아니다 | AR 27-50 "Not be considered as members of the defense team" | 일치 |
+| 군무원·가족도 대상이 될 수 있다 / 계약직은 불가 | AR 27-50 2장: civilian personnel·dependents 포함, "will not be used to provide legal representation to indirect hire and contractor employees, or their dependents" | 일치 ("U.S. law prohibits"는 Reg 1-44 표현으로 미확인) |
+| 중대·공무 사건 | AR 27-50·32 CFR 845.4: 공무 수행 중 행위, 통상 구금형이 선고되는 사건, 사형 가능 사건 등 6개 기준 | 방향 일치 |
+
+원문과 어긋나거나 확인하지 못한 점 (변호사 확인 요청):
+- ① **"approved lists"**: AR 27-50와 32 CFR 845.7은 지원 대상 변호사를 "approved lists of attorneys"에서 고른다고 적는다. 페이지는 "The choice is yours"와 "accepts cases under the U.S. Government counsel-fee arrangement when your command approves it"로 쓰고 있어, 명단 등재가 전제인지 확인 필요.
+- ② **승인 주체**: AR 27-50은 GCM 관할권을 가진 장교 또는 그 지정자를 approval authority로 적는다. 페이지의 "Staff Judge Advocate decides"는 Reg 1-44 서술로 미확인.
+- ③ **USFK Reg 1-44, DoDI 5525.01**: usfk.mil·esd.whs.mil이 작업 환경의 접속을 거부(Access Denied)해 열람 실패. 판본, 미국 측 대표의 지위("command 측 참관인"), 신분별 표의 세부 문구, 출석 요구의 미군 채널 경유는 여전히 지침서 문구에 의존.
 - 국선변호인: 형사소송법 제33조. 본문에서 요건을 단정하지 않았다.
 
 ## 갱신 이력 — 2026-10-02 수사·기소 분리 체제 반영 (전수 점검)
