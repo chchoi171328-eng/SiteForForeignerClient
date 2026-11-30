@@ -27,6 +27,7 @@ const LINK = 'text-navy-900 underline decoration-gold-400 underline-offset-2 hov
 const REG_URL =
   'https://www.usfk.mil/Resources/Publications/'
 const USC_URL = 'https://www.law.cornell.edu/uscode/text/10/1037'
+const AR_URL = 'https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/r27_50.pdf'
 const DODI_URL = 'https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/552501p.pdf'
 
 export default function WhoPaysForAKoreanLawyerSofa() {
@@ -279,6 +280,19 @@ export default function WhoPaysForAKoreanLawyerSofa() {
         ]}
       />
       <p className={P}>
+        If funding is approved, the contract is not between you and the lawyer. Under the joint
+        service regulation that the USFK regulation points to (
+        <a href={AR_URL} target="_blank" rel="noopener noreferrer" className={LINK}>
+          AR 27-50 / SECNAVINST 5820.4G
+        </a>
+        ), the command enters into a written contract, on behalf of the United States, with the
+        lawyer you selected. That contract covers the case in the court of first instance only;
+        an appeal needs a supplemental agreement. The same regulation says fees should not exceed
+        what a Korean client would pay in similar circumstances. So expect the lawyer you choose
+        to have registration and payment paperwork to complete with the legal office — and none
+        of it changes whose lawyer it is.
+      </p>
+      <p className={P}>
         This guide does not describe how long a decision takes or how often requests are granted
         — those are not published in a form anyone outside the command can responsibly quote.
         For what the questioning itself involves, see{' '}
@@ -482,6 +496,10 @@ export default function WhoPaysForAKoreanLawyerSofa() {
         ;{' '}
         <a href={DODI_URL} target="_blank" rel="noopener noreferrer" className={LINK}>
           DoD Instruction 5525.01
+        </a>
+        ;{' '}
+        <a href={AR_URL} target="_blank" rel="noopener noreferrer" className={LINK}>
+          AR 27-50 / SECNAVINST 5820.4G, Status of Forces Policies, Procedures, and Information
         </a>
         . Your legal office is the authority on the U.S. side; nothing here is advice on military
         law.
