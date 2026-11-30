@@ -280,8 +280,9 @@ export default function SofaFamilyCiviliansContractorsKoreanPolice() {
         <Term ko="국선변호인">court-appointed defense counsel</Term> under the Criminal Procedure
         Act (art. 33). It is decided by the Korean court, in certain situations — for example
         where a defendant is detained, or asks for one because they cannot afford a lawyer — and
-        it is tied mainly to the trial stage and to detention. Do not plan a police interview
-        around it.
+        it is tied mainly to the trial stage and to detention. For an ordinary police interview,
+        where you have not been detained, it does not put a lawyer in the room with you. If you
+        want one there, you retain one.
       </p>
       <p className={P}>
         All of this concerns criminal cases. A lease, a deposit, money owed, or a divorce runs
@@ -374,9 +375,9 @@ export default function SofaFamilyCiviliansContractorsKoreanPolice() {
                 The regulation says lawyer referral lists are provided, and that a contractor
                 employee or dependent who cannot afford a Korean lawyer may be appointed one by
                 the Korean government under Korean law. That appointment is a Korean court
-                decision in certain situations, so ask a Korean lawyer or the legal office early
-                whether it could apply to you — and ask Korean lawyers for their fee in writing
-                before you decide you cannot afford one.
+                decision tied mainly to the trial stage and to detention; it does not supply a
+                lawyer for an ordinary police interview. So ask Korean lawyers for their fee in
+                writing before you decide you cannot afford one for that stage.
               </p>
             ),
           },
