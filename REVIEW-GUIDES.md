@@ -1720,7 +1720,7 @@ Agency (중대범죄수사청)"로 병기.
 | 가족·군무원: 중대·공무 사건에서 가능, 가벼운 사건은 대체로 자비 | Reg 1-44 (#40 대조와 동일) |
 | 군무원 요청은 고용된 부대에서 처리, 요청은 본인이 | AR 27-50 "Requests … will be made by the eligible individual"; "for civilian employees and their dependents, to the GCM authority, or his designee, in the command in which the civilian is employed" |
 | 계약직: 불가, 소개 명단, 한국 정부의 변호인 선정 가능 | Reg 1-44 "U.S. law prohibits …; lawyer referral lists. Contractor employees or dependents who cannot afford a Korean lawyer may be appointed a Korean lawyer free of charge by the ROKG, under currently applicable provisions of ROK domestic law" |
-| 국선변호인 | 형사소송법 §33 — 예시 2개만, 요건 단정 안 함 (#40과 같은 수위) |
+| 국선변호인 | 형사소송법 §33 — 예시 2개만, 요건 단정 안 함 (#40과 같은 수위). **규정은 제도명을 적지 않는다** ("appointed a Korean lawyer free of charge by the ROKG, under currently applicable provisions of ROK domestic law"). 이를 국선변호인으로 연결한 것은 작성자의 해석이며 본문에 그렇게 밝혔다 — 변호사 확인 요망 |
 
 ### 서술 수위 (변호사 확인 요망)
 - **미성년 자녀 사건**: 지침서 금지 → 도입부에 "다루지 않는다"고만 밝혔다.

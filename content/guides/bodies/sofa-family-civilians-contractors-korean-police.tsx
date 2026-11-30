@@ -274,7 +274,9 @@ export default function SofaFamilyCiviliansContractorsKoreanPolice() {
         </Link>
       </p>
       <p className={P}>
-        On the Korean side, the mechanism the regulation refers to is the{' '}
+        The regulation does not name the Korean mechanism; it says only &ldquo;under currently
+        applicable provisions of ROK domestic law.&rdquo; In Korean law, the provision that fits
+        that description is the{' '}
         <Term ko="국선변호인">court-appointed defense counsel</Term> under the Criminal Procedure
         Act (art. 33). It is decided by the Korean court, in certain situations — for example
         where a defendant is detained, or asks for one because they cannot afford a lawyer — and
