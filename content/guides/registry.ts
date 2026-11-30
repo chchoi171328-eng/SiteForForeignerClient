@@ -46,7 +46,7 @@ import PaternityAndChildSupportFromAbroad from './bodies/paternity-and-child-sup
 import ConsensualVsMediatedDivorce from './bodies/consensual-vs-mediated-divorce'
 import DivorcingAKoreanSpouseFromAbroad from './bodies/divorcing-a-korean-spouse-from-abroad'
 import WhoPaysForAKoreanLawyerSofa from './bodies/who-pays-for-a-korean-lawyer-sofa'
-import JagRoleInAKoreanCase from './bodies/jag-role-in-a-korean-case'
+import SofaRepAtKoreanPoliceQuestioning from './bodies/sofa-rep-at-korean-police-questioning'
 
 /** The six field keys — identical to the core practice-area slugs. */
 export const GUIDE_FIELDS = [
@@ -568,18 +568,18 @@ export const GUIDES: Guide[] = [
     body: WhoPaysForAKoreanLawyerSofa,
   },
   {
-    slug: 'jag-role-in-a-korean-case',
+    slug: 'sofa-rep-at-korean-police-questioning',
     field: 'criminal-defense',
-    listingTitle: 'JAG’s Role in a Korean Case',
+    listingTitle: 'The SOFA Rep at Police Questioning',
     metaTitle:
-      'What JAG Does in a Korean Criminal Case — Can JAG Represent You in a Korean Court, and Where a Korean Attorney Takes Over',
+      'The SOFA Rep at Korean Police Questioning — Who They Are, What They Do, and Why They Are Not Your Lawyer (or JAG)',
     metaDescription:
-      'A judge advocate cannot appear for you before Korean police or courts. What JAG does in a Korean case under SOFA, and where a Korean attorney takes over.',
+      'When Korean police question someone with SOFA status, a U.S. representative sits in. Who the SOFA rep is, what they do, why you still need a Korean lawyer.',
     reviewed: '2026-11',
-    thumbnail: '/assets/guides/jag-korean-court-hero.jpg',
-    related: ['who-pays-for-a-korean-lawyer-sofa', 'police-interview-rights-and-interpreters', 'received-a-police-summons'],
+    thumbnail: '/assets/guides/sofa-rep-hero.jpg',
+    related: ['police-interview-rights-and-interpreters', 'who-pays-for-a-korean-lawyer-sofa', 'received-a-police-summons'],
     tags: ['usfk-sofa'],
-    body: JagRoleInAKoreanCase,
+    body: SofaRepAtKoreanPoliceQuestioning,
   },
   {
     slug: 'move-out-checklist-and-deadlines',

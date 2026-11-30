@@ -1646,45 +1646,46 @@ Agency (중대범죄수사청)"로 병기.
 - 생성: Artlist GPT Image 2, 16:9 medium, 2장 × 150 credits — **호출 전 사용자 승인 받고 confirmCost** (정상 절차)
 - 검증: 인물·얼굴 없음 / 읽을 수 있는 글자·한글·화면 내용 없음(계산기 자판의 작은 숫자, 배경 책등의 흐린 무늬만 있음) / 법봉·저울 없음 — 통과
 
-## 41. JAG's Role in a Korean Case (USFK·SOFA PART D-2, 소형)
-`/guides/criminal-defense/jag-role-in-a-korean-case` · tags: usfk-sofa · Reviewed 2026-11
+## 41. The SOFA Rep at Police Questioning (USFK·SOFA PART D-2, 소형)
+`/guides/criminal-defense/sofa-rep-at-korean-police-questioning` · tags: usfk-sofa · Reviewed 2026-11
 
 ### 작성 취지 (사용자 협의 2026-11-30)
-- "대리할 수 있나"의 답은 한 줄이므로, 초점을 **한국 사건에서 JAG가 해 주는 일과
-  못 하는 일**로 옮겼다. 지침서의 가제 "Can JAG Represent Me in a Korean Court?"는
-  초점이 바뀌어 맞지 않고 질문형이라 listingTitle 규칙(짧은 주제명)에도 어긋나
-  "JAG's Role in a Korean Case"로 바꿨다. 검색 질의 "Can JAG represent you in a
-  Korean court"는 metaTitle과 본문 첫 문단에 남겼다.
-- 허브의 역할 표와 겹치지 않도록 표가 담지 못한 규정 세부만 다룬다. 조사 절차는
-  기존 경찰 조사 가이드로, 비용은 #40으로 넘긴다.
-- 소형 규격 (H2 4개, FAQ 4문항, 1,283 words).
+- 지침서의 2번 주제 "Can JAG Represent Me in a Korean Court?"는 답이 한 줄이고,
+  JAG가 한국 사건에서 하는 일(권리 설명·선임 지원·비용 처리)은 legal office의 일이라
+  허브·#40과 중복된다 → JAG 전용 가이드는 쓰지 않는다.
+- 대신 독자가 조사실에서 실제로 만나는 사람(규정상 U.S. representative, 현장 통칭
+  "SOFA rep" — 사용자 확인)을 주제로 삼았다. 사이트에 이 내용을 풀어 쓴 곳이 없었다.
+- "Can JAG represent you in a Korean court" 검색어는 §3(H2)와 metaTitle 끝에서 받고,
+  주 착지점은 허브로 둔다 (허브에 "JAG" 단어를 넣는 수정은 별도 브랜치).
+- 기존 경찰 조사 가이드(일반 외국인용 절차·권리)와는 독자·검색어가 다르다. 조사
+  절차는 그쪽으로 링크만 한다.
 
-### 근거 (원문 대조 완료, 2026-11-30)
+### 근거 (Reg 1-44 2021-04-26판·AR 27-50 원문 대조, 2026-11-30)
 | 본문 서술 | 원문 |
 |---|---|
-| SOFA 신분자는 모든 단계에서 한국 민간 변호사를 선택할 수 있다 | Reg 1-44 "entitled to select qualified Korean civilian attorneys to represent them at all stages" |
-| JA 기능: SOFA 권리 고지, 변호사 선임 지원 | Reg 1-44 "advising the accused of their rights under the U.S.-ROK SOFA, securing counsel"; "will provide assistance in the selection and employment of counsel" |
-| SJA가 변호사 비용 승인 권한 | Reg 1-44 "has the authority to approve funds for counsel, bail, and other costs" |
-| 군 법률 조언자: 사정이 허락하면 배정 가능, 한국 변호사와 함께 조언 | Reg 1-44 "If the occasion warrants and circumstances permit … may assign a JA officer as military legal advisor"; "will do so in conjunction with the Korean attorney" |
-| 조언자는 변호인의 책임을 맡지 않는다 | AR 27-50 "will not assume the responsibilities of the defense counsel or the trial observer. The legal advisor's primary function is to ensure that the accused is aware of his or her rights and obligations" |
-| 재판 참관인: JA 또는 정부 소속 민간 변호사, 요청 시 미국 정부 쪽 증인·증거 확보 지원, 변호인단 아님 | Reg 1-44 "U.S. Judge Advocates or civilian attorneys employed by the U.S. Government"; "Upon request, the observer will assist the court and defense counsel in obtaining witnesses and evidence available from USG sources"; "will not be a member of the defense team" |
-| 미국 측 대표: E-6 이상 또는 GS-6 이상, 통상 소속 부대, 친족 아님, command 대표·조언자 아님, 권리 확인 | Reg 1-44 해당 문단 (#40·허브 갱신 이력과 동일) |
-| 가족·군무원·계약직에도 동일 적용 | Reg 1-44 "apply equally with respect to military members, civilian component members, invited contractor employees, and dependents" |
+| 피의자 신분 조사 시 미국 측 대표 입회 필수 | "A U.S. representative must be present whenever persons having SOFA status, accused or suspected of an offense, are questioned by ROK authorities" |
+| E-6 이상 또는 GS-6 이상, 통상 소속 부대 | "a mature military member with the rank of E-6 or above or a mature civilian rated GS-6 or higher … normally be from the same assigned or attached unit of the suspect or the suspect's sponsor" |
+| 친족·수사 관계자 제외 | "must not be related to the suspect by blood or marriage. Law enforcement personnel involved in the criminal investigation … should not be appointed" |
+| legal office의 사전 교육, 24시간 대응, 1시간 내 출발, 원거리 시 인근 부대 임시 지정 | "previously briefed on their duties by the servicing legal office"; "24 hour-a-day response"; "enroute to the designated place within one hour after notification"; "commander of the nearest U.S. military installation will immediately appoint a U.S. representative on an interim basis" |
+| command 대표·공정한 참관인·조언자 아님 | "represent the command, not suspects. Representatives serve as impartial observers, not as advisors for suspects" |
+| 조사 전 확인하는 권리 6가지 | 원문 (a)~(f) 그대로 |
+| 조언·개입하지 않음 | "will neither advise the accused nor attempt to interject themselves into or interfere with the proceedings, except to the extent necessary to ensure that suspects are aware of their rights and are able to exercise them" |
+| 통역인 이의 | Agreed View No. 26: "If the suspect/accused, the US Representative, and/or the Trial Observer objects to a specific interpreter based on incompetency or prejudice, the Republic of Korea authorities will consider using any qualified interpreter" |
+| 변호인과 언제든 비밀 접견 | Agreed View: "a suspect has the right to consult confidentially at any time with his or her counsel at all preliminary investigations and examinations" |
+| 모든 신분에 동일 적용 | "apply equally with respect to military members, civilian component members, invited contractor employees, and dependents" |
+| 군 법률 조언자·재판 참관인 | Reg 1-44·AR 27-50 (JAG 초안 때 대조한 문장과 동일) |
 
 ### 서술 수위 (변호사 확인 요망)
-- "Military attorneys are not licensed to appear before Korean courts" — 허브 지침
-  문구 그대로. 한국 변호사법 조문은 인용하지 않았다.
-- 군 측 변호인(TDS)은 역할 이름만. UCMJ·Article 15·행정 조치의 내용은 0건.
-- §2 끝 "미국 쪽 증인·기록이 필요하면 한국 변호사가 그 경로로 도움을 청할 수
-  있다" — 참관인 조항에서 끌어낸 실무 제안. 결과는 약속하지 않음.
-- §4 "두 변호사에게 서로의 존재를 알려라" — 규정의 "in conjunction with" 취지.
-  비밀유지·특권 범위는 서술하지 않았다.
-- 구금 시 방문은 지휘관 책임으로 적혀 있어 JAG의 일로 쓰지 않았다.
-- "SOFA rep": 규정 용어는 "U.S. representative"지만 현장에서는 본인을 SOFA Rep.으로
-  소개한다는 사용자 확인(2026-11-30)에 따라 통칭으로 병기했다. 재판 참관인의 자격
-  (JA 또는 정부 소속 민간 변호사)은 "the regulation says"로만 쓰고 실무를 단정하지 않았다.
-- 관할 문장은 기준표의 허용 문장만 사용. 통보·군 측 조치 예측 0건, 판례 0건,
-  수행 경험 서술 0건, KATUSA 서술 0건.
+- "SOFA rep"은 규정 용어가 아닌 현장 통칭. 본문에서 규정 용어와 병기했다.
+- 통역인 이의는 "will consider" 수위 — 교체를 약속하지 않음.
+- **FAQ 3 (부대에 전달되는가)**: 통보·군 측 조치 예측 금지 대상이라 "비공개라고
+  가정하지 말라, 부대가 어떻게 쓰는지는 legal office에 물어라"로만 썼다.
+- **FAQ 4 (대표 없이 조사가 시작되려 할 때)**: 규정상 입회 요건과 1시간 기준만 적고,
+  대표 없이 받은 진술의 한국법상 효력은 서술하지 않았다.
+- 구금·신병 인도·관할 관련 Agreed View 내용은 쓰지 않았다 (관할 예측 금지).
+- 군 측 변호인은 역할 이름만. 군법 조언 0건, 판례 0건, 수행 경험 서술 0건,
+  KATUSA 서술 0건.
+- 재판 참관인 자격은 "The regulation says … are to be"로 규정 귀속.
 - 기한 박스 없음(해당 기한 없음). 목차 없음(H2 4개, 소형).
 
 ### 보류(PENDING REVIEW) 항목
