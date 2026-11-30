@@ -46,6 +46,7 @@ import PaternityAndChildSupportFromAbroad from './bodies/paternity-and-child-sup
 import ConsensualVsMediatedDivorce from './bodies/consensual-vs-mediated-divorce'
 import DivorcingAKoreanSpouseFromAbroad from './bodies/divorcing-a-korean-spouse-from-abroad'
 import WhoPaysForAKoreanLawyerSofa from './bodies/who-pays-for-a-korean-lawyer-sofa'
+import SofaRepAtKoreanPoliceQuestioning from './bodies/sofa-rep-at-korean-police-questioning'
 
 /** The six field keys — identical to the core practice-area slugs. */
 export const GUIDE_FIELDS = [
@@ -565,6 +566,20 @@ export const GUIDES: Guide[] = [
     related: ['received-a-police-summons', 'hapui-settlement-in-criminal-cases', 'police-interview-rights-and-interpreters'],
     tags: ['usfk-sofa'],
     body: WhoPaysForAKoreanLawyerSofa,
+  },
+  {
+    slug: 'sofa-rep-at-korean-police-questioning',
+    field: 'criminal-defense',
+    listingTitle: 'The SOFA Rep at Police Questioning',
+    metaTitle:
+      'The SOFA Rep at Korean Police Questioning — Who They Are, What They Do, and Why They Are Not Your Lawyer (or JAG)',
+    metaDescription:
+      'When Korean police question someone with SOFA status, a U.S. representative sits in. Who the SOFA rep is, what they do, why you still need a Korean lawyer.',
+    reviewed: '2026-11',
+    thumbnail: '/assets/guides/sofa-rep-hero.jpg',
+    related: ['police-interview-rights-and-interpreters', 'who-pays-for-a-korean-lawyer-sofa', 'received-a-police-summons'],
+    tags: ['usfk-sofa'],
+    body: SofaRepAtKoreanPoliceQuestioning,
   },
   {
     slug: 'move-out-checklist-and-deadlines',

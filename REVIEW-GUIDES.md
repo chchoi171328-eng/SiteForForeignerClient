@@ -1646,6 +1646,57 @@ Agency (중대범죄수사청)"로 병기.
 - 생성: Artlist GPT Image 2, 16:9 medium, 2장 × 150 credits — **호출 전 사용자 승인 받고 confirmCost** (정상 절차)
 - 검증: 인물·얼굴 없음 / 읽을 수 있는 글자·한글·화면 내용 없음(계산기 자판의 작은 숫자, 배경 책등의 흐린 무늬만 있음) / 법봉·저울 없음 — 통과
 
+## 41. The SOFA Rep at Police Questioning (USFK·SOFA PART D-2, 소형)
+`/guides/criminal-defense/sofa-rep-at-korean-police-questioning` · tags: usfk-sofa · Reviewed 2026-11
+
+### 작성 취지 (사용자 협의 2026-11-30)
+- 지침서의 2번 주제 "Can JAG Represent Me in a Korean Court?"는 답이 한 줄이고,
+  JAG가 한국 사건에서 하는 일(권리 설명·선임 지원·비용 처리)은 legal office의 일이라
+  허브·#40과 중복된다 → JAG 전용 가이드는 쓰지 않는다.
+- 대신 독자가 조사실에서 실제로 만나는 사람(규정상 U.S. representative, 현장 통칭
+  "SOFA rep" — 사용자 확인)을 주제로 삼았다. 사이트에 이 내용을 풀어 쓴 곳이 없었다.
+- "Can JAG represent you in a Korean court" 검색어는 §3(H2)와 metaTitle 끝에서 받고,
+  주 착지점은 허브로 둔다 (허브에 "JAG" 단어를 넣는 수정은 별도 브랜치).
+- 기존 경찰 조사 가이드(일반 외국인용 절차·권리)와는 독자·검색어가 다르다. 조사
+  절차는 그쪽으로 링크만 한다.
+
+### 근거 (Reg 1-44 2021-04-26판·AR 27-50 원문 대조, 2026-11-30)
+| 본문 서술 | 원문 |
+|---|---|
+| 피의자 신분 조사 시 미국 측 대표 입회 필수 | "A U.S. representative must be present whenever persons having SOFA status, accused or suspected of an offense, are questioned by ROK authorities" |
+| E-6 이상 또는 GS-6 이상, 통상 소속 부대 | "a mature military member with the rank of E-6 or above or a mature civilian rated GS-6 or higher … normally be from the same assigned or attached unit of the suspect or the suspect's sponsor" |
+| 친족·수사 관계자 제외 | "must not be related to the suspect by blood or marriage. Law enforcement personnel involved in the criminal investigation … should not be appointed" |
+| legal office의 사전 교육, 24시간 대응, 1시간 내 출발, 원거리 시 인근 부대 임시 지정 | "previously briefed on their duties by the servicing legal office"; "24 hour-a-day response"; "enroute to the designated place within one hour after notification"; "commander of the nearest U.S. military installation will immediately appoint a U.S. representative on an interim basis" |
+| command 대표·공정한 참관인·조언자 아님 | "represent the command, not suspects. Representatives serve as impartial observers, not as advisors for suspects" |
+| 조사 전 확인하는 권리 6가지 | 원문 (a)~(f) 그대로 |
+| 조언·개입하지 않음 | "will neither advise the accused nor attempt to interject themselves into or interfere with the proceedings, except to the extent necessary to ensure that suspects are aware of their rights and are able to exercise them" |
+| 통역인 이의 | Agreed View No. 26: "If the suspect/accused, the US Representative, and/or the Trial Observer objects to a specific interpreter based on incompetency or prejudice, the Republic of Korea authorities will consider using any qualified interpreter" |
+| 변호인과 언제든 비밀 접견 | Agreed View: "a suspect has the right to consult confidentially at any time with his or her counsel at all preliminary investigations and examinations" |
+| 모든 신분에 동일 적용 | "apply equally with respect to military members, civilian component members, invited contractor employees, and dependents" |
+| 군 법률 조언자·재판 참관인 | Reg 1-44·AR 27-50 (JAG 초안 때 대조한 문장과 동일) |
+
+### 서술 수위 (변호사 확인 요망)
+- "SOFA rep"은 규정 용어가 아닌 현장 통칭. 본문에서 규정 용어와 병기했다.
+- 통역인 이의는 "will consider" 수위 — 교체를 약속하지 않음.
+- **FAQ 3 (부대에 전달되는가)**: 통보·군 측 조치 예측 금지 대상이라 "비공개라고
+  가정하지 말라, 부대가 어떻게 쓰는지는 legal office에 물어라"로만 썼다.
+- **FAQ 4 (대표 없이 조사가 시작되려 할 때)**: 규정상 입회 요건과 1시간 기준만 적고,
+  대표 없이 받은 진술의 한국법상 효력은 서술하지 않았다.
+- 구금·신병 인도·관할 관련 Agreed View 내용은 쓰지 않았다 (관할 예측 금지).
+- 군 측 변호인은 역할 이름만. 군법 조언 0건, 판례 0건, 수행 경험 서술 0건,
+  KATUSA 서술 0건.
+- 재판 참관인 자격은 "The regulation says … are to be"로 규정 귀속.
+- 기한 박스 없음(해당 기한 없음). 목차 없음(H2 4개, 소형).
+
+### 보류(PENDING REVIEW) 항목
+- 없음
+
+### 이미지
+- 히어로 `/assets/guides/sofa-rep-hero.jpg` — 탁자와 빈 의자 셋(하나는 옆으로 떨어져 있음)이 있는 조사실 (1600×900)
+- 본문 `/assets/guides/sofa-rep-statement.jpg` — 탁자 위 백지 서류 묶음과 뚜껑 닫힌 펜 (1600×900)
+- 생성: Artlist GPT Image 2, 16:9 medium, 2장 × 150 credits — **호출 전 사용자 승인 받고 confirmCost** (정상 절차)
+- 검증: 인물·얼굴 없음 / 읽을 수 있는 글자·한글 없음(배경 책등은 흐린 무늬) / 법봉·저울·수갑 없음 / 위협적 구도 아님 — 통과
+
 ## 갱신 이력 — 2026-11 USFK·SOFA 허브 연결 (기존 가이드 6편 보강)
 
 신규 가이드가 아니라 기존 SOFA 문단·FAQ의 부분 수정이다. 6편 모두 reviewed 2026-11.
