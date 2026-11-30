@@ -1687,7 +1687,7 @@ USFK Reg 1-44 (26 April 2021판, 사용자가 받은 PDF로 대조 2026-11-30) �
 | 한국 국선변호인 | 계약직 관련: "may be appointed a Korean lawyer free of charge by the ROKG, under currently applicable provisions of ROK domestic law" | 방향 일치 |
 
 남은 확인 사항 (변호사 확인 요청):
-- **Reg 1-44 링크 사망**: 페이지·가이드에 넣은 usfk.mil 주소가 사용자 브라우저에서 404. 사용자가 받은 파일명은 `USFK-Reg-1-44_Crim_Juris.pdf`로 다르다. 현재 주소로 교체 필요.
+- **Reg 1-44 링크**: 지침서의 PDF 직접 주소가 404여서, 사용자가 실제로 파일을 받은 USFK 발행물 목록 페이지(https://www.usfk.mil/Resources/Publications/)로 교체했다 (2026-11-30).
 - **피해자·고소인 행**: Reg 1-44에는 해당 서술이 없다. AR 27-50 2장은 본인이 원고인 사건에 사전 승인을 요구한다. "What the published regulation says, by status" 표 안에 있어 출처 귀속이 정확하지 않다.
 - **"approved lists"**: Reg 1-44는 "Korean counsel of their choice"로 적고 명단 요건을 직접 말하지 않지만, 선임·고용은 AR 27-50 2장에 따른다고 하고 그 장은 "approved lists"에서 고른다고 적는다. 실무 확인 필요.
 - **DoDI 5525.01**: 6개 기준·"may" 일치. UCMJ 비적용자는 "cases of exceptional interest"로 적혀 있으나 Reg 1-44가 주한미군에 대해 위와 같이 구체화하고 있어 페이지는 Reg 1-44 문구를 따른다.
