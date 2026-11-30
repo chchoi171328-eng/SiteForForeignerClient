@@ -97,7 +97,8 @@ const FUNDING: { status: string; funding: string }[] = [
 // - Reg 1-44 (26 April 2021): body text checked against the PDF supplied by the
 //   user — selection of counsel, the U.S. representative, the trial observer,
 //   funding by status, SJA approval and routing of requests all match. The
-//   usfk.mil link below returned 404 in the user's browser and needs replacing.
+//   direct PDF address returned 404, so the source links to the USFK
+//   Publications page, where the user downloaded the current file.
 // - Fines/damages: read in the originals — 32 CFR 845.7(a) and AR 27-50 /
 //   SECNAVINST 5820.4G ch. 2: expenses "will not include the payment of fines
 //   or civil damages, directly or indirectly".
@@ -163,8 +164,8 @@ const WHY_US = [
 const SOURCES = [
   {
     label:
-      'USFK Regulation 1-44, Criminal Jurisdiction Under Article XXII, Status of Forces Agreement (26 April 2021)',
-    href: 'https://www.usfk.mil/Portals/105/Documents/Publications/Regulations/USFK-Reg-1-44-Criminal-Jurisdiction-Under-Art-XXII-SOFA.pdf',
+      'USFK Regulation 1-44, Criminal Jurisdiction Under Article XXII, Status of Forces Agreement (26 April 2021) — listed on the USFK Publications page',
+    href: 'https://www.usfk.mil/Resources/Publications/',
   },
   {
     label: '10 U.S.C. § 1037 (Counsel before foreign judicial tribunals)',
