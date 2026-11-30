@@ -281,7 +281,7 @@ export default function SofaFamilyCiviliansContractorsKoreanPolice() {
         Act (art. 33). It is decided by the Korean court, in certain situations — for example
         where a defendant is detained, or asks for one because they cannot afford a lawyer. It
         works in court: at trial, and at court hearings on detention. It does not put a lawyer
-        in the room with you while police or prosecutors question you, whether or not you are
+        in the room with you while investigators question you, whether or not you are
         detained. If you want a lawyer there, you retain one.
       </p>
       <p className={P}>
