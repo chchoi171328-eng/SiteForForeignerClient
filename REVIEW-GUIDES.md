@@ -1749,10 +1749,24 @@ USFK Reg 1-44 (26 April 2021판, 사용자가 받은 PDF로 대조 2026-11-30) �
 - "The U.S. representative" 행에 현장 통칭 "(often called the “SOFA rep”)"를 병기했다 (사용자 지시). 이외 변경 없음.
 - 근거: Reg 1-44 "will provide assistance in the selection and employment of counsel", 허브 지침의 "Military attorneys are not licensed to appear before Korean courts".
 
-## 갱신 이력 — 2026-11-30 허브 표기 정렬 (공소청)
-- 허브 사무소 소개의 "prosecutors' office"를 사이트 표기 규칙(수사·기소 분리 체제, "prosecution office")에 맞춰 "prosecution office"로 고쳤다 (사용자 지시). 이외 변경 없음.
-- 같은 표현이 홈 히어로 사진 alt와 안성 페이지 사진 alt에 남아 있다 (이번 범위 밖, 보고만).
-- #40(Who Pays) §6의 국선변호인 문장을 고쳤다: "tied mainly to the trial stage and to detention" → 법원 절차(공판·구속 관련 심문)에서만 활동하고, 구금 여부와 무관하게 조사에는 동석하지 않는다 (변호사 확인 2026-11-30).
+## 갱신 이력 — 2026-11-30 공소청 영문 표기 일괄 정리
+공소청의 공식 영문 명칭이 **Public Prosecution Service (PPS)** 라는 보도를 사용자가
+확인해 주어, 10-02 전수 점검에서 "공식 영문 명칭 확정 시 일괄 교체"로 미뤄 둔
+항목을 정리했다. 사이트 전체의 검찰·검사 문구 81곳을 다시 대조했다.
+
+| 구분 | 위치 | 변경 |
+|---|---|---|
+| 건물 표기 | 홈 히어로 캡션·alt, 오시는 길 첫 문단, 안성 페이지 사진 alt, USFK·SOFA 허브 | "prosecutors' office" → "Public Prosecution Service office" |
+| 기관 표기 | #30 고소 가이드 9곳, #27 출국금지 1곳, #32 사건 남기고 출국 1곳, #3 출석요구 1곳 | "prosecution office" → "Public Prosecution Service" |
+| 법령명 | #30 고소 가이드 2곳 | "Public Prosecution Office Act" → "Public Prosecution Service Act (공소청법)" |
+| 서술 | #4 합의 가이드 도입부 | "prosecutors ask whether you have settled" → "police and prosecutors look at whether you have settled" (검사가 피의자에게 직접 묻는 것으로 읽힘) |
+| 서술 | #40 Who Pays §6 국선변호인 | 법원 절차(공판·구속 관련 심문)에서만 활동하고, 구금 여부와 무관하게 조사에는 동석하지 않는다 (변호사 확인) |
+| 내부 문서 | docs/REVIEW.md, public/assets/README.md, docs/guides-handoff.md §6 | 옛 체제 서술 정정, 표기 규칙 갱신 |
+
+- #30 고소 가이드는 검토월을 2026-11로 올렸다 (나머지 편은 이미 2026-11).
+- 변경하지 않은 것: 검사를 기소 결정·벌금 집행·인지청구 상대방으로 쓴 문장(현행과 일치).
+- **남은 것**: 홈 히어로 사진·영상 속 건물 간판이 "수원지방검찰청 평택지청"으로 찍혀 있다 (재촬영은 사용자 판단, 이번 범위 밖).
+- **확인 요망**: 법령 영문명 "Public Prosecution Service Act"는 기관 영문명에 맞춘 표기이고 법제처 영문 법령으로 대조하지 못했다. 광역공소청·지방공소청·지청의 공식 영문명도 미확인이라 "regional office", "the office that decided"로 풀어 썼다. "Serious Crimes Investigation Agency (중대범죄수사청)"는 손대지 않았다.
 
 ## 갱신 이력 — 2026-10-02 수사·기소 분리 체제 반영 (전수 점검)
 검찰청 폐지·공소청 출범(2026-10-02)에 맞춰 전체 가이드·사이트 페이지의

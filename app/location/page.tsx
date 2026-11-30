@@ -28,7 +28,7 @@ export default function LocationPage() {
       <div className="container mx-auto px-6 max-w-3xl mb-4">
         <p className="text-gray-700 leading-relaxed text-lg">
           Our office is on the 5th floor of SJ Plaza in central Pyeongtaek, minutes from the Pyeongtaek
-          courthouse and prosecutors&apos; office — the buildings where local cases are actually decided.
+          courthouse and Public Prosecution Service office — the buildings where local cases are actually decided.
           Consultations are by appointment. If you are outside Pyeongtaek, you do not need to visit the
           office for your initial consultation. Video and phone consultations are available across Korea.
         </p>

@@ -13,7 +13,7 @@ const Hero: React.FC = () => {
             <div className="absolute inset-0 z-0">
                 <Image
                     src="/assets/hero-window-court.jpg"
-                    alt="View of the Pyeongtaek courthouse and prosecutors' office from the SOL & LUNA office window"
+                    alt="View of the Pyeongtaek courthouse and Public Prosecution Service office from the SOL & LUNA office window"
                     fill
                     className="object-cover"
                     priority
@@ -34,7 +34,7 @@ const Hero: React.FC = () => {
                 screens it stays bottom-left, clear of the floating call buttons that sit
                 bottom-right. */}
             <p className="absolute bottom-4 left-4 md:left-auto md:right-6 z-10 max-w-[15rem] sm:max-w-xs text-left md:text-right text-[11px] md:text-xs text-gray-400 md:text-gray-300 leading-snug">
-                The Pyeongtaek courthouse and prosecutors&apos; office — seen from our office window.
+                The Pyeongtaek courthouse and Public Prosecution Service office — seen from our office window.
             </p>
 
             {/* pb reserves room for the absolutely-positioned photo caption below */}

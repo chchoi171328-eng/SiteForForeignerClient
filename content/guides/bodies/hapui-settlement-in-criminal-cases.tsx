@@ -73,8 +73,8 @@ export default function HapuiSettlementInCriminalCases() {
       <p className={P}>
         It is not a bribe and it is not a plea bargain. Korean criminal practice treats repairing
         the victim&rsquo;s harm as a core measure of how a case should end, and settlement is the
-        standard proof of repair. The system is built to expect it: prosecutors ask whether you
-        have settled, and sentencing takes the circumstances after the offense into account
+        standard proof of repair. The system is built to expect it: police and prosecutors look at
+        whether you have settled, and sentencing takes the circumstances after the offense into account
         (Criminal Act art. 51).
       </p>
       <p className={P}>
