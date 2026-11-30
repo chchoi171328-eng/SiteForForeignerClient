@@ -1720,7 +1720,7 @@ Agency (중대범죄수사청)"로 병기.
 | 가족·군무원: 중대·공무 사건에서 가능, 가벼운 사건은 대체로 자비 | Reg 1-44 (#40 대조와 동일) |
 | 군무원 요청은 고용된 부대에서 처리, 요청은 본인이 | AR 27-50 "Requests … will be made by the eligible individual"; "for civilian employees and their dependents, to the GCM authority, or his designee, in the command in which the civilian is employed" |
 | 계약직: 불가, 소개 명단, 한국 정부의 변호인 선정 가능 | Reg 1-44 "U.S. law prohibits …; lawyer referral lists. Contractor employees or dependents who cannot afford a Korean lawyer may be appointed a Korean lawyer free of charge by the ROKG, under currently applicable provisions of ROK domestic law" |
-| 국선변호인 | 형사소송법 §33 — 예시 2개만, 요건 단정 안 함 (#40과 같은 수위). **규정은 제도명을 적지 않는다** ("appointed a Korean lawyer free of charge by the ROKG, under currently applicable provisions of ROK domestic law"). 이를 국선변호인으로 연결한 것은 작성자의 해석이며 본문에 그렇게 밝혔다. **변호사 확인(2026-11-30)**: 해당하는 제도는 국선변호인뿐이고, 법률구조공단을 포함해 경찰 조사 단계에 무료로 변호인을 붙여 주는 제도는 없다 → 본문에 "구금되지 않은 통상의 경찰 조사에는 변호인을 붙여 주지 않는다"를 명시 |
+| 국선변호인 | 형사소송법 §33 — 예시 2개만, 요건 단정 안 함 (#40과 같은 수위). **규정은 제도명을 적지 않는다** ("appointed a Korean lawyer free of charge by the ROKG, under currently applicable provisions of ROK domestic law"). 이를 국선변호인으로 연결한 것은 작성자의 해석이며 본문에 그렇게 밝혔다. **변호사 확인(2026-11-30)**: 해당하는 제도는 국선변호인뿐이고, 법률구조공단을 포함해 경찰 조사 단계에 무료로 변호인을 붙여 주는 제도는 없다 구속된 경우에도 국선변호인은 구속적부심 등 법원 절차에서만 활동하고 조사에 동석하지 않는다 → 본문에 "구금 여부와 무관하게 경찰·검찰 조사에는 동석하지 않는다"를 명시 |
 
 ### 서술 수위 (변호사 확인 요망)
 - **미성년 자녀 사건**: 지침서 금지 → 도입부에 "다루지 않는다"고만 밝혔다.
