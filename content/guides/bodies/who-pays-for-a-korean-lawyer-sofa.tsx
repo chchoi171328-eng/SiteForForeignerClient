@@ -190,7 +190,7 @@ export default function WhoPaysForAKoreanLawyerSofa() {
       </h2>
       <p className={P}>
         The published regulation does not give one answer for everyone with SOFA status. As of
-        its April 2021 edition, it distinguishes four groups in criminal cases:
+        its April 2021 edition, it distinguishes three groups in criminal cases:
       </p>
       <div className="overflow-x-auto my-6">
         <table className="w-full min-w-[560px] border-collapse border border-gray-200 rounded-lg">
@@ -226,16 +226,14 @@ export default function WhoPaysForAKoreanLawyerSofa() {
                 lists are provided instead.
               </td>
             </tr>
-            <tr>
-              <td className={TD + ' font-bold text-navy-900'}>Victims and complainants</td>
-              <td className={TD}>
-                Generally at your own expense. Ask your legal office whether any exception
-                applies.
-              </td>
-            </tr>
           </tbody>
         </table>
       </div>
+      <p className={P}>
+        Those provisions are written for people suspected or accused of an offense. If you are a
+        victim or a complainant, expect to retain a Korean lawyer at your own expense, and ask
+        your legal office whether any exception applies.
+      </p>
       <p className={P}>
         Two cautions about reading this table. Which group you belong to is itself a status
         question — particularly the line between a civilian employee and an invited contractor —
