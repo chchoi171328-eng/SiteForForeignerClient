@@ -64,13 +64,17 @@ npx next build                                              # 정적 페이지 �
 (`naturalWidth === 1600`). curl로 이미지 경로만 확인하면 본문 `src` 오타를
 못 잡는다.
 
-## 대기열 (2026-11-30 기준, 발행 36편)
+## 대기열 (2026-12-01 기준, 발행 40편)
 | # | 주제 | 상태 |
 |---|---|---|
 | 28 | When Your Visa Is Tied to Your Employer (labor-employment) | ⚠ 착수 전 수위 협의 필수 |
 | 36 | Criminal Records: What Stays (criminal-defense) | 보류 — 협의 후 착수 |
 | 37 | Divorce and Marriage-Based Residency (divorce-family-law) | 보류 — 협의 후 착수 |
 | — | 상속 분야 전체 | **작성 금지** — 상속 허브 페이지 미게시. 우산 페이지 상속 행도 /contact 링크만 유지 |
+| — | USFK·SOFA 허브의 수행 경험 문장 | 대기 — 미군 법무실 확인 후 사용자의 별도 지시로만 반영. 지금은 화면에 나오지 않는 주석 자리만 있다 |
+
+USFK·SOFA 축(허브 `/usfk-sofa-legal-matters-korea` + 가이드 #40~#43, 태그
+`usfk-sofa`)은 2026-12-01에 발행을 마쳤다. 다음 신규 편은 #44부터.
 
 번호 체계와 원본 표는 `REVIEW-GUIDES.md` 맨 끝 "발행 예정 가이드". 사용자의
 "N번 진행해줘"는 그 번호를 가리킨다.
