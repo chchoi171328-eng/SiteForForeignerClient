@@ -4,7 +4,9 @@
 // directs; a drunk-driving accident is left to the DUI guide.
 // Statutes read in the originals on law.go.kr (2026-12): Act on Special Cases Concerning
 // the Settlement of Traffic Accidents arts. 3–4, Road Traffic Act arts. 54, 94, 96, 148,
-// 151, 154, Act on Aggravated Punishment of Specific Crimes arts. 5-3, 5-13.
+// 151, 152, 154 and 97, Act on Aggravated Punishment of Specific Crimes arts. 5-3, 5-13,
+// Compulsory Motor Vehicle Liability Security Act art. 5 and Enforcement Decree art. 3,
+// and SOFA art. XXIV (treaty No. 232).
 // No outcome is predicted for insurance handling, fault ratios or sentencing.
 // SOFA section: wording ceiling is the skill's references/usfk-sofa.md — see REVIEW-GUIDES.md.
 
@@ -85,9 +87,7 @@ export default function TrafficAccidentsTheCriminalSide() {
         .
       </p>
       <p className={P}>
-        What matters is which side of the exceptions your accident falls on. The sections below
-        set out the default rule, the two shields, the cases where they do not apply, what you
-        must do at the scene, and how insurance and settlement relate to the criminal case.
+        What matters is which side of the exceptions your accident falls on.
       </p>
 
       <GuideToc
@@ -112,8 +112,8 @@ export default function TrafficAccidentsTheCriminalSide() {
         is a separate, lighter offense — up to 2 years or ₩5 million (Road Traffic Act art. 151).
       </p>
       <p className={P}>
-        So when someone is hurt, the police open a file as a matter of course, work out which
-        driver&rsquo;s negligence caused the injury, and question that driver as a suspect. Being
+        So when someone is hurt, the police open a file, work out which driver&rsquo;s
+        negligence caused the injury, and question that driver as a suspect. Being
         questioned does not mean you will be prosecuted. It means the police have to establish
         whether one of the exceptions in the next two sections applies. If you have been asked
         to attend, start with{' '}
@@ -167,17 +167,19 @@ export default function TrafficAccidentsTheCriminalSide() {
         counts as cover that ultimately pays the <strong>full amount</strong> of the damages
         owed (art. 4(2)) — what Koreans call{' '}
         <Term ko="종합보험">comprehensive insurance (jonghap boheom)</Term>. Compulsory
-        liability-only cover, which pays up to fixed limits, is not the same thing. The cover is
-        proved by a written certificate from the insurer (art. 4(3)), which goes to the police. If you drive a rented or borrowed car, check that the policy covers you as
-        the driver before you rely on it.
+        liability cover is not the same thing: it pays only up to fixed limits — ₩150 million
+        per person for a death, ₩20 million per accident for property (Compulsory Motor Vehicle
+        Liability Security Act art. 5; Enforcement Decree art. 3). The cover is proved by a
+        written certificate from the insurer (art. 4(3)), which goes to the police. If you drive
+        a rented or borrowed car, check that the policy covers you as the driver.
       </p>
 
       <h2 id="exceptions" className={H2}>
         3. When the shields fall away
       </h2>
       <p className={P}>
-        The exceptions are a closed list in the statute. In these cases the criminal case goes
-        ahead even if you are fully insured and the victim has forgiven you.
+        The exceptions are a closed list in the statute. Where one applies, a shield is lost —
+        in most of them, both.
       </p>
       <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-4">
         <li>
@@ -217,9 +219,9 @@ export default function TrafficAccidentsTheCriminalSide() {
           Item 7 covers driving without a Korean license <em>or without holding an international
           driving permit</em>, and treats a suspended license as no license. An international
           permit or a mutually recognized foreign license is valid for driving in Korea for one
-          year from the date you entered (Road Traffic Act art. 96(1)). Driving after that year
-          has run, without a Korean license, puts an otherwise ordinary insured accident among
-          the 12.
+          year from the date you entered (Road Traffic Act art. 96(1)). Driving on a permit
+          whose validity has run out is punished as unlicensed driving — up to 1 year or
+          ₩3 million (art. 152) — and puts an otherwise ordinary insured accident among the 12.
         </p>
       </Callout>
       <p className={P}>
@@ -241,8 +243,8 @@ export default function TrafficAccidentsTheCriminalSide() {
           className="rounded-lg"
         />
         <Caption>
-          Stopping is the first legal duty, not a courtesy. Everything that protects you later —
-          insurance, settlement, the statutory shields — assumes you stayed.
+          Stopping is the first legal duty. Everything that protects you later — insurance,
+          settlement, the statutory shields — assumes you stayed.
         </Caption>
       </figure>
       <GuideFlow
@@ -266,7 +268,7 @@ export default function TrafficAccidentsTheCriminalSide() {
         ]}
       />
       <p className={P}>
-        The penalties show how seriously these duties are taken. Failing to stop and take the
+        Failing to stop and take the
         required measures: up to 5 years or ₩15 million (art. 148). Failing to report: a fine of
         up to ₩300,000 or short detention (art. 154). And if someone was injured and you left
         without helping, the offense becomes{' '}
@@ -300,8 +302,10 @@ export default function TrafficAccidentsTheCriminalSide() {
         </li>
         <li>
           <strong>The license</strong> is an administrative matter handled by the police
-          agency, with its own suspension and revocation rules. An objection must be filed
-          within 60 days of the disposition (Road Traffic Act art. 94).
+          agency, with its own suspension and revocation rules; an objection must be filed
+          within 60 days (Road Traffic Act art. 94). A driver on an international permit who
+          causes an accident can also be barred from driving on it for up to a year
+          (art. 97(1)).
         </li>
       </ul>
       <p className={P}>
@@ -321,7 +325,7 @@ export default function TrafficAccidentsTheCriminalSide() {
         .
       </p>
       <p className={P}>
-        <strong>Do you need a lawyer?</strong> Often not, and it is worth saying so.
+        <strong>Do you need a lawyer?</strong> Often not.
       </p>
       <div className="overflow-x-auto my-6">
         <table className="w-full min-w-[560px] border-collapse border border-gray-200 rounded-lg">
@@ -401,9 +405,12 @@ export default function TrafficAccidentsTheCriminalSide() {
           your own cost; confirm with your legal office.
         </li>
         <li>
-          <strong>Your license.</strong> The one-year international permit rule in section 3 is
-          the general rule for foreign drivers. Licensing for people with SOFA status follows
-          separate arrangements — confirm with your legal office what applied to you.
+          <strong>Your license.</strong> The one-year permit rule in section 3 is the general
+          rule for foreign drivers. Under Article XXIV of the SOFA, Korea accepts as valid a
+          driving permit or license, or a military driving permit, issued by the United States
+          to members of the armed forces, the civilian component, and their dependents. That
+          article does not list invited contractors, and what you must carry is set by USFK
+          rules — confirm both with your legal office.
         </li>
       </ul>
       <p className={P}>
@@ -420,14 +427,6 @@ export default function TrafficAccidentsTheCriminalSide() {
         7. Common mistakes
       </h2>
       <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-4">
-        <li>
-          <strong>Leaving because it looked minor.</strong> The duties in section 4 do not depend
-          on how bad it looked.
-        </li>
-        <li>
-          <strong>Assuming insurance settles everything.</strong> It settles compensation. In an
-          excepted case the criminal file stays open.
-        </li>
         <li>
           <strong>Conceding one of the 12 violations in passing.</strong> &ldquo;I may have been
           a little fast&rdquo; or &ldquo;the light might have changed&rdquo; goes into the
@@ -501,7 +500,6 @@ export default function TrafficAccidentsTheCriminalSide() {
                 pays damages in full. If the insurer has no duty to pay — for example because
                 you fall outside the drivers the policy covers — the shield does not apply
                 (art. 4(1) item 3), and the victim&rsquo;s wish becomes the one that matters.
-                Ask the rental company or the owner for the certificate before you assume.
               </p>
             ),
           },
@@ -536,8 +534,7 @@ export default function TrafficAccidentsTheCriminalSide() {
               <p>
                 A criminal outcome can affect your stay in Korea and later applications, so
                 factor it in from the start rather than after a fine arrives. A case that ends
-                under one of the shields is not a conviction. Have your own status assessed
-                specifically before deciding how to respond.
+                under one of the shields is not a conviction.
               </p>
             ),
           },
@@ -545,9 +542,8 @@ export default function TrafficAccidentsTheCriminalSide() {
             q: 'Can I leave Korea while the case is open?',
             a: (
               <p>
-                Travel can be restricted during a criminal investigation, and a pending case does
-                not pause because you have a flight. Ask before you book — the mechanism is
-                explained in{' '}
+                Travel can be restricted during a criminal investigation. Ask before you book —
+                the mechanism is explained in{' '}
                 <Link href="/guides/criminal-defense/exit-bans-during-investigation" className={LINK}>
                   Exit Bans During Investigation
                 </Link>
@@ -578,7 +574,7 @@ export default function TrafficAccidentsTheCriminalSide() {
           USFK Regulation 1-44, Criminal Jurisdiction Under Article XXII, Status of Forces
           Agreement (26 April 2021)
         </a>
-        .
+        ; U.S.–ROK Status of Forces Agreement art. XXIV.
       </p>
       <p className="text-sm text-gray-600 leading-relaxed mt-4">
         SOL &amp; LUNA is an independent Korean law firm and is not affiliated with, endorsed by,
