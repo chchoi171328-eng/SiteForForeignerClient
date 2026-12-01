@@ -54,6 +54,15 @@
 - 법령·수치·기한은 **웹 검색으로 검증한 뒤** 쓴다. 검증 못 한 수치는 본문에
   넣지 않고 REVIEW에 사유를 적는다.
 - 한 주제 = 한 문서. 같은 검색어를 노리는 신규 편을 만들지 않는다.
+- **비유·은유 표현을 쓰지 않는다.** "shield", "falls away" 같은 표현 대신 어느
+  규정이 적용되고 어느 규정이 적용되지 않는지를 직접 서술한다. 앞에서 한 설명과
+  겹치는 문장은 생략한다. (사용자 지시 2026-12-01)
+- **공소청 영문 표기**: 기관은 "Public Prosecution Service (공소청)", 건물·지청은
+  "Public Prosecution Service office", 법령은 "Prosecution Service Act (공소청법)"
+  (법제처 영문 법령 제명 — "Public"이 없다). "prosecutors' office"와
+  "prosecution office"는 쓰지 않는다. 검사 개인은 "prosecutor". 검사는 직접 수사하지
+  않으므로 피의자를 조사하거나 직접 묻는 주체로 쓰지 않는다.
+  상세는 docs/guides-handoff.md §6.
 
 ### 검증 순서
 ```bash
@@ -64,13 +73,17 @@ npx next build                                              # 정적 페이지 �
 (`naturalWidth === 1600`). curl로 이미지 경로만 확인하면 본문 `src` 오타를
 못 잡는다.
 
-## 대기열 (2026-11-30 기준, 발행 36편)
+## 대기열 (2026-12-01 기준, 발행 40편)
 | # | 주제 | 상태 |
 |---|---|---|
 | 28 | When Your Visa Is Tied to Your Employer (labor-employment) | ⚠ 착수 전 수위 협의 필수 |
 | 36 | Criminal Records: What Stays (criminal-defense) | 보류 — 협의 후 착수 |
 | 37 | Divorce and Marriage-Based Residency (divorce-family-law) | 보류 — 협의 후 착수 |
 | — | 상속 분야 전체 | **작성 금지** — 상속 허브 페이지 미게시. 우산 페이지 상속 행도 /contact 링크만 유지 |
+| — | USFK·SOFA 허브의 수행 경험 문장 | 대기 — 미군 법무실 확인 후 사용자의 별도 지시로만 반영. 지금은 화면에 나오지 않는 주석 자리만 있다 |
+
+USFK·SOFA 축(허브 `/usfk-sofa-legal-matters-korea` + 가이드 #40~#43, 태그
+`usfk-sofa`)은 2026-12-01에 발행을 마쳤다. 다음 신규 편은 #44부터.
 
 번호 체계와 원본 표는 `REVIEW-GUIDES.md` 맨 끝 "발행 예정 가이드". 사용자의
 "N번 진행해줘"는 그 번호를 가리킨다.

@@ -1945,3 +1945,7 @@ USFK Reg 1-44 (26 April 2021판, 사용자가 받은 PDF로 대조 2026-11-30) �
 | 37 | divorce-family-law | Divorce and Marriage-Based Residency | 보류 — ⚠ F-6 확정 서술 위험, 사용자와 수위 협의 후 착수 |
 | 38 | divorce-family-law | Consensual Divorce vs. Mediated Divorce in Korea | 2026-11-05 사용자 추가 — 조정이혼 장점 부각, #6과 검색 의도 분리 |
 | 39 | divorce-family-law | Divorcing a Korean Spouse While You Live Abroad | `tags: ['from-abroad']` · 2026-11-05 사용자 추가 — 협의이혼 출석 문제 → 조정·재판이혼, 조정조서로 후속 분쟁 예방 |
+| 40 | criminal-defense | Who Pays for a Korean Lawyer? | `tags: ['usfk-sofa']` · USFK·SOFA 지침 PART D-1 · 발행, 검토월 2026-11 |
+| 41 | criminal-defense | The SOFA Rep at Police Questioning | `tags: ['usfk-sofa']` · PART D-2 — 지침서 가제 "Can JAG Represent Me in a Korean Court?"를 사용자 협의로 대체 · 발행, 검토월 2026-11 |
+| 42 | criminal-defense | SOFA Families, Civilians, and Contractors | `tags: ['usfk-sofa']` · PART D-3·4를 한 편으로 통합 · 발행, 검토월 2026-11 |
+| 43 | criminal-defense | Traffic Accidents: The Criminal Side | `tags: ['usfk-sofa']` · PART D-5 — 일반 외국인용 가이드 + SOFA 섹션 · 발행, 검토월 2026-12 |
