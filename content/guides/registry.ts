@@ -48,6 +48,7 @@ import DivorcingAKoreanSpouseFromAbroad from './bodies/divorcing-a-korean-spouse
 import WhoPaysForAKoreanLawyerSofa from './bodies/who-pays-for-a-korean-lawyer-sofa'
 import SofaRepAtKoreanPoliceQuestioning from './bodies/sofa-rep-at-korean-police-questioning'
 import SofaFamilyCiviliansContractorsKoreanPolice from './bodies/sofa-family-civilians-contractors-korean-police'
+import TrafficAccidentsTheCriminalSide from './bodies/traffic-accidents-the-criminal-side'
 
 /** The six field keys — identical to the core practice-area slugs. */
 export const GUIDE_FIELDS = [
@@ -595,6 +596,20 @@ export const GUIDES: Guide[] = [
     related: ['sofa-rep-at-korean-police-questioning', 'who-pays-for-a-korean-lawyer-sofa', 'police-interview-rights-and-interpreters'],
     tags: ['usfk-sofa'],
     body: SofaFamilyCiviliansContractorsKoreanPolice,
+  },
+  {
+    slug: 'traffic-accidents-the-criminal-side',
+    field: 'criminal-defense',
+    listingTitle: 'Traffic Accidents: The Criminal Side',
+    metaTitle:
+      'Traffic Accidents in Korea — When a Crash Becomes a Criminal Case, What Insurance Changes, and Where Settlement Fits',
+    metaDescription:
+      'When a traffic accident in Korea becomes a criminal case: the insurance rule, the 12 violations that remove it, leaving the scene, and settlement.',
+    reviewed: '2026-12',
+    thumbnail: '/assets/guides/traffic-accident-hero.jpg',
+    related: ['dui-in-korea', 'hapui-settlement-in-criminal-cases', 'received-a-police-summons', 'summary-orders-and-formal-trial'],
+    tags: ['usfk-sofa'],
+    body: TrafficAccidentsTheCriminalSide,
   },
   {
     slug: 'move-out-checklist-and-deadlines',
