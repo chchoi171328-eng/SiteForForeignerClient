@@ -49,14 +49,14 @@ export default function TrafficAccidentsTheCriminalSide() {
             up to ₩20 million.
           </li>
           <li>
-            Two statutory shields stop most cases from being prosecuted: the{' '}
-            <strong>victim&rsquo;s express wish</strong> not to have you punished, and{' '}
-            <strong>comprehensive insurance</strong> on the vehicle.
+            Two rules stop most cases from being prosecuted: you cannot be prosecuted against
+            the <strong>victim&rsquo;s express wish</strong>, or where the vehicle has{' '}
+            <strong>comprehensive insurance</strong>.
           </li>
           <li>
-            The shields fall away in defined cases: <strong>12 serious violations</strong>,
-            leaving the scene, refusing a breath test, and — for the insurance shield — serious
-            injury. <strong>A death is never covered.</strong>
+            Neither rule applies if you left the scene, refused a breath test, or committed one
+            of <strong>12 listed violations</strong>. With a serious injury, insurance alone is
+            not enough. <strong>A death is always prosecutable.</strong>
           </li>
           <li>
             <strong>Do not leave.</strong> Stop, help, identify yourself, report. Leaving after
@@ -93,8 +93,8 @@ export default function TrafficAccidentsTheCriminalSide() {
       <GuideToc
         items={[
           { href: '#default', label: '1. Why a crash can be a criminal case' },
-          { href: '#shields', label: '2. The two shields: the victim’s wish and insurance' },
-          { href: '#exceptions', label: '3. When the shields fall away' },
+          { href: '#two-rules', label: '2. Two rules that bar prosecution' },
+          { href: '#exceptions', label: '3. When prosecution is allowed' },
           { href: '#at-the-scene', label: '4. At the scene: four duties' },
           { href: '#three-tracks', label: '5. Insurance, settlement, and the criminal case' },
           { href: '#sofa', label: '6. SOFA-status drivers' },
@@ -123,14 +123,14 @@ export default function TrafficAccidentsTheCriminalSide() {
         .
       </p>
 
-      <h2 id="shields" className={H2}>
-        2. The two shields: the victim&rsquo;s wish and insurance
+      <h2 id="two-rules" className={H2}>
+        2. Two rules that bar prosecution
       </h2>
       <div className="overflow-x-auto my-6">
         <table className="w-full min-w-[640px] border-collapse border border-gray-200 rounded-lg">
           <thead className="bg-slate-50">
             <tr>
-              <th className={TH}>Shield</th>
+              <th className={TH}>Rule</th>
               <th className={TH}>What it does</th>
               <th className={TH}>Basis</th>
             </tr>
@@ -157,10 +157,10 @@ export default function TrafficAccidentsTheCriminalSide() {
         </table>
       </div>
       <p className={P}>
-        The first shield is why a{' '}
+        The first rule is why a{' '}
         <Term ko="처벌불원서">statement of no desire for punishment</Term> from the victim
-        matters so much in traffic cases. The second is why most insured drivers never see a
-        courtroom.
+        matters so much in traffic cases. The second is why most insured drivers are never
+        prosecuted.
       </p>
       <p className={P}>
         &ldquo;Qualifying&rdquo; is the important word. The statute defines the insurance that
@@ -175,45 +175,49 @@ export default function TrafficAccidentsTheCriminalSide() {
       </p>
 
       <h2 id="exceptions" className={H2}>
-        3. When the shields fall away
+        3. When prosecution is allowed
       </h2>
       <p className={P}>
-        The exceptions are a closed list in the statute. Where one applies, a shield is lost —
-        in most of them, both.
+        <strong>Neither the victim&rsquo;s wish nor insurance bars prosecution</strong> in three
+        situations (art. 3(2) proviso):
       </p>
       <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-4">
         <li>
-          <strong>Leaving the scene</strong> without helping the injured person, or moving the
-          person and abandoning them (art. 3(2) proviso).
+          <strong>You left the scene</strong> without helping the injured person, or moved the
+          person and abandoned them.
         </li>
         <li>
-          <strong>Refusing or obstructing a breath test</strong> after the accident (art. 3(2)
-          proviso). Asking for or agreeing to a blood test instead is not a refusal.
+          <strong>You refused or obstructed a breath test</strong> after the accident. Asking
+          for or agreeing to a blood test instead is not a refusal.
         </li>
         <li>
-          <strong>One of the 12 listed violations caused the accident</strong> (art. 3(2)
-          items 1–12): running a signal, or disobeying a no-entry or stop sign; crossing the center
-          line, or U-turning or reversing on an expressway; exceeding the limit by more than
-          20 km/h; unlawful overtaking or cutting in; a railway-crossing
-          violation; failing to protect a pedestrian on a crosswalk; driving without a license;
-          driving under the influence of alcohol or drugs; driving onto a sidewalk; failing to
-          prevent a passenger from falling; injuring a child in a school zone; and failing to
-          secure cargo.
+          <strong>One of the 12 listed violations caused the accident</strong> (items 1–12):
+          running a signal, or disobeying a no-entry or stop sign; crossing the center line, or
+          U-turning or reversing on an expressway; exceeding the limit by more than 20 km/h;
+          unlawful overtaking or cutting in; a railway-crossing violation; failing to protect a
+          pedestrian on a crosswalk; driving without a license; driving under the influence of
+          alcohol or drugs; driving onto a sidewalk; failing to prevent a passenger from
+          falling; injuring a child in a school zone; and failing to secure cargo.
         </li>
+      </ul>
+      <p className={P}>
+        <strong>Insurance does not bar prosecution, but the victim&rsquo;s wish still
+        does</strong>, in two more (art. 4(1) items 2 and 3):
+      </p>
+      <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-4">
         <li>
-          <strong>Serious injury.</strong> Where the victim&rsquo;s life was endangered, or the
-          victim is left with a disability or an incurable or hard-to-cure condition, insurance
-          alone no longer protects you (art. 4(1) item 2). The victim&rsquo;s wish still can.
+          <strong>Serious injury</strong> — the victim&rsquo;s life was endangered, or the
+          victim is left with a disability or an incurable or hard-to-cure condition.
         </li>
         <li>
           <strong>The insurer has no duty to pay</strong> — the policy is void, cancelled, or an
-          exclusion applies (art. 4(1) item 3).
-        </li>
-        <li>
-          <strong>Death.</strong> Both shields are written for injury and property damage. A
-          fatal accident is prosecutable regardless of insurance or settlement.
+          exclusion applies.
         </li>
       </ul>
+      <p className={P}>
+        <strong>A death</strong> is outside both rules, which cover only injury and property
+        damage. A fatal accident can be prosecuted whatever the insurance or the settlement.
+      </p>
       <Callout title="The license item, for foreign drivers">
         <p>
           Item 7 covers driving without a Korean license <em>or without holding an international
@@ -243,8 +247,8 @@ export default function TrafficAccidentsTheCriminalSide() {
           className="rounded-lg"
         />
         <Caption>
-          Stopping is the first legal duty. Everything that protects you later — insurance,
-          settlement, the statutory shields — assumes you stayed.
+          Stopping is the first legal duty. The rules that bar prosecution do not apply to a
+          driver who left.
         </Caption>
       </figure>
       <GuideFlow
@@ -279,7 +283,7 @@ export default function TrafficAccidentsTheCriminalSide() {
       <Callout variant="warning" title="Do not &ldquo;come back later&rdquo;">
         Do not leave to move the car somewhere quieter, to fetch a Korean speaker, or because the
         other person said they were fine. Whether leaving counts as fleeing is judged on the
-        facts afterward, and the gap in penalty is too large to gamble on. If language is the
+        facts afterward, and the difference in penalty is too large to risk. If language is the
         problem, call 112 anyway and stay where you are.
       </Callout>
 
@@ -297,7 +301,7 @@ export default function TrafficAccidentsTheCriminalSide() {
         </li>
         <li>
           <strong>The criminal case</strong> decides whether an offense was committed and whether
-          a shield applies. The police investigate and, if the case is not closed, send it to the
+          prosecution is barred. The police investigate and, if the case is not closed, send it to the
           prosecutor.
         </li>
         <li>
@@ -309,7 +313,7 @@ export default function TrafficAccidentsTheCriminalSide() {
         </li>
       </ul>
       <p className={P}>
-        Where a shield does not apply, the insurer&rsquo;s payment does not end the criminal
+        Where prosecution is not barred, the insurer&rsquo;s payment does not end the criminal
         case. That is where a separate{' '}
         <Term ko="형사합의">criminal settlement (hyeongsa hapui)</Term> comes in: an agreement
         with the victim, often with a payment on top of what insurance covers. In a
@@ -474,8 +478,8 @@ export default function TrafficAccidentsTheCriminalSide() {
       />
       <p className={P}>
         Start by checking two documents: the insurance certificate for the vehicle you were
-        driving, and the license or permit you were driving on. Between them they decide which
-        half of this guide applies to you.
+        driving, and the license or permit you were driving on. Whether the insurance rule and
+        the license item apply to you depends on those two.
       </p>
 
       <h2 className={H2}>Frequently asked questions</h2>
@@ -493,12 +497,12 @@ export default function TrafficAccidentsTheCriminalSide() {
             ),
           },
           {
-            q: 'I was driving a rental or a friend’s car. Does the insurance shield still cover me?',
+            q: 'I was driving a rental or a friend’s car. Does the insurance rule still apply to me?',
             a: (
               <p>
                 Only if the policy on that vehicle covers you as the driver and is the kind that
                 pays damages in full. If the insurer has no duty to pay — for example because
-                you fall outside the drivers the policy covers — the shield does not apply
+                you fall outside the drivers the policy covers — the insurance rule does not apply
                 (art. 4(1) item 3), and the victim&rsquo;s wish becomes the one that matters.
               </p>
             ),
@@ -533,8 +537,8 @@ export default function TrafficAccidentsTheCriminalSide() {
             a: (
               <p>
                 A criminal outcome can affect your stay in Korea and later applications, so
-                factor it in from the start rather than after a fine arrives. A case that ends
-                under one of the shields is not a conviction.
+                factor it in from the start rather than after a fine arrives. A case that is
+                not prosecuted under these rules is not a conviction.
               </p>
             ),
           },
