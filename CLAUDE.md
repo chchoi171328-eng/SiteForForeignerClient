@@ -54,6 +54,15 @@
 - 법령·수치·기한은 **웹 검색으로 검증한 뒤** 쓴다. 검증 못 한 수치는 본문에
   넣지 않고 REVIEW에 사유를 적는다.
 - 한 주제 = 한 문서. 같은 검색어를 노리는 신규 편을 만들지 않는다.
+- **비유·은유 표현을 쓰지 않는다.** "shield", "falls away" 같은 표현 대신 어느
+  규정이 적용되고 어느 규정이 적용되지 않는지를 직접 서술한다. 앞에서 한 설명과
+  겹치는 문장은 생략한다. (사용자 지시 2026-12-01)
+- **공소청 영문 표기**: 기관은 "Public Prosecution Service (공소청)", 건물·지청은
+  "Public Prosecution Service office", 법령은 "Prosecution Service Act (공소청법)"
+  (법제처 영문 법령 제명 — "Public"이 없다). "prosecutors' office"와
+  "prosecution office"는 쓰지 않는다. 검사 개인은 "prosecutor". 검사는 직접 수사하지
+  않으므로 피의자를 조사하거나 직접 묻는 주체로 쓰지 않는다.
+  상세는 docs/guides-handoff.md §6.
 
 ### 검증 순서
 ```bash
