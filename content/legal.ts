@@ -52,7 +52,7 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
         paragraphs: [
           'Your browser connects to our hosting, analytics and advertising services. Depending on the service, they may process your IP address, approximate location, visit time, pages and referring URLs, ad click and cookie identifiers, device type, operating system, browser and screen size. Our hosting provider uses request and error logs to operate and secure the site.',
           'Google Analytics 4 measures page visits, use of the topic menu, form starts, successful requests and clicks on phone, email, map and other links. Our page view events use broad sections. Our menu and form events omit your selected topic and consultation method. A phone link click does not tell us whether a call took place.',
-          'The site also uses a Google Ads tag to measure how visits lead to requests. Our code reports a consultation conversion after the email service accepts the request. The tags can send page and interaction signals even if you do not finish the form or an advertising campaign is paused.',
+          'The site also uses a Google Ads tag to measure how visits lead to requests. Our code reports a consultation conversion after the email service accepts the request. When you open a page, the shared Google tag can separately send Google Ads its actual web address, which may indicate a legal topic. This can happen even if you do not use the form or an advertising campaign is paused.',
         ],
       },
       {

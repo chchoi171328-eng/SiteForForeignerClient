@@ -32,6 +32,7 @@ const jsonLd = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.lsfp.co.kr'),
+  referrer: 'strict-origin',
   title: {
     default: 'English-Speaking Korean Lawyer | SOL & LUNA Law Firm',
     template: '%s | SOL & LUNA Law Firm',

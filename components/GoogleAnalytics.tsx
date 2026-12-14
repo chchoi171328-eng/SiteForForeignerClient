@@ -11,8 +11,8 @@ type TagWindow = Window & {
   gtag?: (...args: unknown[]) => void;
 };
 
-// Only report broad sections. Never use a case slug, document title, search
-// terms, URL fragment or free-form query string as a measurement dimension.
+// Limit our own GA events to broad sections. The combined tag's separate
+// automated Ads page request can still use the browser's actual URL.
 const sections = new Set([
   '', 'contact', 'fees', 'location', 'about', 'attorneys', 'blog', 'guides', 'practice-areas',
   'privacy', 'terms', 'disclaimer',
@@ -57,8 +57,11 @@ export default function GoogleAnalytics() {
       tag('set', 'allow_google_signals', false);
       tag('js', new Date());
       tag('set', page);
-      tag('config', GA_ID, { send_page_view: false });
-      tag('config', ADS_CONVERSION_ID, { send_page_view: false, groups: 'consultations' });
+      // The Ads destination uses the document title unless the configuration
+      // itself overrides it. A global 'set' or an event override alone is insufficient.
+      const defaults = { send_page_view: false, page_title: 'SOL & LUNA Law Firm' };
+      tag('config', GA_ID, defaults);
+      tag('config', ADS_CONVERSION_ID, { ...defaults, groups: 'consultations' });
     } else {
       tag('set', page);
     }
