@@ -9,36 +9,40 @@ export type RetainerRange = {
   area: string
   range: string
   dependsOn: string
-  /** Optional one-line footnote rendered directly under the row. */
-  footnote?: string
 }
 
 export const RETAINER_RANGES: RetainerRange[] = [
   {
     area: 'Criminal defense',
-    range: '₩4,000,000 – ₩12,000,000',
+    range: '₩4–12 million',
     dependsOn: 'stage of the case and factual complexity',
   },
   {
     area: 'Divorce & family',
-    range: '₩4,000,000 – ₩7,000,000',
+    range: '₩4–7 million',
     dependsOn: 'property division and custody issues',
-    footnote:
-      'Inheritance renunciation and qualified acceptance are handled at a flat fee — ₩100,000 / ₩1,000,000. For unusually large estates, any adjusted fee is quoted at case review, before you commit.',
   },
   {
-    area: 'Civil (loans & contract disputes)',
-    range: 'from ₩3,000,000',
-    dependsOn: 'claim amount and difficulty of proof',
+    area: 'Civil disputes',
+    range: 'From ₩3 million',
+    dependsOn: 'claim amount and difficulty of proof in loan and contract disputes',
   },
   {
-    area: 'Real estate & lease',
-    range: 'from ₩3,000,000',
+    area: 'Real estate & leases',
+    range: 'From ₩3 million',
     dependsOn: 'type of dispute and the amount in issue',
   },
   {
     area: 'Labor & employment',
-    range: 'from ₩3,000,000',
+    range: 'From ₩3 million',
     dependsOn: 'the route chosen and the complexity of the dispute',
   },
 ]
+
+export const FLAT_FEES = [
+  { area: 'Inheritance renunciation', range: '₩100,000' },
+  { area: 'Qualified acceptance', range: '₩1,000,000' },
+]
+
+// Source: the firm's Korean fee guide. Advisory work is separate from litigation.
+export const ADVISORY_FEE = { area: 'Hourly rate', range: '₩250,000' }

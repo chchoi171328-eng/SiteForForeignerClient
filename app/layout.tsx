@@ -7,8 +7,6 @@ import Footer from '../components/Footer'
 import BackToTop from '../components/BackToTop'
 import GoogleAnalytics from '../components/GoogleAnalytics'
 import PhoneClickTracker from '../components/PhoneClickTracker'
-import { CONTACT_INFO } from '../constants'
-import { Icons } from '../components/Icons'
 
 const cinzel = Cinzel({ subsets: ['latin'], variable: '--font-cinzel' })
 const lato = Lato({ subsets: ['latin'], weight: ['300', '400', '700'], variable: '--font-lato' })
@@ -85,17 +83,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <BackToTop />
-        {/* Sticky conversion buttons — this slot points into the site, not out of it */}
-        <div className="lg:hidden fixed bottom-6 right-6 z-40 flex items-center gap-3">
-          <a
-            href={`tel:${CONTACT_INFO.PHONE}`}
-            className="bg-[#C5A028] text-white p-4 rounded-full shadow-2xl flex items-center justify-center hover:bg-[#B49120] transition-colors"
-            aria-label={`Call us now at ${CONTACT_INFO.PHONE}`}
-          >
-            <Icons.Phone className="w-6 h-6" />
-          </a>
-          <ConsultationShortcut />
-        </div>
+        <ConsultationShortcut />
       </body>
     </html>
   )

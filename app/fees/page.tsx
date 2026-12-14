@@ -1,10 +1,11 @@
 import React from 'react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { RETAINER_RANGES } from '@/content/fees'
-import { CONTACT_INFO } from '@/constants'
+import { ADVISORY_FEE, FLAT_FEES, RETAINER_RANGES } from '@/content/fees'
+import { CONSULTATION, CONTACT_INFO } from '@/constants'
 import { Icons } from '@/components/Icons'
 import ConsultationFees from '@/components/ConsultationFees'
+import { FeeDetails } from './FeeDetails'
 
 const PAGE_URL = 'https://www.lsfp.co.kr/fees'
 
@@ -41,165 +42,122 @@ const jsonLd = {
   },
 }
 
+function FeeTable({ title, rows, children }: {
+  title: string
+  rows: { area: string; range: string }[]
+  children?: React.ReactNode
+}) {
+  return (
+    <section>
+      <div className="flex flex-wrap items-baseline justify-between gap-1 border-b-2 border-navy-900 pb-2.5">
+        <h2 className="text-[19px] font-bold leading-snug tracking-tight [font-family:Georgia,serif]">{title}</h2>
+        <span className="text-[13px] text-slate-600">Excl. 10% VAT</span>
+      </div>
+      <table aria-label={title + ' excluding VAT'} className="w-full text-left text-[15px] tabular-nums md:text-base">
+        <tbody>
+          {rows.map(row => (
+            <tr key={row.area} className="h-[42px] border-b border-slate-200 md:h-11">
+              <th scope="row" className="py-2 font-normal">{row.area}</th>
+              <td className="py-2 pl-2 text-right font-bold whitespace-nowrap">{row.range}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {children && <p className="mt-2.5 text-[13px] leading-relaxed text-slate-600 md:text-sm">{children}</p>}
+    </section>
+  )
+}
+
+function BookingLink() {
+  return (
+    <Link
+      href="/contact"
+      className="inline-flex min-h-12 items-center justify-center gap-3 rounded-sm bg-navy-900 px-5 text-sm font-bold text-white hover:bg-navy-800"
+    >
+      Request a Consultation <Icons.ArrowRight className="size-4" aria-hidden="true" />
+    </Link>
+  )
+}
+
 export default function FeesPage() {
   return (
-    <div className="pt-24 lg:pt-32 pb-20">
+    <div className="bg-white pt-16 pb-8 text-navy-900 lg:pt-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-
-      <div className="container mx-auto px-6 max-w-3xl">
-        {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="text-sm text-gray-500 mb-8">
-          <Link href="/" className="hover:text-gold-600">Home</Link>
-          <span className="mx-2" aria-hidden="true">/</span>
-          <span className="text-gray-800">Legal Fees</span>
-        </nav>
-
-        {/* Header */}
-        <header className="mb-12">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-navy-900 mb-6">Legal Fees</h1>
-          <p className="text-lg text-gray-700 leading-relaxed mb-4">
-            We tell you the cost from the start.<br />
-            It does not suddenly grow mid-case.
-          </p>
-          <p className="text-gray-600 leading-relaxed">
-            An exact quote follows a review of your case. The price you are told at the consultation is the
-            price — it does not change at signing.
-          </p>
-        </header>
-
-        {/* How legal fees work in Korea — and how we set them */}
-        <section className="mb-12">
-          <h2 className="text-2xl font-serif font-bold text-navy-900 mb-4">
-            How legal fees work in Korea — and how we set them
-          </h2>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Korean litigation fees typically have two parts. The retainer (착수금) is paid when you engage the
-            firm and covers the work of running your case. A success fee (성공보수) is paid only if the outcome
-            defined in your engagement letter is achieved. If you are used to US-style contingency fees, note
-            the difference: the retainer is not contingent, and the success fee is a defined percentage or
-            amount, not a share taken in place of other fees.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-3">Here is how we set success fees:</p>
-          <ul className="space-y-2 mb-4">
-            {[
-              'In civil, real estate, and family matters, the success fee is usually between 1% and 10% of the amount in dispute — the larger the amount, the lower the percentage.',
-              'In criminal matters, the success fee does not exceed the retainer.',
-              'For simple matters, we sometimes agree on no success fee at all. Where a case genuinely calls for terms outside these ranges, we tell you before you sign — not after.',
-              'Flat-fee work carries no success fee.',
-            ].map((item) => (
-              <li key={item} className="flex items-start gap-3 text-gray-700">
-                <Icons.ArrowRight className="w-4 h-4 text-gold-500 mt-1.5 shrink-0" aria-hidden="true" />
-                <span className="leading-relaxed">{item}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Whatever the terms, they are fixed in writing before you sign, and they do not grow or appear
-            mid-case.
-          </p>
-          <p className="text-gray-700 leading-relaxed">
-            One more thing we put in writing: what counts as &ldquo;success.&rdquo; The judgment amount, or the
-            amount actually collected? In a criminal case, which outcome? Most disputes over success fees
-            happen because this was never defined. Ours is defined in your engagement letter before you pay
-            anything.
-          </p>
-        </section>
-
-        {/* Retainer ranges */}
-        <section className="mb-12">
-          <h2 className="text-2xl font-serif font-bold text-navy-900 mb-4">Retainer ranges</h2>
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse">
-              <thead>
-                <tr className="border-b-2 border-navy-900">
-                  <th className="py-3 pr-4 font-bold text-navy-900">Practice area</th>
-                  <th className="py-3 pr-4 font-bold text-navy-900 whitespace-nowrap">Retainer range</th>
-                  <th className="py-3 font-bold text-navy-900">Depends on</th>
-                </tr>
-              </thead>
-              <tbody>
-                {RETAINER_RANGES.map((r) => (
-                  <React.Fragment key={r.area}>
-                    <tr className="border-b border-gray-200 align-top">
-                      <td className="py-3 pr-4 font-medium text-navy-900">{r.area}</td>
-                      <td className="py-3 pr-4 text-gray-700 whitespace-nowrap">{r.range}</td>
-                      <td className="py-3 text-gray-600 text-sm">{r.dependsOn}</td>
-                    </tr>
-                    {r.footnote && (
-                      <tr className="border-b border-gray-200">
-                        <td colSpan={3} className="pt-2 pb-3 text-gray-500 text-xs leading-relaxed">
-                          {r.footnote}
-                        </td>
-                      </tr>
-                    )}
-                  </React.Fragment>
-                ))}
-              </tbody>
-            </table>
+      <header className="border-b border-gold-400 bg-navy-900 text-white">
+        <div className="mx-auto max-w-[940px] px-4 pt-3 pb-4 min-[360px]:px-[22px] md:px-10 md:py-5">
+          <nav aria-label="Breadcrumb" className="sr-only focus-within:not-sr-only">
+            <Link href="/">Home</Link> / <span aria-current="page">Legal Fees</span>
+          </nav>
+          <h1 className="font-serif text-[26px] font-bold leading-snug md:text-3xl">Legal Fees</h1>
+        </div>
+      </header>
+      <div className="mx-auto max-w-[940px] space-y-6 md:space-y-7 md:px-10 md:pt-8">
+        <section className="flex items-center justify-between gap-6 border-b border-slate-200 bg-[#f4f6fa] px-4 py-[18px] min-[360px]:px-[22px] md:border-b-0 md:border-l-[3px] md:border-l-gold-400 md:py-5">
+          <div className="w-full lg:max-w-[470px]">
+            <div className="flex flex-wrap items-baseline justify-between gap-2 lg:justify-start lg:gap-4">
+              <h2 className="text-lg font-bold md:text-xl">Consultation</h2>
+              <strong className="text-[23px] leading-snug tracking-tight md:text-2xl">{CONSULTATION.FEE_KRW_LABEL}</strong>
+            </div>
+            <p className="mt-1 text-sm leading-relaxed text-slate-700 md:text-[15px]">
+              {CONSULTATION.DURATION_MIN} minutes, VAT included. If we finish within {CONSULTATION.SHORT_DURATION_MIN} minutes,
+              you pay <strong className="text-navy-900">{CONSULTATION.SHORT_FEE_KRW_LABEL}</strong>.
+            </p>
           </div>
-
-          <p className="text-gray-600 text-sm leading-relaxed mt-4">
-            Retainer amounts are subject to VAT (10%), which is not included in the figures above. The
-            consultation fee below includes VAT.
-          </p>
-          <p className="text-gray-700 leading-relaxed mt-4">
-            Where your case falls within a range depends on its stage, its complexity, and the scope of work —
-            including work conducted in English. The exact figure is quoted in writing before you sign.
-          </p>
-        </section>
-
-        {/* Consultation fee block (shared standard block) */}
-        <section className="mb-12 bg-navy-900 text-white p-8 rounded-xl">
-          <ConsultationFees variant="dark" />
-          {/* Remote-nationwide brief B-2(4): consultation formats, /fees only. */}
-          <p className="text-gray-300 text-sm leading-relaxed mt-4">
-            Available in person at our Pyeongtaek office, by video (Google Meet), or by phone —
-            same fee. Video and phone consultations are paid in advance by bank transfer; if the
-            consultation ends within 30 minutes, ₩50,000 is refunded.
-          </p>
-          <div className="mt-6 flex flex-col sm:flex-row gap-4">
-            <Link
-              href="/contact"
-              className="bg-gold-400 hover:bg-gold-500 text-navy-900 px-6 py-3 rounded-sm font-bold transition-colors inline-flex items-center justify-center gap-2"
-            >
-              <Icons.Calendar className="w-5 h-5" aria-hidden="true" />
-              Request a Consultation
-            </Link>
-            <a
-              href={`tel:${CONTACT_INFO.PHONE}`}
-              className="border border-white/40 hover:bg-white/10 text-white px-6 py-3 rounded-sm font-bold transition-colors inline-flex items-center justify-center gap-2"
-            >
-              <Icons.Phone className="w-5 h-5" aria-hidden="true" />
-              {CONTACT_INFO.PHONE}
+          <div className="hidden shrink-0 flex-col items-center lg:flex">
+            <BookingLink />
+            <a href={`tel:${CONTACT_INFO.PHONE}`} className="inline-flex min-h-11 items-center gap-2 text-sm font-bold hover:underline">
+              <Icons.Phone className="size-4" aria-hidden="true" /> {CONTACT_INFO.PHONE}
             </a>
           </div>
         </section>
 
-        {/* What we will tell you before you pay anything */}
-        <section>
-          <h2 className="text-2xl font-serif font-bold text-navy-900 mb-4">
-            What we will tell you before you pay anything
-          </h2>
-          <ul className="space-y-3">
-            {[
-              'If we think your chances are poor, we will not recommend engaging us. That assessment is what the consultation fee buys.',
-              'Which situations can create additional costs during a case — and which cannot — explained before you sign, not discovered after.',
-              'Case record review and document analysis are quoted separately and agreed in advance.',
-            ].map((item) => (
-              <li key={item} className="flex items-start gap-3 text-gray-700">
-                <Icons.ArrowRight className="w-4 h-4 text-gold-500 mt-1.5 shrink-0" aria-hidden="true" />
-                <span className="leading-relaxed">{item}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-8 text-gray-700 leading-relaxed">
-            Ready to book?{' '}
-            <Link href="/contact" className="font-bold text-gold-600 hover:text-gold-700 underline underline-offset-2">
-              Send a consultation request
-            </Link>{' '}
-            — we&apos;ll reply with available times.
-          </p>
-        </section>
+        <div className="grid gap-y-6 px-4 min-[360px]:px-[22px] md:grid-cols-[1.15fr_1fr] md:gap-x-[6%] md:px-0">
+          <FeeTable title="Retainers by practice area" rows={RETAINER_RANGES}>
+            After reviewing your case, we confirm the retainer and any separate success fee in writing before you sign.
+          </FeeTable>
+          <div className="flex flex-col gap-6">
+            <FeeTable title="Flat fees" rows={FLAT_FEES}>
+              For unusually large estates, we quote any adjustment to the qualified acceptance fee in advance.
+            </FeeTable>
+            <FeeTable title="Corporate advisory" rows={[ADVISORY_FEE]}>
+              Rate from our <a className="underline underline-offset-2" href={`${CONTACT_INFO.KOREAN_SITE}/fees`}>Korean fee guide</a>.
+              We confirm the scope and quote before starting work.
+            </FeeTable>
+          </div>
+        </div>
+
+        <div className="grid border-t border-slate-300 px-4 min-[360px]:px-[22px] md:grid-cols-3 md:gap-x-7 md:border-0 md:px-0">
+          <FeeDetails title="Consultation details">
+            <ConsultationFees />
+            <p>Meet at our Pyeongtaek office, by video (Google Meet), or by phone for the same fee. Video and phone consultations are paid in advance by bank transfer. If the consultation ends within {CONSULTATION.SHORT_DURATION_MIN} minutes, we refund ₩50,000.</p>
+            <p>We quote case record review and document analysis separately and agree on the cost in advance. If we think your chances are poor, we will not recommend engaging us.</p>
+            <p>Send a request and we will reply with available times.</p>
+            <BookingLink />
+          </FeeDetails>
+          <FeeDetails title="How we set retainers and success fees">
+            <h3>Retainers</h3>
+            <p>You pay the retainer when you engage us. It covers the work of running your case regardless of outcome. We consider the scope of work, including work in English, and the factors below.</p>
+            <dl className="divide-y divide-slate-200 text-sm">
+              {RETAINER_RANGES.map(row => (
+                <div key={row.area} className="py-2">
+                  <dt className="font-bold text-navy-900">{row.area}</dt>
+                  <dd className="first-letter:uppercase">{row.dependsOn}</dd>
+                </div>
+              ))}
+            </dl>
+            <h3>Success fees</h3>
+            <p>A success fee applies only if you achieve the outcome defined in your engagement letter. It is separate from the retainer. We specify the outcome in writing, including whether we use the judgment amount or the amount actually collected.</p>
+            <p>In civil, real estate and family matters, the success fee is usually 1% to 10% of the amount in dispute. The larger the amount, the lower the percentage. In criminal matters, the success fee does not exceed the retainer.</p>
+            <p>Some simple cases carry no success fee. We explain any exceptions, possible additional costs and what counts as success before you sign. Agreed fees do not increase during the case. Flat-fee work carries no success fee.</p>
+          </FeeDetails>
+          <FeeDetails title="Monthly advisory plans">
+            <h3>Hourly advice</h3>
+            <p>Our Korean fee guide lists {ADVISORY_FEE.range} per hour, excluding VAT. We confirm the scope, estimated hours and total cost in advance.</p>
+            <h3>Monthly support</h3>
+            <p>Choose 10, 20 or 30 hours per month. For legal questions and document review, the same hourly rate applies. If your plan includes drafting or urgent replies within two business days, we confirm the applicable rate in writing before you sign.</p>
+            <p>Extra hours are billed at the agreed rate. Unused hours do not roll over. Hourly and monthly advisory work carries no success fee.</p>
+          </FeeDetails>
+        </div>
       </div>
     </div>
   )
