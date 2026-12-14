@@ -22,8 +22,9 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="pt-24 lg:pt-32">
-      <div className="container mx-auto px-6 max-w-4xl mb-10">
+    <div className="pt-16 lg:pt-24">
+      <ContactSection standalone />
+      <div className="container mx-auto px-6 max-w-2xl pb-28">
         <div className="rounded-xl overflow-hidden">
           <Image
             src="/assets/office-consult-detail.jpg"
@@ -31,11 +32,11 @@ export default function ContactPage() {
             width={1200}
             height={628}
             className="w-full h-auto object-cover"
-            sizes="(max-width: 768px) 100vw, 896px"
+            loading="lazy"
+            sizes="(max-width: 672px) 100vw, 624px"
           />
         </div>
       </div>
-      <ContactSection />
     </div>
   )
 }

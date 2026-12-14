@@ -41,21 +41,22 @@ export default function LandingTemplate({ page }: { page: LandingPage }) {
           <span className="text-gray-800">{page.title}</span>
         </nav>
 
-        {/* Header — decorative textured banner (readability overlay over image) */}
-        <header className="mb-12 relative rounded-xl overflow-hidden">
-          <Image
-            src="/assets/texture-section.png"
-            alt=""
-            fill
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, 768px"
-          />
-          <div className="absolute inset-0 bg-navy-900/85" aria-hidden="true" />
-          <div className="relative z-10 p-8 md:p-10">
+        <header className="mb-8 rounded-xl overflow-hidden bg-gradient-to-br from-navy-800 to-navy-900">
+          <div className="p-6 md:p-10">
             <h1 className="text-3xl md:text-5xl font-serif font-bold text-white mb-4 leading-tight">
               {page.title}
             </h1>
             <p className="text-lg text-gray-200 leading-relaxed">{page.heroSubtitle}</p>
+            {page.slug === 'english-speaking-lawyer-pyeongtaek' && (
+              <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
+                <a href="#situations" className="inline-flex items-center min-h-11 text-white underline underline-offset-4">
+                  What&apos;s your situation?
+                </a>
+                <Link href="/contact" className="inline-flex items-center min-h-11 rounded-md bg-gold-400 px-4 font-bold text-navy-900 hover:bg-white">
+                  Request a Consultation
+                </Link>
+              </div>
+            )}
           </div>
         </header>
 

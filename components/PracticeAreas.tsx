@@ -1,10 +1,7 @@
-'use client';
-
 import React from 'react';
 import Link from 'next/link';
 import { Icons } from './Icons';
 import SituationNav from './SituationNav';
-import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 /**
  * Home practice-area section. The card grid was replaced by the
@@ -12,15 +9,8 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
  * the sentence that matches their problem instead of guessing a legal field.
  */
 const PracticeAreas: React.FC = () => {
-    const { ref, isVisible } = useScrollAnimation(0.2);
-
     return (
-        <section
-            id="practice"
-            ref={ref as React.RefObject<HTMLElement>}
-            className={`py-20 md:py-32 bg-slate-50 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-                }`}
-        >
+        <section id="practice" className="py-20 md:py-32 bg-slate-50">
             <div className="container mx-auto px-6 max-w-3xl">
                 <SituationNav />
                 <p className="mt-8">

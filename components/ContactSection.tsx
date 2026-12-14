@@ -1,12 +1,11 @@
 'use client';
 
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import emailjs from '@emailjs/browser';
 import { Icons } from './Icons';
 import { CONTACT_INFO } from '../constants';
 import { trackEvent, reportAdsConversion, ADS_CONTACT_CONVERSION } from '../lib/gtag';
-import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 // EmailJS Configuration from environment variables
 const EMAILJS_SERVICE_ID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
@@ -135,14 +134,20 @@ function buildMessageBody(form: FormState): string {
     return lines.join('\n');
 }
 
-const ContactSection: React.FC = () => {
+const ContactSection = ({ standalone = false }: { standalone?: boolean }) => {
+    const Heading = standalone ? 'h1' : 'h2';
     const [formState, setFormState] = useState<FormState>(EMPTY_FORM);
     const [errors, setErrors] = useState<FieldErrors>({});
     // Honeypot: a field hidden from real users. If it is filled, the submission
     // is almost certainly a bot and is dropped.
     const [honeypot, setHoneypot] = useState('');
     const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
-    const { ref, isVisible } = useScrollAnimation(0.2);
+    const confirmation = useRef<HTMLDivElement>(null);
+    useEffect(() => {
+        if (status !== 'success') return;
+        confirmation.current?.focus({ preventScroll: true });
+        confirmation.current?.scrollIntoView({ block: 'center', behavior: 'instant' });
+    }, [status]);
     // Fire "contact_form_started" only on the first interaction.
     const startedRef = useRef(false);
     // Synchronous double-submit guard: React state updates are async, so two
@@ -160,7 +165,7 @@ const ContactSection: React.FC = () => {
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
         // Guard against double submission (e.g. Enter key + click).
-        if (status === 'submitting' || submittingRef.current) return;
+        if (status === 'success' || status === 'submitting' || submittingRef.current) return;
 
         // Honeypot tripped → silently accept without sending (do not tip off the bot).
         if (honeypot.trim() !== '') {
@@ -219,17 +224,10 @@ const ContactSection: React.FC = () => {
         'text-xs font-bold uppercase tracking-widest text-gray-400 border-b border-gray-200 pb-2';
 
     return (
-        <section
-            id="contact"
-            ref={ref as React.RefObject<HTMLElement>}
-            className={`py-20 bg-slate-50 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-                }`}
-        >
-            <div className="container mx-auto px-6 max-w-4xl">
-                {/* Header — §3: value frame, fee line, and the pressure-removal
-                    paragraph are kept verbatim; only the review-flow sentence moves. */}
-                <div className="text-center mb-12">
-                    <h2 className="text-3xl font-serif font-bold text-navy-900 mb-4">Request a Consultation</h2>
+        <section id="contact" aria-labelledby="request-title" className={standalone ? 'scroll-mt-24 bg-slate-50 pt-8 pb-10' : 'scroll-mt-24 py-16 bg-slate-50'}>
+            <div className="container mx-auto px-5 md:px-6 max-w-4xl">
+                <div className="text-center mb-6">
+                    <Heading id="request-title" className="text-3xl font-serif font-bold text-navy-900 mb-3">Request a Consultation</Heading>
                     <p className="text-gray-600 max-w-2xl mx-auto mb-5">
                         Meet directly with the attorney who would actually handle your case — by video,
                         by phone, or in person at our Pyeongtaek office.
@@ -245,24 +243,15 @@ const ContactSection: React.FC = () => {
                             transfer — we send an invoice with our account details when we reply.
                         </p>
                     )}
-                    <p className="text-gray-600 max-w-2xl mx-auto mb-3">
-                        Tell us briefly about your situation. We will review whether we can assist and check
-                        for potential conflicts of interest. If appropriate, we will contact you with
-                        available consultation times.
-                    </p>
-                    {/* Pressure-removal paragraph — keep (balances the checkbox friction). */}
-                    <p className="text-gray-500 text-sm max-w-2xl mx-auto">
-                        Sending this form does not commit you to anything. Deciding whether to hire us after
-                        the consultation is entirely up to you — and your appointment is not confirmed until
-                        we contact you.
-                    </p>
                 </div>
 
-                <div className="bg-white p-8 md:p-12 rounded-xl shadow-lg relative overflow-hidden">
-                    {/* Success Overlay — §8. */}
-                    {status === 'success' && (
+                <div className="bg-white p-5 md:p-10 rounded-xl shadow-lg relative overflow-hidden">
+                    {status === 'success' ? (
                         <div
-                            className="absolute inset-0 bg-white z-10 flex flex-col items-center justify-center text-center p-8 animate-fade-in"
+                            id="contact-success"
+                            ref={confirmation}
+                            tabIndex={-1}
+                            className="flex flex-col items-center text-center py-6 scroll-mt-24"
                             role="alert"
                             aria-live="polite"
                         >
@@ -284,15 +273,17 @@ const ContactSection: React.FC = () => {
                                 Please do not send additional confidential documents unless requested.
                             </p>
                             <button
-                                onClick={() => setStatus('idle')}
+                                onClick={() => {
+                                    startedRef.current = false;
+                                    setStatus('idle');
+                                }}
                                 className="mt-6 text-gold-600 font-bold hover:text-gold-700 underline"
                             >
                                 Send another request
                             </button>
                         </div>
-                    )}
-
-                    <form onSubmit={handleSubmit} onFocus={handleFormStart} className="space-y-6">
+                    ) : (
+                    <form id="consultation-form" onSubmit={handleSubmit} onFocus={handleFormStart} className="space-y-6">
                         {/* ——— About You ——— */}
                         <p className={groupHeadingClass}>About You</p>
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -303,6 +294,7 @@ const ContactSection: React.FC = () => {
                                 </label>
                                 <input
                                     id="contact-name"
+                                    autoComplete="name"
                                     type="text"
                                     required
                                     maxLength={LIMITS.name}
@@ -533,6 +525,16 @@ const ContactSection: React.FC = () => {
 
                         {/* ——— Consultation Fee & Privacy ——— */}
                         <p className={groupHeadingClass}>Consultation Fee &amp; Privacy</p>
+                    <p className="text-sm text-gray-600">
+                        Tell us briefly about your situation. We will review whether we can assist and check
+                        for potential conflicts of interest. If appropriate, we will contact you with
+                        available consultation times.
+                    </p>
+                    <p className="text-gray-600 text-sm">
+                        Sending this form does not commit you to anything. Deciding whether to hire us after
+                        the consultation is entirely up to you — and your appointment is not confirmed until
+                        we contact you.
+                    </p>
                         {/* 7. Fee acknowledgement + personal-information consent (single checkbox) */}
                         <div>
                             <label htmlFor="contact-agree" className="flex items-start gap-3 cursor-pointer">
@@ -613,6 +615,7 @@ const ContactSection: React.FC = () => {
                             </p>
                         )}
                     </form>
+                    )}
                 </div>
             </div>
         </section>

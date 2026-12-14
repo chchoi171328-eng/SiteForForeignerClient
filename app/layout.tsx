@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import ConsultationShortcut from '../components/ConsultationShortcut'
 import { Cinzel, Lato } from 'next/font/google'
 import './globals.css'
 import Header from '../components/Header'
@@ -93,13 +93,7 @@ export default function RootLayout({
           >
             <Icons.Phone className="w-6 h-6" />
           </a>
-          <Link
-            href="/contact"
-            className="bg-navy-900 text-white pl-5 pr-6 py-4 rounded-full shadow-2xl inline-flex items-center gap-2 font-bold text-sm hover:bg-navy-800 transition-colors"
-          >
-            <Icons.Calendar className="w-5 h-5 shrink-0" aria-hidden="true" />
-            Request a Consultation
-          </Link>
+          <ConsultationShortcut />
         </div>
       </body>
     </html>

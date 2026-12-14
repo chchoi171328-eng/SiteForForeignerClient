@@ -62,6 +62,7 @@ export const LANDING_PAGES: LandingPage[] = [
     centralQuestion: 'Is there a lawyer in Pyeongtaek I can consult with in English?',
     title: 'English-Speaking Lawyer in Pyeongtaek',
     showSituationNav: true,
+    situationNavAfterIndex: 0,
     metaTitle: 'English-Speaking Lawyer in Pyeongtaek | SOL & LUNA Law Firm',
     metaDescription:
       'Consult a Korean lawyer in English in Pyeongtaek. Paid consultations conducted directly by the attorney, by appointment. Fees, process, and office details.',

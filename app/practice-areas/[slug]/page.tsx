@@ -122,6 +122,8 @@ export default async function PracticeAreaDetailPage({
             <div className="relative h-48 md:h-64 rounded-xl overflow-hidden">
               <Image
                 src={area.headerImage}
+                loading={area.slug === 'criminal-defense' ? 'eager' : 'lazy'}
+                fetchPriority={area.slug === 'criminal-defense' ? 'high' : 'auto'}
                 alt=""
                 fill
                 className="object-cover"
@@ -152,6 +154,17 @@ export default async function PracticeAreaDetailPage({
               <p className="text-gray-500 mt-1">For foreign residents in Korea · Pyeongtaek</p>
             </div>
           </header>
+        )}
+
+        {area.slug === 'criminal-defense' && (
+          <nav aria-label="Police questioning guides" className="flex flex-wrap gap-3 -mt-4 mb-8">
+            <Link href="/guides/criminal-defense/received-a-police-summons" className="rounded-md border border-gray-300 px-4 py-3 font-bold text-navy-900 hover:border-gold-500">
+              Received a police summons?
+            </Link>
+            <Link href="/usfk-sofa-legal-matters-korea" className="rounded-md border border-gray-300 px-4 py-3 font-bold text-navy-900 hover:border-gold-500">
+              USFK &amp; SOFA legal matters
+            </Link>
+          </nav>
         )}
 
         {/* 1. Overview */}

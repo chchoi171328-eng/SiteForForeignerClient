@@ -161,7 +161,7 @@ const GROUPS: SituationGroup[] = [
 
 const SituationNav: React.FC = () => {
   return (
-    <div>
+    <div id="situations" className="scroll-mt-24">
       <h2 className="text-2xl md:text-3xl font-serif font-bold text-navy-900 mb-3">
         What&apos;s your situation?
       </h2>
