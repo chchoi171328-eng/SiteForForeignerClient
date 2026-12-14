@@ -50,6 +50,15 @@ export default function LegalDocumentPage({ doc }: { doc: LegalDocument }) {
                 ))}
               </ul>
             )}
+            {section.links && (
+              <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm leading-6">
+                {section.links.map(({ label, href }) => (
+                  <li key={href} className="min-w-0 break-words">
+                    <a href={href} className="text-navy-900 underline underline-offset-4 hover:text-navy-700">{label}</a>
+                  </li>
+                ))}
+              </ul>
+            )}
           </section>
         ))}
 

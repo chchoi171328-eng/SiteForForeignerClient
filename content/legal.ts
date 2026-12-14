@@ -1,6 +1,6 @@
 // Legal document content (single source of truth) for /privacy, /terms, /disclaimer.
 //
-// Privacy and Disclaimer text is migrated verbatim from the former footer modals.
+// The privacy notice applies to the English site and its own analytics property.
 // Terms of Use is standard website boilerplate and is flagged for attorney review
 // (see `needsReview`). Contact details come from CONTACT_INFO so they never drift.
 
@@ -10,6 +10,7 @@ export type LegalSection = {
   heading?: string
   paragraphs?: string[]
   bullets?: string[]
+  links?: { label: string; href: string }[]
 }
 
 export type LegalDocument = {
@@ -28,69 +29,101 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
   {
     slug: 'privacy',
     title: 'Privacy Policy',
+    effectiveDate: 'December 14, 2026',
     metaDescription:
-      'How SOL & LUNA Law Firm collects, uses, and protects your personal information under the Korean Personal Information Protection Act (PIPA).',
+      'How SOL & LUNA Law Firm handles consultation requests, analytics, advertising data and international transfers on www.lsfp.co.kr.',
     intro:
-      'SOL & LUNA Law Firm ("we," "our," or "us") is committed to protecting your privacy and personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.',
+      'This policy covers the English website of SOL & LUNA Law Firm (법무법인 명). Analytics and advertising tags can run before you submit a request. If you submit the form, Google Ads may also receive a hashed version of your email address. You can call us directly at +82 31 658 6100 instead of using the form.',
     sections: [
       {
-        heading: '1. Information We Collect',
+        heading: '1. What we ask for and why',
         paragraphs: [
-          'We may collect personal information that you voluntarily provide to us when you contact us, including but not limited to:',
+          'We use the information you submit with your consent to review your request, check for possible conflicts of interest, reply and arrange a consultation. The email we receive includes your acknowledgment of the fee and your consent to the handling of your request.',
+          'You can decline to provide the required information or withhold consent. In that case, we cannot accept a request through the form. Please leave out government ID numbers, passwords, original evidence and unnecessary information about other people.',
         ],
         bullets: [
-          'Name and contact information (email address, phone number, address)',
-          'Legal matter details and case information',
-          'Communication preferences',
-          'Any other information you choose to provide',
+          'Required for all requests — your name, email address, a brief description of the matter, your preferred consultation method and how you would like us to contact you.',
+          'Phone number — required for a phone or video consultation, or if you ask us to call you. Otherwise it is optional. If you ask for a call, you can suggest a time.',
+          'If you email us directly, we receive your sender address and the contents of your message.',
         ],
       },
       {
-        heading: '2. How We Use Your Information',
-        paragraphs: ['We use the information we collect to:'],
+        heading: '2. What happens when you visit',
+        paragraphs: [
+          'Your browser connects to our hosting, analytics and advertising services. Depending on the service, they may process your IP address, approximate location, visit time, pages and referring URLs, ad click and cookie identifiers, device type, operating system, browser and screen size. Our hosting provider uses request and error logs to operate and secure the site.',
+          'Google Analytics 4 measures page visits, selections of legal topics, form starts, successful requests and clicks on phone, email, map and other links. The submission event includes your choice of consultation method. A phone link click does not tell us whether a call took place.',
+          'The site also uses a Google Ads tag to measure how visits lead to requests. Our code reports a consultation conversion after the email service accepts the request. The tags can send page and interaction signals even if you do not finish the form or an advertising campaign is paused.',
+        ],
+      },
+      {
+        heading: '3. Contact details and Google Ads',
+        paragraphs: [
+          'A separate Google tag feature can detect contact details on the form and send Google Ads a one-way hash of your email address. A hash is a code derived from the address. Google can compare it with a similarly coded address to help match a request to an ad interaction. This information can still be linked to a person.',
+          'We do not include your name, phone number, email address or description of the matter in the analytics and conversion events that we program for a successful request. The automatic email matching described above operates separately. We do not ask you to agree to personalized advertising in the consultation checkbox.',
+          'Google may use cookies and similar identifiers for ad measurement, remarketing and personalized advertising, depending on your settings and the applicable permissions. You can find controls below.',
+        ],
+        links: [
+          { label: 'How Google handles conversion data', href: 'https://support.google.com/adspolicy/answer/9755941?hl=en' },
+          { label: 'How Google uses data from partner sites', href: 'https://policies.google.com/technologies/partner-sites?hl=en' },
+        ],
+      },
+      {
+        heading: '4. Providers and international transfers',
+        paragraphs: [
+          'Our website and mail services send information over encrypted internet connections. Some providers process data in the United States. When you submit the form, your browser sends the request to EmailJS for delivery to the firm.',
+        ],
         bullets: [
-          'Provide legal services and respond to your inquiries',
-          'Communicate with you about your legal matters',
-          'Improve our services and client experience',
-          'Comply with legal obligations',
+          'Vercel Inc. (United States) hosts the site and processes connection and device information as pages load. It keeps operational and security records for the periods needed to provide and protect the service. Contact privacy@vercel.com.',
+          'EmailJS Pte. Ltd. (processing in the United States) receives the form information listed in section 1 when you submit. Where delivery history is enabled, its published plans provide for 7 or 30 days of history. The message travels through the firm’s mail services, including Gmail (Google LLC, United States) and NAVER Mail (NAVER Corporation, South Korea).',
+          'Google LLC (United States) receives the visit, interaction and advertising data described in sections 2 and 3 when you browse or interact with the site. Loading the embedded office map also sends connection details such as your IP address and browser information to Google Maps. Google applies service-specific retention periods to its advertising and map records.',
+        ],
+        links: [
+          { label: 'Vercel privacy notice', href: 'https://vercel.com/legal/privacy-notice' },
+          { label: 'EmailJS privacy policy', href: 'https://www.emailjs.com/legal/privacy-policy/' },
+          { label: 'Contact EmailJS', href: 'https://www.emailjs.com/contact-us/' },
+          { label: 'Google privacy inquiries', href: 'https://support.google.com/policies/troubleshooter/7575787?hl=en' },
+          { label: 'NAVER Privacy Center', href: 'https://privacy.naver.com/' },
         ],
       },
       {
-        heading: '3. Retention Period',
+        heading: '5. Your choices about transfers',
         paragraphs: [
-          'We retain the personal information you submit through an inquiry for one (1) year from the date of collection, after which it is destroyed without delay. Where a specific retention period is required by applicable law, we retain the relevant information for that statutory period.',
+          'Article 28-8(1)(3)(a) of Korea’s Personal Information Protection Act can apply to overseas processing or storage necessary to enter into or perform a contract for the consultation you request. That ground does not cover advertising. Transfers for advertising require a separate lawful basis, such as separate consent. We disclose personal information to third parties only within the scope permitted by law.',
+          'If you do not want your request transmitted overseas through the form, please call us directly. We cannot process an online request without the delivery services above. Browser settings can limit some tracking but cannot prevent all connection data from reaching a provider when you load a page.',
         ],
       },
       {
-        heading: '4. Third-Party Processors and Cross-Border Transfer',
+        heading: '6. How long information is kept',
         paragraphs: [
-          'To receive and respond to your inquiries, we use EmailJS, an email delivery service, to transmit the contents of your inquiry to us. The information transferred is limited to what you include in the inquiry — such as your name, contact details, and message — and is used only to deliver and respond to that inquiry.',
-          'To understand how visitors use our website, we use Google Analytics, which collects usage data such as pages viewed and general interactions in an aggregated form. Google Analytics does not receive the contents of your inquiries.',
-          'Both providers process data on servers located outside Korea (in the United States), so using this website and submitting an inquiry may involve a cross-border transfer of the personal information described above.',
+          'We keep consultation requests for one year from collection and then destroy them without delay. If the law requires longer retention, we keep only the required records separately for the statutory period. If you engage us, separate arrangements apply to your case file.',
+          'For this English site, Google Analytics is set to retain event data for 2 months and user data for 14 months. New activity resets the retention period for the relevant user. Aggregated reports can remain available longer. These settings do not determine how long we keep your email.',
+          'We review records due for deletion, securely delete electronic files and shred or otherwise securely destroy paper copies. We use measures such as encrypted transmission and access controls to protect information.',
         ],
       },
       {
-        heading: '5. Cookies',
+        heading: '7. Cookies and advertising choices',
         paragraphs: [
-          'This website uses cookies that are strictly necessary for it to function, and Google Analytics cookies that help us measure website usage. This website does not use advertising cookies. You can control or delete cookies through your browser settings.',
+          'Cookies are small pieces of data stored by your browser. They can distinguish visits and help link an ad click to a later consultation request. For example, the standard lifetime of the Google Analytics _ga cookie is two years.',
+          'You can block or delete cookies in your browser’s privacy settings. This may affect some site features and measurement. Turning off personalized ads can still leave basic analytics and conversion measurement active. Contact us about data already sent.',
+        ],
+        links: [
+          { label: 'Google Analytics opt-out tool', href: 'https://tools.google.com/dlpage/gaoptout?hl=en' },
+          { label: 'Google My Ad Center', href: 'https://myadcenter.google.com/' },
+          { label: 'Google cookie lifetimes', href: 'https://policies.google.com/technologies/cookies?hl=en' },
+          { label: 'Google data retention', href: 'https://policies.google.com/technologies/retention?hl=en' },
         ],
       },
       {
-        heading: '6. Information Security',
+        heading: '8. Your rights and how to contact us',
         paragraphs: [
-          'We implement appropriate technical and organizational security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.',
+          'You or your legal or authorized representative may request access, correction, deletion or restriction of processing, withdraw consent or raise a concern. We will verify identity or authority and respond in accordance with Korean law. Please do not send identity documents or case evidence with your initial privacy inquiry.',
+          'Contact the Administration Team at SOL & LUNA Law Firm. Our office is at 5F, SJ Plaza, 1029-1 Pyeongnam-ro, Pyeongtaek-si, Gyeonggi-do, South Korea.',
+          'We publish changes and the effective date on this page. This revision explains our form fields, advertising and analytics tags, email matching, transfers and privacy controls. The Korean website has its own form and retention terms.',
         ],
-      },
-      {
-        heading: '7. Your Rights',
-        paragraphs: [
-          'Under the Korean Personal Information Protection Act (PIPA), you have the right to access, correct, delete, or suspend the processing of your personal information. You may exercise these rights by contacting us.',
-        ],
-      },
-      {
-        heading: '8. Contact Us',
-        paragraphs: [
-          `If you have any questions about this Privacy Policy, please contact us at ${CONTACT_INFO.EMAIL} or call ${CONTACT_INFO.PHONE}.`,
+        links: [
+          { label: CONTACT_INFO.EMAIL, href: `mailto:${CONTACT_INFO.EMAIL}` },
+          { label: '+82 31 658 6100', href: 'tel:+82316586100' },
+          { label: 'Korean website privacy policy', href: `${CONTACT_INFO.KOREAN_SITE}/privacy` },
         ],
       },
     ],
