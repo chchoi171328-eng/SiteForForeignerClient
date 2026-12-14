@@ -81,7 +81,7 @@ export default async function BlogPostPage({
 
   return (
     <div className="pt-24 lg:pt-32 pb-20">
-      <TrackView event="blog_article_viewed" params={{ slug: post.slug }} />
+      <TrackView event="blog_article_viewed" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <article className="container mx-auto px-6 max-w-3xl">

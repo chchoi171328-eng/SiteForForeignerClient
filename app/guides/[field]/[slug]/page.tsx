@@ -74,7 +74,7 @@ export default async function GuidePage({
 
   return (
     <div className="pt-24 lg:pt-32 pb-20">
-      <TrackView event="guide_viewed" params={{ field: guide.field, slug: guide.slug }} />
+      <TrackView event="guide_viewed" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <article className="container mx-auto px-6 max-w-3xl">

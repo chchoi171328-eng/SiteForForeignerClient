@@ -20,7 +20,9 @@ export function reportAdsConversion(sendTo: string) {
     if (typeof window === 'undefined') return;
     const gtag = (window as unknown as { gtag?: GtagFn }).gtag;
     if (typeof gtag === 'function') {
-        gtag('event', 'conversion', { send_to: sendTo });
+        try {
+            gtag('event', 'conversion', { send_to: sendTo });
+        } catch { /* An accepted request must still show success. */ }
     }
 }
 
@@ -30,11 +32,16 @@ export function reportAdsConversion(sendTo: string) {
  * Safe to call when GA is absent (e.g. NEXT_PUBLIC_GA_MEASUREMENT_ID unset in
  * dev): it becomes a no-op instead of throwing.
  */
-export function trackEvent(action: string, params?: Record<string, unknown>) {
-    if (typeof window === 'undefined') return;
+export function trackEvent(action: string) {
+    const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+    if (typeof window === 'undefined' || !measurementId) return;
     const gtag = (window as unknown as { gtag?: GtagFn }).gtag;
     if (typeof gtag === 'function') {
-        gtag('event', action, params);
+        // Do not forward topics, labels or any form fields. Only the explicit
+        // consultation conversion above is addressed to the Ads destination.
+        try {
+            gtag('event', action, { send_to: measurementId });
+        } catch { /* Tracking must not interrupt form submission or navigation. */ }
     }
 }
 

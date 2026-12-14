@@ -202,9 +202,7 @@ const ContactSection = ({ standalone = false }: { standalone?: boolean }) => {
             );
 
             setStatus('success');
-            // Same event name and timing; the consultation_method parameter was
-            // added by the remote-nationwide brief B-1.
-            trackEvent('contact_form_submitted', { consultation_method: formState.meetMethod });
+            trackEvent('contact_form_submitted');
             // Google Ads conversion — only after the request was actually delivered,
             // so it never fires on click, on a validation failure, or on a send error.
             reportAdsConversion(ADS_CONTACT_CONVERSION);

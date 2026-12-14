@@ -103,7 +103,7 @@ export default async function PracticeAreaDetailPage({
 
   return (
     <div className="pt-24 lg:pt-32 pb-20">
-      <TrackView event="practice_area_viewed" params={{ slug: area.slug }} />
+      <TrackView event="practice_area_viewed" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="container mx-auto px-6 max-w-3xl">

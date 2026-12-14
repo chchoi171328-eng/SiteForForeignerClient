@@ -181,7 +181,7 @@ const SituationNav: React.FC = () => {
               <li key={row.id}>
                 <Link
                   href={row.href}
-                  onClick={() => trackEvent('situation_click', { label: row.id })}
+                  onClick={() => trackEvent('situation_click')}
                   className="group flex items-center justify-between gap-4 min-h-[44px] py-3 px-1 hover:bg-slate-50 transition-colors"
                 >
                   <span className="text-gray-800 leading-snug">&ldquo;{row.sentence}&rdquo;</span>
@@ -210,7 +210,7 @@ const SituationNav: React.FC = () => {
           <li>
             <Link
               href="/korea-legal-matters-from-abroad"
-              onClick={() => trackEvent('situation_click', { label: 'from-abroad' })}
+              onClick={() => trackEvent('situation_click')}
               className="group flex items-center justify-between gap-4 min-h-[44px] py-3 px-1 hover:bg-slate-50 transition-colors"
             >
               <span className="text-gray-800 leading-snug">
@@ -233,7 +233,7 @@ const SituationNav: React.FC = () => {
       {/* Catch-all — the one box that is clickable as a whole. */}
       <Link
         href="/contact"
-        onClick={() => trackEvent('situation_click', { label: 'catchall' })}
+        onClick={() => trackEvent('situation_click')}
         className="group flex items-center justify-between gap-4 min-h-[44px] mt-8 p-5 rounded-lg border border-gold-400/60 bg-gold-400/5 hover:bg-gold-400/15 transition-colors"
       >
         <span>

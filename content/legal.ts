@@ -33,7 +33,7 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
     metaDescription:
       'How SOL & LUNA Law Firm handles consultation requests, analytics, advertising data and international transfers on www.lsfp.co.kr.',
     intro:
-      'This policy covers the English website of SOL & LUNA Law Firm (법무법인 명). Analytics and advertising tags can run before you submit a request. If you submit the form, Google Ads may also receive a hashed version of your email address. You can call us directly at +82 31 658 6100 instead of using the form.',
+      'This policy covers the English website of SOL & LUNA Law Firm (법무법인 명). Analytics and ad measurement can run when you visit, before you submit a request and without a separate prompt. We have turned off automatic contact matching for ads. You can call us directly at +82 31 658 6100 instead of using the form.',
     sections: [
       {
         heading: '1. What we ask for and why',
@@ -51,16 +51,16 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
         heading: '2. What happens when you visit',
         paragraphs: [
           'Your browser connects to our hosting, analytics and advertising services. Depending on the service, they may process your IP address, approximate location, visit time, pages and referring URLs, ad click and cookie identifiers, device type, operating system, browser and screen size. Our hosting provider uses request and error logs to operate and secure the site.',
-          'Google Analytics 4 measures page visits, selections of legal topics, form starts, successful requests and clicks on phone, email, map and other links. The submission event includes your choice of consultation method. A phone link click does not tell us whether a call took place.',
+          'Google Analytics 4 measures page visits, use of the topic menu, form starts, successful requests and clicks on phone, email, map and other links. Our page view events use broad sections. Our menu and form events omit your selected topic and consultation method. A phone link click does not tell us whether a call took place.',
           'The site also uses a Google Ads tag to measure how visits lead to requests. Our code reports a consultation conversion after the email service accepts the request. The tags can send page and interaction signals even if you do not finish the form or an advertising campaign is paused.',
         ],
       },
       {
         heading: '3. Contact details and Google Ads',
         paragraphs: [
-          'A separate Google tag feature can detect contact details on the form and send Google Ads a one-way hash of your email address. A hash is a code derived from the address. Google can compare it with a similarly coded address to help match a request to an ad interaction. This information can still be linked to a person.',
-          'We do not include your name, phone number, email address or description of the matter in the analytics and conversion events that we program for a successful request. The automatic email matching described above operates separately. We do not ask you to agree to personalized advertising in the consultation checkbox.',
-          'Google may use cookies and similar identifiers for ad measurement, remarketing and personalized advertising, depending on your settings and the applicable permissions. You can find controls below.',
+          'We disabled the Google tag feature that automatically detects contact information for ad matching. Before this change, Google Ads could receive a hashed version of your email address. Turning the feature off does not erase data already sent.',
+          'Our consultation and phone click events do not include your name, phone number, email address or description of the matter. The form still sends your request to our office through the delivery services listed below.',
+          'We instruct our Google tag to disable ad personalization, including remarketing. Google can still use cookies and similar identifiers to measure visits and attribute a request to an ad click. You can find controls below.',
         ],
         links: [
           { label: 'How Google handles conversion data', href: 'https://support.google.com/adspolicy/answer/9755941?hl=en' },
@@ -118,7 +118,7 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
         paragraphs: [
           'You or your legal or authorized representative may request access, correction, deletion or restriction of processing, withdraw consent or raise a concern. We will verify identity or authority and respond in accordance with Korean law. Please do not send identity documents or case evidence with your initial privacy inquiry.',
           'Contact the Administration Team at SOL & LUNA Law Firm. Our office is at 5F, SJ Plaza, 1029-1 Pyeongnam-ro, Pyeongtaek-si, Gyeonggi-do, South Korea.',
-          'We publish changes and the effective date on this page. This revision explains our form fields, advertising and analytics tags, email matching, transfers and privacy controls. The Korean website has its own form and retention terms.',
+          'We publish changes and the effective date on this page. This revision explains our form fields, transfers and privacy controls. It also records the removal of automatic ad contact matching and ad personalization and describes the measurement we keep. The Korean website has its own form and retention terms.',
         ],
         links: [
           { label: CONTACT_INFO.EMAIL, href: `mailto:${CONTACT_INFO.EMAIL}` },
