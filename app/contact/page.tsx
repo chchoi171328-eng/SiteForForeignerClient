@@ -2,21 +2,18 @@ import Image from 'next/image'
 import ContactSection from '@/components/ContactSection'
 import type { Metadata } from 'next'
 
+const title = 'Request a Legal Consultation in English'
+const description =
+  'Request a paid consultation with a Korean lawyer in English. Meet by video or phone across Korea, or in person at our Pyeongtaek office.'
+
 export const metadata: Metadata = {
-  title: 'Contact Us',
-  description: 'Request a paid English consultation with a Korean attorney. Available by video or phone across Korea, or in person at our Pyeongtaek office.',
-  openGraph: {
-    title: 'Contact Us | SOL & LUNA Law Firm',
-    description: 'Request a paid English consultation with a Korean attorney. Available by video or phone across Korea, or in person at our Pyeongtaek office.',
-    url: 'https://www.lsfp.co.kr/contact',
-  },
-  twitter: {
-    card: 'summary',
-    title: 'Contact Us | SOL & LUNA Law Firm',
-    description: 'Request a paid English consultation with a Korean attorney. Available by video or phone across Korea, or in person at our Pyeongtaek office.',
-  },
+  title,
+  description,
+  openGraph: { title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/contact' },
+  twitter: { card: 'summary', title: title + ' | SOL & LUNA Law Firm', description },
   alternates: {
     canonical: 'https://www.lsfp.co.kr/contact',
+    languages: { ko: 'https://www.sllaw.co.kr/consultation', en: 'https://www.lsfp.co.kr/contact' },
   },
 }
 

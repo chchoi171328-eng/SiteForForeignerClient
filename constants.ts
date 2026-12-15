@@ -64,7 +64,7 @@ export const ATTORNEY = {
   ],
   // Real English-service model, per the firm: attorney consults in English directly.
   englishService: "Consultations are conducted directly by the attorney in English.",
-  koreanProfileUrl: "https://www.sllaw.co.kr"
+  koreanProfileUrl: "https://www.sllaw.co.kr/attorneys/choi-cheolho"
 };
 
 // Header/footer navigation. "Contact" is intentionally absent: in the header

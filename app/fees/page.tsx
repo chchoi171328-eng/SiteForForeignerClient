@@ -9,23 +9,19 @@ import { FeeDetails } from './FeeDetails'
 
 const PAGE_URL = 'https://www.lsfp.co.kr/fees'
 
+const title = 'Lawyer Fees in Korea: Consultations and Retainers'
+const description =
+  'A 60-minute consultation costs ₩150,000, or ₩100,000 if it ends within 30 minutes, VAT included. See retainer ranges by practice area and flat fees.'
+
 export const metadata: Metadata = {
-  title: 'Legal Fees',
-  description:
-    'SOL & LUNA legal fees for foreign residents in Korea — how retainers and success fees work, retainer ranges by practice area, and the flat consultation fee. Quoted in writing before you sign.',
-  openGraph: {
-    title: 'Legal Fees | SOL & LUNA Law Firm',
-    description:
-      'How legal fees work in Korea, retainer ranges by practice area, and the flat consultation fee — quoted in writing before you sign.',
-    url: PAGE_URL,
+  title,
+  description,
+  openGraph: { title: title + ' | SOL & LUNA Law Firm', description, url: PAGE_URL },
+  twitter: { card: 'summary', title: title + ' | SOL & LUNA Law Firm', description },
+  alternates: {
+    canonical: PAGE_URL,
+    languages: { ko: 'https://www.sllaw.co.kr/fees', en: 'https://www.lsfp.co.kr/fees' },
   },
-  twitter: {
-    card: 'summary',
-    title: 'Legal Fees | SOL & LUNA Law Firm',
-    description:
-      'How legal fees work in Korea, retainer ranges by practice area, and the flat consultation fee.',
-  },
-  alternates: { canonical: PAGE_URL },
 }
 
 const jsonLd = {

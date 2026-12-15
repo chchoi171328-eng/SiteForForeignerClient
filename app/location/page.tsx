@@ -4,21 +4,18 @@ import LocationSection from '@/components/LocationSection'
 import { SERVICE_AREAS } from '@/content/serviceAreas'
 import type { Metadata } from 'next'
 
+const title = 'Pyeongtaek Law Office: Map and Directions'
+const description =
+  'Find SOL & LUNA across from the Pyeongtaek courthouse at 5F, SJ Plaza, 1029-1 Pyeongnam-ro. See entrance photos, office hours and directions. Visits by appointment.'
+
 export const metadata: Metadata = {
-  title: 'Location & Office',
-  description: 'Visit the SOL & LUNA Law Firm office located in Pyeongtaek, Gyeonggi-do. Providing reliable legal representation for foreigners in Korea.',
-  openGraph: {
-    title: 'Location & Office | SOL & LUNA Law Firm',
-    description: 'Find our office in Pyeongtaek — conveniently located to serve the international community near Camp Humphreys.',
-    url: 'https://www.lsfp.co.kr/location',
-  },
-  twitter: {
-    card: 'summary',
-    title: 'Location & Office | SOL & LUNA Law Firm',
-    description: 'Find our office in Pyeongtaek — conveniently located to serve the international community.',
-  },
+  title,
+  description,
+  openGraph: { title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/location' },
+  twitter: { card: 'summary', title: title + ' | SOL & LUNA Law Firm', description },
   alternates: {
     canonical: 'https://www.lsfp.co.kr/location',
+    languages: { ko: 'https://www.sllaw.co.kr/locations/pyeongtaek', en: 'https://www.lsfp.co.kr/location' },
   },
 }
 
@@ -26,6 +23,7 @@ export default function LocationPage() {
   return (
     <div className="pt-24 lg:pt-32">
       <div className="container mx-auto px-6 max-w-3xl mb-4">
+        <h1 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-5">Directions to our Pyeongtaek office</h1>
         <p className="text-gray-700 leading-relaxed text-lg">
           Our office is on the 5th floor of SJ Plaza in central Pyeongtaek, minutes from the Pyeongtaek
           courthouse and Public Prosecution Service office — the buildings where local cases are actually decided.
@@ -33,6 +31,11 @@ export default function LocationPage() {
           office for your initial consultation. Video and phone consultations are available across Korea.
         </p>
       </div>
+
+      <nav aria-label="Plan your visit" className="container mx-auto px-6 max-w-3xl mb-8 flex flex-wrap gap-x-6 gap-y-2 font-bold text-navy-900 underline underline-offset-4">
+        <Link href="/fees">Consultation fees</Link>
+        <Link href="/contact">Request an appointment</Link>
+      </nav>
 
       {/* Wayfinding photos — kept in their original portrait ratio */}
       <div className="container mx-auto px-6 max-w-5xl mb-12">

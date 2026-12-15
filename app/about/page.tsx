@@ -2,21 +2,18 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import AttorneyIntro from '@/components/AttorneyIntro'
 
+const title = 'About Our Law Firm in Pyeongtaek'
+const description =
+  'Meet Chulho Choi and learn how SOL & LUNA handles cases for foreign clients in Korea, from the initial assessment to a written fee quote.'
+
 export const metadata: Metadata = {
-  title: 'About Us',
-  description: 'How SOL & LUNA (Law Firm Myeong), a Korean law firm in Pyeongtaek, actually operates — a limited caseload, fees quoted upfront, and honest assessments for foreign residents.',
-  openGraph: {
-    title: 'About Us | SOL & LUNA Law Firm',
-    description: 'How SOL & LUNA operates: a limited caseload, upfront fees, and honest assessments for foreign residents in Korea.',
-    url: 'https://www.lsfp.co.kr/about',
-  },
-  twitter: {
-    card: 'summary',
-    title: 'About Us | SOL & LUNA Law Firm',
-    description: 'How SOL & LUNA operates: a limited caseload, upfront fees, and honest assessments for foreign residents in Korea.',
-  },
+  title,
+  description,
+  openGraph: { title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/about' },
+  twitter: { card: 'summary', title: title + ' | SOL & LUNA Law Firm', description },
   alternates: {
     canonical: 'https://www.lsfp.co.kr/about',
+    languages: { ko: 'https://www.sllaw.co.kr/about', en: 'https://www.lsfp.co.kr/about' },
   },
 }
 

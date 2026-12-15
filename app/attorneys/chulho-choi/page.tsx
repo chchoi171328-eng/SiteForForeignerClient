@@ -27,6 +27,7 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: PAGE_URL,
+    languages: { ko: 'https://www.sllaw.co.kr/attorneys/choi-cheolho', en: 'https://www.lsfp.co.kr/attorneys/chulho-choi' },
   },
 }
 

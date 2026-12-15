@@ -8,6 +8,7 @@
 // skill workflow (per claude-code-guide-production.md); do not hand-write
 // guide bodies outside that workflow. This file only registers finished guides.
 
+import { canIndexGuide } from './indexing'
 import type { ComponentType } from 'react'
 import GettingYourHousingDepositBack from './bodies/getting-your-housing-deposit-back'
 import JeonseExplained from './bodies/jeonse-explained'
@@ -83,6 +84,8 @@ export type Guide = {
   metaDescription: string
   /** Review month, shown as "Reviewed {YYYY-MM}". No publish dates. */
   reviewed: string
+  /** Set true only after attorney approval. A review month alone is insufficient. */
+  approved?: boolean
   /** Listing thumbnail (the guide's hero image), 16:9, under /assets/guides. */
   thumbnail: string
   /** Slugs of related guides (same or other fields). */
@@ -109,10 +112,9 @@ export const GUIDES: Guide[] = [
     slug: 'getting-your-housing-deposit-back',
     field: 'real-estate-lease-disputes',
     listingTitle: 'Getting Your Housing Deposit Back',
-    metaTitle:
-      'Getting Your Housing Deposit Back in Korea — Deadlines, Leverage, and the Order That Works',
+    metaTitle: 'How to Get Your Housing Deposit Back in Korea',
     metaDescription:
-      'How to get your housing deposit back in Korea: the notice deadlines, the lease registration order (임차권등기명령), and when a lawsuit is worth filing.',
+      'Check notice deadlines, what to do before moving out, how a lease registration order works and when to consider a claim against your landlord.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/deposit-back-hero.jpg',
     related: ['jeonse-explained', 'lease-registration-order', 'move-out-checklist-and-deadlines', 'left-korea-without-your-deposit'],
@@ -135,10 +137,9 @@ export const GUIDES: Guide[] = [
     slug: 'received-a-police-summons',
     field: 'criminal-defense',
     listingTitle: 'Received a Police Summons',
-    metaTitle:
-      'Received a Police Summons in Korea — What It Means and What to Do Before You Go',
+    metaTitle: 'Police Summons in Korea: How to Prepare',
     metaDescription:
-      'What a Korean police summons (출석요구) means for a foreigner: suspect vs. witness status, your rights at the interview, and how to prepare.',
+      'Contacted by Korean police? Learn how to check whether you are a witness or a suspect, what to bring and how to prepare for questioning.',
     reviewed: '2026-11',
     thumbnail: '/assets/guides/police-summons-hero.jpg',
     related: ['police-interview-rights-and-interpreters', 'hapui-settlement-in-criminal-cases', 'dui-in-korea'],
@@ -213,10 +214,9 @@ export const GUIDES: Guide[] = [
     slug: 'severance-pay-who-qualifies',
     field: 'labor-employment',
     listingTitle: 'Severance Pay: Who Qualifies',
-    metaTitle:
-      "Severance Pay in Korea (퇴직금) — Who Qualifies, How It's Calculated, and How It's Paid",
+    metaTitle: 'Severance Pay in Korea: Eligibility and Calculation',
     metaDescription:
-      "Korea's statutory severance: a month's average pay per year worked. Who qualifies (1 year, 15 hours/week), the freelancer question, IRP accounts, and E-9 insurance.",
+      'Check who qualifies for Korean severance pay (퇴직금), how average wages affect the calculation and what to know about freelancers, IRP accounts and E-9 insurance.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/severance-hero.jpg',
     related: ['unpaid-wages-labor-office-vs-lawsuit', 'the-unfair-dismissal-standard', 'unpaid-wages-after-leaving-korea'],
@@ -639,12 +639,15 @@ export const GUIDES: Guide[] = [
   },
 ]
 
+// Direct URLs remain available for review.
+export const LISTED_GUIDES = GUIDES.filter(canIndexGuide)
+
 export function getGuide(field: string, slug: string): Guide | undefined {
   return GUIDES.find((g) => g.field === field && g.slug === slug)
 }
 
 export function getGuidesByField(field: GuideField): Guide[] {
-  return GUIDES.filter((g) => g.field === field)
+  return LISTED_GUIDES.filter((g) => g.field === field)
 }
 
 export function getGuideBySlug(slug: string): Guide | undefined {

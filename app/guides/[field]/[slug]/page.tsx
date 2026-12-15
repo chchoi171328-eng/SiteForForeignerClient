@@ -8,6 +8,7 @@ import {
   getGuideBySlug,
   guidePath,
 } from '@/content/guides/registry'
+import { canIndexGuide } from '@/content/guides/indexing'
 import { PRACTICE_DISCLAIMER } from '@/content/practiceAreas'
 import { CONSULTATION, CONTACT_INFO } from '@/constants'
 import { Icons } from '@/components/Icons'
@@ -32,9 +33,10 @@ export async function generateMetadata({
   const title = guide.metaTitle ?? guide.listingTitle
   return {
     title,
+    ...(!canIndexGuide(guide) ? { robots: { index: false, follow: true } } : {}),
     description: guide.metaDescription,
-    openGraph: { title: `${title} | SOL & LUNA Law Firm`, description: guide.metaDescription, url },
-    twitter: { card: 'summary', title: `${title} | SOL & LUNA Law Firm`, description: guide.metaDescription },
+    openGraph: { type: 'article', images: [guide.thumbnail], title: `${title} | SOL & LUNA Law Firm`, description: guide.metaDescription, url },
+    twitter: { card: 'summary_large_image', images: [guide.thumbnail], title: `${title} | SOL & LUNA Law Firm`, description: guide.metaDescription },
     alternates: { canonical: url },
   }
 }
@@ -51,7 +53,7 @@ export default async function GuidePage({
   const Body = guide.body
   const related = (guide.related ?? [])
     .map((s) => getGuideBySlug(s))
-    .filter((g): g is NonNullable<typeof g> => Boolean(g))
+    .filter((g): g is NonNullable<typeof g> => !!g && canIndexGuide(g))
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -59,7 +61,9 @@ export default async function GuidePage({
     headline: guide.metaTitle ?? guide.listingTitle,
     description: guide.metaDescription,
     url: `${BASE}${guidePath(guide)}`,
-    dateModified: `${guide.reviewed}-01`,
+    inLanguage: 'en',
+    image: new URL(guide.thumbnail, BASE).href,
+    mainEntityOfPage: new URL(guidePath(guide), BASE).href,
     author: { '@type': 'Organization', name: 'SOL & LUNA Law Firm' },
     publisher: { '@type': 'Organization', name: 'SOL & LUNA Law Firm', url: BASE },
     breadcrumb: {
@@ -95,13 +99,21 @@ export default async function GuidePage({
           <h1 className="text-3xl md:text-4xl font-serif font-bold text-navy-900 mb-3 leading-tight">
             {guide.listingTitle}
           </h1>
-          <p className="text-sm text-gray-400">Reviewed {guide.reviewed}</p>
+          {canIndexGuide(guide) && <p className="text-sm text-gray-400">Reviewed {guide.reviewed}</p>}
         </header>
 
         {/* Body */}
         <div className="guide-body">
           <Body />
         </div>
+
+        <nav aria-label="Related services" className="mt-8 flex flex-wrap gap-x-6 gap-y-3 border-t border-gray-200 pt-5 text-sm font-bold text-navy-900 underline underline-offset-4">
+          <Link href={'/practice-areas/' + guide.field}>{FIELD_LABELS[guide.field]} services</Link>
+          {['received-a-police-summons', 'police-interview-rights-and-interpreters'].includes(guide.slug) && (
+            <Link href="/practice-areas/korean-police-investigation">Help with police questioning</Link>
+          )}
+          <Link href="/fees">Consultation and legal fees</Link>
+        </nav>
 
         {/* Consultation CTA */}
         <section className="mt-12 bg-navy-900 text-white p-8 rounded-xl">

@@ -1,19 +1,15 @@
 import PracticeAreaCards from '@/components/PracticeAreaCards'
 import type { Metadata } from 'next'
 
+const title = 'Legal Services for Foreigners in Korea'
+const description =
+  'Explore legal help in English for criminal investigations, housing deposits, civil disputes, debt collection, divorce and employment issues in Korea.'
+
 export const metadata: Metadata = {
-  title: 'Practice Areas',
-  description: 'Criminal defense, civil litigation, real estate and lease disputes, debt collection, divorce and family law, and labor matters for foreign residents in Korea.',
-  openGraph: {
-    title: 'Practice Areas | SOL & LUNA Law Firm',
-    description: 'Legal representation across criminal defense, civil litigation, real estate, debt collection, family law, and labor matters in Pyeongtaek, Korea.',
-    url: 'https://www.lsfp.co.kr/practice-areas',
-  },
-  twitter: {
-    card: 'summary',
-    title: 'Practice Areas | SOL & LUNA Law Firm',
-    description: 'Legal representation across criminal defense, civil litigation, real estate, debt collection, family law, and labor matters.',
-  },
+  title,
+  description,
+  openGraph: { title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/practice-areas' },
+  twitter: { card: 'summary', title: title + ' | SOL & LUNA Law Firm', description },
   alternates: {
     canonical: 'https://www.lsfp.co.kr/practice-areas',
   },

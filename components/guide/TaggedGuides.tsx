@@ -3,11 +3,11 @@
 // can mount it before its guides exist (from-abroad brief §1-6: the list fills
 // in as tagged guides are published).
 
-import { GUIDES, toGuideMeta } from '@/content/guides/registry'
+import { LISTED_GUIDES, toGuideMeta } from '@/content/guides/registry'
 import GuideRow from '@/components/guide/GuideRow'
 
 export default function TaggedGuides({ tag, heading }: { tag: string; heading: string }) {
-  const items = GUIDES.filter((g) => g.tags?.includes(tag)).map(toGuideMeta)
+  const items = LISTED_GUIDES.filter((g) => g.tags?.includes(tag)).map(toGuideMeta)
   if (items.length === 0) return null
 
   return (

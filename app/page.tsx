@@ -7,6 +7,10 @@ import ConsultationProcess from '../components/ConsultationProcess'
 import LocationSection from '../components/LocationSection'
 import ContactSection from '../components/ContactSection'
 
+export const metadata = {
+  alternates: { canonical: '/', languages: { ko: 'https://www.sllaw.co.kr/', en: 'https://www.lsfp.co.kr/' } },
+}
+
 export default function Home() {
   return (
     <>

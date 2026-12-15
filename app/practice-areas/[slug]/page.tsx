@@ -156,7 +156,7 @@ export default async function PracticeAreaDetailPage({
           </header>
         )}
 
-        {area.slug === 'criminal-defense' && (
+        {['criminal-defense', 'korean-police-investigation'].includes(area.slug) && (
           <nav aria-label="Police questioning guides" className="flex flex-wrap gap-3 -mt-4 mb-8">
             <Link href="/guides/criminal-defense/received-a-police-summons" className="rounded-md border border-gray-300 px-4 py-3 font-bold text-navy-900 hover:border-gold-500">
               Received a police summons?
