@@ -1,3 +1,4 @@
+import sitemap from './sitemap'
 import { CONTACT_INFO } from '@/constants'
 import type { Metadata } from 'next'
 import ConsultationShortcut from '../components/ConsultationShortcut'
@@ -72,7 +73,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${cinzel.variable} ${lato.variable}`} suppressHydrationWarning>
       <body className="bg-slate-50 text-slate-800 antialiased font-sans min-h-screen flex flex-col" suppressHydrationWarning>
-        <GoogleAnalytics />
+        <GoogleAnalytics paths={sitemap().map(({ url }) => new URL(url).pathname)} />
         <PhoneClickTracker />
         <script
           type="application/ld+json"

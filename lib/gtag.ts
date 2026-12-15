@@ -1,3 +1,5 @@
+import { eventContext } from './analytics-page';
+
 type GtagFn = (command: string, action: string, params?: Record<string, unknown>) => void;
 
 /**
@@ -40,7 +42,10 @@ export function trackEvent(action: string) {
         // Do not forward topics, labels or any form fields. Only the explicit
         // consultation conversion above is addressed to the Ads destination.
         try {
-            gtag('event', action, { send_to: measurementId });
+            gtag('event', action, {
+                send_to: measurementId,
+                ...eventContext(action === 'contact_form_submitted'),
+            });
         } catch { /* Tracking must not interrupt form submission or navigation. */ }
     }
 }

@@ -29,7 +29,7 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
   {
     slug: 'privacy',
     title: 'Privacy Policy',
-    effectiveDate: 'December 14, 2026',
+    effectiveDate: 'December 15, 2026',
     metaDescription:
       'How SOL & LUNA Law Firm handles consultation requests, analytics, advertising data and international transfers on www.lsfp.co.kr.',
     intro:
@@ -51,7 +51,7 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
         heading: '2. What happens when you visit',
         paragraphs: [
           'Your browser connects to our hosting, analytics and advertising services. Depending on the service, they may process your IP address, approximate location, visit time, pages and referring URLs, ad click and cookie identifiers, device type, operating system, browser and screen size. Our hosting provider uses request and error logs to operate and secure the site.',
-          'Google Analytics 4 measures page visits, use of the topic menu, form starts, successful requests and clicks on phone, email, map and other links. Our page view events use broad sections. Our menu and form events omit your selected topic and consultation method. A phone link click does not tell us whether a call took place.',
+          'Google Analytics 4 measures page visits, use of the topic menu, form starts, successful requests and clicks on phone, email, map and other links. We use individual public page paths to measure visits, active engagement time and which pages lead to consultation requests. On a successful request we record the preceding internal page path when available, or the form page itself. These paths may indicate a legal topic. Our analytics events omit free-text queries and URL fragments but may include ad click identifiers. Our menu and form events omit your selected topic and consultation method. A phone link click does not tell us whether a call took place.',
           'The site also uses a Google Ads tag to measure how visits lead to requests. Our code reports a consultation conversion after the email service accepts the request. When you open a page, the shared Google tag can separately send Google Ads its actual web address, which may indicate a legal topic. This can happen even if you do not use the form or an advertising campaign is paused.',
         ],
       },
@@ -118,7 +118,7 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
         paragraphs: [
           'You or your legal or authorized representative may request access, correction, deletion or restriction of processing, withdraw consent or raise a concern. We will verify identity or authority and respond in accordance with Korean law. Please do not send identity documents or case evidence with your initial privacy inquiry.',
           'Contact the Administration Team at SOL & LUNA Law Firm. Our office is at 5F, SJ Plaza, 1029-1 Pyeongnam-ro, Pyeongtaek-si, Gyeonggi-do, South Korea.',
-          'We publish changes and the effective date on this page. This revision explains our form fields, transfers and privacy controls. It also records the removal of automatic ad contact matching and ad personalization and describes the measurement we keep. The Korean website has its own form and retention terms.',
+          'We publish changes and the effective date on this page. This revision explains how we measure engagement and consultation requests by page. Automatic contact matching and ad personalization remain off. The Korean website has its own form and retention terms.',
         ],
         links: [
           { label: CONTACT_INFO.EMAIL, href: `mailto:${CONTACT_INFO.EMAIL}` },
