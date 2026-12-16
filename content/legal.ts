@@ -29,7 +29,7 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
   {
     slug: 'privacy',
     title: 'Privacy Policy',
-    effectiveDate: 'December 15, 2026',
+    effectiveDate: 'December 16, 2026',
     metaDescription:
       'How SOL & LUNA Law Firm handles consultation requests, analytics, advertising data and international transfers on www.lsfp.co.kr.',
     intro:
