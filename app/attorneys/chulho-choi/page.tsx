@@ -67,27 +67,39 @@ const TRAINING = [
 const APPOINTMENTS = [
   {
     office: 'Pyeongtaek Foreigner Information Center',
-    role: 'Legal advisor to the center operated by the Pyeongtaek International Exchange Foundation (PIEF).',
+    roles: [
+      'Legal advisor to the center operated by the Pyeongtaek International Exchange Foundation (PIEF).',
+    ],
     dates: 'Appointed in 2024 and 2025. The latest term runs from May 13, 2026 to April 12, 2029.',
     href: 'https://www.pief.or.kr/eng/page.do?PAGE=sub02_03_p8',
     source: 'About the center',
   },
   {
     office: 'Village Lawyer Program',
-    role: 'Appointed for the sixth, seventh and eighth terms. The eighth-term assignment covers Gongdo-eup and Anseong 1-dong in Anseong.',
+    roles: [
+      'Appointed for the sixth, seventh and eighth terms. The eighth-term assignment covers Gongdo-eup and Anseong 1-dong in Anseong.',
+    ],
     dates: 'Eighth term, August 1, 2026 to July 31, 2028.',
     href: 'https://www.moj.go.kr/bbs/moj/117/613175/artclView.do',
     source: 'Ministry of Justice assignments (Korean)',
   },
   {
+    office: 'City of Pyeongtaek',
+    roles: ['Appointed to the city’s Information Disclosure Review Committee in 2025.'],
+  },
+  {
     office: 'Pyeongtaek Police Station',
-    role: 'Provided legal consultations to members of the public at the center for investigation-related inquiries.',
-    dates: 'March 2022 to March 2025',
+    roles: [
+      'Served as an external member of the Information Disclosure Review Committee in May 2024 and August 2025.',
+      'Provided legal consultations on investigation-related inquiries from March 2022 to March 2025.',
+    ],
   },
   {
     office: 'Anseong Office of Education',
-    role: 'Served on the committee that reviews school violence cases.',
-    dates: 'March 2020 to February 2022',
+    roles: [
+      'Served on the committee reviewing school violence cases from March 2020 to February 2022.',
+      'Served on the general disciplinary committee for public education officials.',
+    ],
   },
 ]
 
@@ -193,14 +205,26 @@ export default function AttorneyProfilePage() {
               <div key={item.office} className="grid gap-2 py-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-7">
                 <dt className="font-semibold text-navy-900">{item.office}</dt>
                 <dd className="leading-relaxed text-gray-700">
-                  {item.role}
-                  <div className="mt-1 text-sm leading-relaxed text-gray-600">{item.dates}</div>
+                  <div className="space-y-2">
+                    {item.roles.map(role => <p key={role}>{role}</p>)}
+                  </div>
+                  {item.dates && <p className="mt-1 text-sm leading-relaxed text-gray-600">{item.dates}</p>}
                   {item.href && <a className="inline-block text-sm underline decoration-gray-300 underline-offset-4 hover:text-navy-900" href={item.href} target="_blank" rel="noopener noreferrer">{item.source}</a>}
                 </dd>
               </div>
             ))}
           </dl>
           <CredentialGallery />
+        </section>
+
+        <section className="mb-12" aria-labelledby="other-service-heading">
+          <h2 id="other-service-heading" className="mb-4 text-lg font-semibold text-navy-900">Other public and professional service</h2>
+          <ul className="space-y-2 text-sm leading-relaxed text-gray-700">
+            <li>Appointed to the faculty disciplinary committee at the University of Suwon in 2022.</li>
+            <li>Served on the Gyeonggi steering committee for regional lawyers at the consumer advocacy group 소비자와함께 (December 2017 to December 2019).</li>
+            <li>Assigned to Siheung 3-dong, Geumcheon-gu, as a neighborhood lawyer in Seoul’s public interest law program in 2016.</li>
+            <li>Served on the International Committee of the Korean Intellectual Property Lawyers Association (KIPLA) in 2015 and 2016.</li>
+          </ul>
         </section>
 
         {/* Background note (factual, from firm profile) */}
