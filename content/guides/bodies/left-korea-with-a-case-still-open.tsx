@@ -37,9 +37,9 @@ export default function LeftKoreaWithACaseStillOpen() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            Leaving Korea does not close a criminal file. An investigation that cannot reach you
-            is <strong>suspended, not ended</strong> — and it resumes the moment you are reachable
-            again.
+            Leaving Korea does not close a criminal file. The police <strong>may suspend an
+            investigation</strong> if they cannot locate you or complete necessary questioning.
+            Check the actual status before planning a return.
           </li>
           <li>
             Time abroad does not run out the clock: the limitation period{' '}
@@ -47,9 +47,8 @@ export default function LeftKoreaWithACaseStillOpen() {
             (Criminal Procedure Act art. 253(3)).
           </li>
           <li>
-            A file can be <strong>flagged two ways</strong>: with an arrest warrant — issued where
-            a suspect ignores or is expected to ignore a summons (art. 200-2) — or as a notice to
-            report. Which one you are decides what the border looks like.
+            A request to report and an outstanding arrest warrant have different consequences. A
+            missed summons alone does not establish that a judge has issued a warrant.
           </li>
           <li>
             Much can be settled <strong>before you fly</strong>: confirming the file&rsquo;s status
@@ -57,9 +56,8 @@ export default function LeftKoreaWithACaseStillOpen() {
             appearance — none of which guarantees the outcome, all of which shape it.
           </li>
           <li>
-            Two traps for the absent: an indicted case can be <strong>tried without you</strong>{' '}
-            after 6 months of failed service (Expedition Act art. 23), and once you are back, an
-            exit ban can keep you here until it is resolved.
+            In some first-instance cases, a trial can proceed in your absence under strict
+            conditions. A separate departure restriction can affect your return flight.
           </li>
         </ul>
       </GuideSummary>
@@ -101,12 +99,11 @@ export default function LeftKoreaWithACaseStillOpen() {
         1. What happened to the file when you left
       </h2>
       <p className={P}>
-        An investigation needs a reachable suspect. When the police cannot locate you — or know
-        you to be abroad for an extended period — they do not close the case; they{' '}
-        <Term ko="수사중지">suspend it (susa jungji)</Term>, and a file already with the
-        Public Prosecution Service can likewise be placed on hold rather than decided. A suspended file
-        is dormant, not dead: it carries the facts gathered so far and resumes when the reason
-        for suspending it — your absence — ends.
+        When a suspect cannot be located, or a prolonged stay abroad prevents necessary
+        questioning and completion of the investigation, police may <Term ko="수사중지">suspend the
+        investigation</Term>. Once the reason for suspension is resolved, they must resume it
+        promptly (Police Investigation Rules arts. 98, 102). Ask which authority currently has the
+        file and whether a decision has already been made.
       </p>
       <p className={P}>
         Suspension usually comes with a marker. Depending on the offence and on whether you
@@ -141,13 +138,11 @@ export default function LeftKoreaWithACaseStillOpen() {
         3. Wanted, or just flagged — and how to find out
       </h2>
       <p className={P}>
-        <strong>The warrant-backed entry.</strong> An arrest warrant may be issued where there is
-        probable cause and the suspect, without justifiable reason, does not respond to a
-        summons — or can be expected not to (art. 200-2(1)). A suspect who left after ignoring
-        requests to appear fits that description. With a warrant on file, contact with the system
-        — a traffic stop, an identity check, arrival at the border — means arrest. After an
-        arrest, a detention warrant must be sought within <strong>48 hours</strong> or you are
-        released (art. 200-2(5)).
+        <strong>The warrant-backed entry.</strong> A judge may issue an arrest warrant where there
+        are reasonable grounds to suspect an offence and the suspect has failed to appear without
+        good reason or is likely to do so, subject to statutory limits (Criminal Procedure Act
+        art. 200-2). If a warrant is executed, a request for a detention warrant must follow
+        within <strong>48 hours of arrest</strong> or the suspect must be released.
       </p>
       <p className={P}>
         <strong>The notice entry.</strong> For lesser matters, or where no warrant has been
@@ -182,13 +177,11 @@ export default function LeftKoreaWithACaseStillOpen() {
         4. Coming back: what the border does, and what follows
       </h2>
       <p className={P}>
-        Three pictures cover most arrivals. <strong>Nothing flagged</strong>: you enter, and the
-        file — if it still exists — resumes when the police learn you are reachable, typically
-        through a summons to the address you register. <strong>A notice entry</strong>: you enter
-        and are told to report within a set period; the interview you avoided is now scheduled.{' '}
-        <strong>A warrant</strong>: you are arrested on arrival, the 48-hour clock in section 3
-        starts, and whether you are detained or released pending the case is decided then — on
-        facts that include what you did before flying (section 5).
+        An open file may lead to a fresh request to appear. A notice to report can prompt contact
+        with the investigating unit. An outstanding warrant may be executed on arrival or later.
+        The timing of an arrest and the decision on continued detention depend on the facts and
+        the legal process. A lawyer can check what information the authorities will release before
+        you travel.
       </p>
       <p className={P}>
         Two things follow regardless of the picture. First, once you are in Korea with an open
@@ -244,7 +237,7 @@ export default function LeftKoreaWithACaseStillOpen() {
             </tr>
             <tr>
               <td className={TD}>If you have been indicted</td>
-              <td className={TD}>Counsel can receive documents and appear; a defendant unreachable for 6 months after failed service can be tried in absence (Expedition Act art. 23).</td>
+              <td className={TD}>In eligible first-instance cases, the court may proceed without you if it cannot locate you for six months after receiving a failed-service report and the procedural requirements are met. Statutory exclusions for serious offences have exceptions, including specified fraud cases (Expedition Act art. 23).</td>
               <td className={TD}>Usually, for trial — and a judgment entered in your absence may be reopened only on limited grounds (art. 23-2).</td>
             </tr>
           </tbody>
@@ -312,7 +305,7 @@ export default function LeftKoreaWithACaseStillOpen() {
           },
           {
             when: '6 months',
-            what: 'Of failed service after indictment — the point from which a first-instance trial can proceed without the defendant, except for the gravest offences (Expedition Act art. 23).',
+            what: 'For the missing-defendant rule, measured from the first-instance court’s receipt of the failed-service report. Eligibility and efforts to locate the defendant matter (Expedition Act art. 23).',
           },
           {
             when: 'Before the first-instance judgment',

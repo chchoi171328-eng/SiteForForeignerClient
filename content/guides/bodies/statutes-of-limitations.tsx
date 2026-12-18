@@ -41,18 +41,17 @@ export default function StatutesOfLimitations() {
             professional fees, <strong>1 year</strong> for some everyday debts.
           </li>
           <li>
-            Injury and damage claims run on a double clock:{' '}
-            <strong>3 years from when you learned</strong> of the harm and who caused it, and{' '}
-            <strong>10 years from the act itself</strong> — whichever ends first.
+            For ordinary tort claims, check both <strong>three years from knowledge of the harm
+            and the person responsible</strong> and ten years from the wrongful act. Special rules
+            can change the calculation.
           </li>
           <li>
             The clock generally starts when you <strong>could first have enforced</strong> the
             claim — not when you got angry, and not when you last asked for payment.
           </li>
           <li>
-            Only three things stop it: <strong>a court step, an attachment, or the debtor&rsquo;s
-            acknowledgment</strong>. A demand letter alone buys 6 months, and only if you file
-            within them.
+            A judicial claim, attachment or acknowledgment can interrupt prescription. If relying
+            on a demand, document timely receipt and take a qualifying step within six months.
           </li>
           <li>
             Expiry is a <strong>defense, not an automatic deletion</strong> — the other side has
@@ -158,19 +157,21 @@ export default function StatutesOfLimitations() {
                 <strong>3 years / 10 years</strong>
               </td>
               <td className={TD}>
-                Damages for a wrongful act — assault, a traffic accident, fraud, property damage.
-                Three years from learning of both the harm and the person responsible, and in any
-                event 10 years from the act.
+                Ordinary tort claims generally have both a knowledge-based period and a period
+                from the act. Special rules can apply. For example, under art. 766(3),
+                prescription for a minor’s claim arising from sexual harm does not run until
+                majority.
               </td>
               <td className={TD}>Civil Act art. 766</td>
             </tr>
             <tr>
               <td className={TD}>
-                <strong>10 years (reset)</strong>
+                <strong>Generally 10 years</strong>
               </td>
               <td className={TD}>
-                A claim confirmed by a final judgment or a finalized payment order — even one that
-                originally had a short period.
+                A claim already due when the judgment or payment order becomes final generally
+                gets ten years even if the former period was shorter. Calculate future
+                installments separately.
               </td>
               <td className={TD}>Civil Act art. 165</td>
             </tr>
@@ -232,9 +233,9 @@ export default function StatutesOfLimitations() {
             payment order
           </Link>{' '}
           interrupts prescription. A demand letter counts only as an informal demand{' '}
-          <Term ko="최고">(choego)</Term>: it holds the clock for <strong>6 months</strong>, and
-          the interruption evaporates unless you file within them (art. 174) — the rule explained
-          in{' '}
+          <Term ko="최고">(choego)</Term>. It must reach the debtor before expiry. Preserve the
+          effect by taking a qualifying step <strong>within six months of receipt</strong> (art.
+          174). See{' '}
           <Link href="/guides/civil-litigation/certified-content-mail" className={LINK}>
             Certified Content Mail
           </Link>
@@ -332,9 +333,9 @@ export default function StatutesOfLimitations() {
           first if the date is close — a case can settle just as well after filing.
         </li>
         <li>
-          <strong>Winning and then waiting.</strong> A judgment resets the clock to 10 years, not
-          forever. If enforcement is not possible now, diarize the date rather than assume the
-          title keeps indefinitely.
+          <strong>Winning and then waiting.</strong> Record when the judgment became final and
+          which amounts had fallen due then. Calendar later installments separately and check
+          deadlines before postponing enforcement.
         </li>
       </ul>
 
@@ -346,15 +347,15 @@ export default function StatutesOfLimitations() {
           },
           {
             when: '3 years and 10 years',
-            what: 'Wrongful-act damages: 3 years from learning of the harm and the person responsible, and 10 years from the act itself (Civil Act art. 766).',
+            what: 'Ordinary tort deadlines run from knowledge of the harm and responsible person, and from the act itself. Check exceptions under Civil Act art. 766 and any special statute.',
           },
           {
             when: '6 months',
-            what: 'After a formal demand such as certified content mail — file a lawsuit, payment order, or attachment within this window or the interruption is lost (art. 174).',
+            what: 'From receipt of a timely demand. A qualifying follow-up step is required to preserve interruption (art. 174).',
           },
           {
-            when: '10 years, restarted',
-            what: 'A claim confirmed by judgment or a finalized payment order runs afresh for 10 years (art. 165); any interruption likewise restarts the full period from zero (art. 178).',
+            when: 'Generally 10 years',
+            what: 'Check finality and whether the debt was due at that point. Later installments may have different deadlines (art. 165).',
           },
         ]}
       />

@@ -49,8 +49,8 @@ export default function JeonseExplained() {
             before you rank ahead of your deposit in any auction.
           </li>
           <li>
-            Deposit <strong>guarantee insurance</strong> exists and typically must be bought in the
-            first half of the lease term.
+            Check <strong>deposit guarantee</strong> eligibility and the application deadline with
+            the provider before committing to a lease.
           </li>
           <li>
             These protections apply to registered foreign residents — your immigration filings
@@ -184,8 +184,9 @@ export default function JeonseExplained() {
           <strong>Move in and register your address.</strong> Delivery of the house plus residence
           registration gives you <Term ko="대항력">opposing power</Term> from the next day — your
           lease then binds whoever later buys the building (Housing Lease Protection Act art. 3).
-          For foreign residents, foreigner registration and place-of-sojourn reporting count in
-          place of Korean resident registration (Immigration Act art. 88-3).
+          For registered foreign residents, foreigner registration and the report of a change of
+          place of stay substitute for resident registration and the move-in report (Immigration
+          Act art. 88-2(2)).
         </li>
         <li>
           <strong>
@@ -198,16 +199,16 @@ export default function JeonseExplained() {
         </li>
         <li>
           <strong>Consider deposit guarantee insurance</strong>{' '}
-          <span lang="ko">(전세보증금반환보증)</span>. A guarantor such as HUG repays you if the
-          landlord does not, then chases the landlord itself. Premiums scale with the deposit, and
-          applications are generally accepted only during the first half of the lease term — so
-          decide early, not when trouble starts.
+          <span lang="ko">(전세보증금반환보증)</span>. A provider such as HUG may pay the covered amount if
+          the landlord defaults and the claim meets the policy terms. Check the application
+          window, property limits, exclusions and claims procedure for your specific guarantee.
         </li>
       </ul>
       <Callout variant="warning" title="Do the first two steps on moving day">
-        Opposing power and priority both date from your registration, not from the contract. Every
-        day between moving in and registering is a day someone else&rsquo;s mortgage can slip ahead
-        of your deposit.
+        Check the register again after taking possession and registering your address. Protection
+        against later buyers generally begins the next day. Preferential repayment also requires a
+        fixed date on the lease. A mortgage recorded before protection takes effect may rank ahead
+        of you.
       </Callout>
 
       <h2 id="before-you-sign" className={H2}>
@@ -304,8 +305,8 @@ export default function JeonseExplained() {
         Both shapes have the same first aid: do not move out or deregister before your position is
         secured, put your demand in provable writing, and if you must leave, complete a{' '}
         <Term ko="임차권등기명령">lease registration order</Term> first. The full sequence — demand
-        letter, registration order, payment order, lawsuit, and the 12% statutory interest that
-        starts running once a complaint is served — is covered step by step in{' '}
+        letter, registration order, payment order, lawsuit and the conditions for claiming delay
+        interest — is covered step by step in{' '}
         <Link href="/guides/real-estate-lease-disputes/getting-your-housing-deposit-back" className={LINK}>
           Getting Your Housing Deposit Back
         </Link>
@@ -319,8 +320,8 @@ export default function JeonseExplained() {
             what: 'Register your address and get the fixed-date stamp — your priority dates from these, not from the contract (arts. 3, 3-2).',
           },
           {
-            when: 'First half of the term',
-            what: 'The usual window to buy deposit guarantee insurance — check the current conditions with the guarantor (e.g., HUG).',
+            when: 'Before signing and again at renewal',
+            what: 'Check the guarantee provider’s current application deadline and eligibility rules for this property and lease.',
           },
           {
             when: '6 to 2 months before expiry',
@@ -345,10 +346,9 @@ export default function JeonseExplained() {
             a: (
               <p>
                 Yes — there is no nationality requirement in the Housing Lease Protection Act, and
-                the protective steps have foreigner equivalents: your foreigner registration and
-                place-of-sojourn reporting stand in for resident registration (Immigration Act art.
-                88-3). The practical hurdles are financial rather than legal — Korean banks&rsquo;
-                jeonse loan products often have their own eligibility conditions.
+                foreigner registration and reporting a change of place of stay can meet the
+                address requirements (Immigration Act art. 88-2(2)). Banks and guarantee providers
+                apply separate eligibility rules.
               </p>
             ),
           },

@@ -262,12 +262,12 @@ export default function WhichCountrysCourtInternationalDivorce() {
       <GuideDeadlines
         items={[
           {
-            when: '2 years from divorce',
-            what: 'Where Korean law governs the money: the property-division claim must be filed at the family court within 2 years (Civil Act art. 839-2(3)) — including after a divorce obtained abroad, so do not sit on it.',
+            when: 'Two years from divorce',
+            what: 'If Korean law governs property division, file the claim with the family court within two years (Civil Act art. 839-2). For a foreign divorce, verify recognition and the effective date promptly.',
           },
           {
-            when: 'Sooner than that',
-            what: 'Solatium runs on a shorter limitation clock than property division — treat it as the earlier alarm.',
+            when: 'Three years for harm caused by divorce',
+            what: 'If Korean law applies, the three-year period for harm caused by the divorce runs from dissolution. For an individual wrongful act, the period generally runs from knowledge of the harm and the person responsible. Check the applicable law and outer limit separately.',
           },
           {
             when: 'Promptly after a foreign judgment',

@@ -32,7 +32,7 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
     <>
       <Image
         src="/assets/guides/divorce-abroad-hero.jpg"
-        alt="A closed laptop, a phone and a folded blank document on a desk by a window at dusk — a spouse abroad can run a Korean divorce through counsel, with one trip at most"
+        alt="Laptop, phone and papers for planning a Korean divorce from overseas"
         width={1600}
         height={900}
         priority
@@ -47,9 +47,9 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
             and custody and support claims travel with the case (art. 6).
           </li>
           <li>
-            <strong>Consensual divorce is the wrong tool from abroad.</strong> It is built
-            around two personal appearances by both spouses, and its consular variant is
-            designed for Korean nationals. Do not plan around it.
+            <strong>Check personal attendance first.</strong> Consensual divorce normally requires
+            personal participation. Ask the family court whether the procedure for Korean
+            nationals abroad applies.
           </li>
           <li>
             <strong>Mediated divorce fits.</strong> Your attorney applies under a power of
@@ -78,11 +78,11 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
       </p>
       <p className={P}>
         That is true of one route and false of the other two. Korea has three ways to end a
-        marriage: <Term ko="협의이혼">consensual divorce (hyeobui ihon)</Term>, which does need
-        both of you in the courtroom; <Term ko="조정이혼">mediated divorce (jojeong ihon)</Term>,
-        where the family court records your agreement with the force of a judgment; and
-        judicial divorce, where the court decides. The second and third can be run from
-        abroad through a Korean attorney, with one trip at most and sometimes none.
+        marriage. <Term ko="협의이혼">Consensual divorce</Term> normally requires both spouses to
+        attend. In <Term ko="조정이혼">mediated divorce</Term>, the family court records agreed terms
+        with the force of a judgment. In judicial divorce, the court decides. For the latter two
+        routes, counsel in Korea can handle many steps from a distance. Confirm attendance
+        requirements for each date.
       </p>
       <p className={P}>
         This guide is about doing that: which route works from a distance, how attendance is
@@ -132,23 +132,18 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
         2. Why consensual divorce usually fails from abroad
       </h2>
       <p className={P}>
-        Consensual divorce confirms a divorce the two of you have agreed, after a cooling-off
-        period of 3 months with minor children or 1 month without (Civil Act art. 836-2). Its
-        design assumes both spouses in the family court together: once for the guidance
-        session, once for the confirmation. There is a consular variant, in which a spouse
-        abroad declares the intention at a Korean embassy or consulate and the court in Korea
-        completes the confirmation — but it was built for Korean nationals living abroad, and
-        whether a foreign spouse can use it is not answered the same way by every source. Some
-        practitioners treat it as available; others steer foreign spouses away from it. Plan on
-        it being unreliable.
+        The usual waiting period after guidance is three months with a child to care for,
+        including an unborn child, or one month otherwise. Spouses normally attend the family
+        court together. Rules on Registration of Family Relations arts. 73–75 make special
+        arrangements for Korean nationals living overseas. A foreign spouse abroad should ask the
+        competent court and Korean consulate which spouse must attend and which documents the
+        consulate can accept before buying tickets.
       </p>
       <p className={P}>
-        There is a second, quieter problem. Even where it works, consensual divorce records
-        only the divorce and, with children, custody and child support. Your property split,
-        any lump sum, visitation across borders — none of it is in the court&rsquo;s document.
-        For a couple on different continents, a private agreement with no enforcement behind it
-        is a poor foundation. The route that avoids the trip is also the route that records
-        more.
+        Check which terms will be enforceable. The consensual procedure includes arrangements for
+        minor children and can produce an enforceable child-support record. It does not by itself
+        give you an enforceable order for every property payment. In mediation, ask for precise
+        payment dates, amounts and visitation arrangements in the record.
       </p>
 
       <h2 id="mediated" className={H2}>
@@ -181,11 +176,9 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
         ]}
       />
       <p className={P}>
-        Two honest limits. Mediation needs your spouse at the table: if they will not attend
-        or agree, the mediation fails and the case converts into a divorce suit, deemed filed
-        on the application date (art. 49, applying Civil Mediation Act art. 36). And
-        permission to appear through counsel or by video is the judge&rsquo;s call; a court
-        that insists on your presence means one trip, timed to the session.
+        If agreement fails, check whether the dispute has moved into litigation and which
+        deadlines now apply. The judge decides whether to permit representation or video
+        participation. Ask about each scheduled appearance before booking travel.
       </p>
       <figure className="my-6">
         <Image
@@ -232,13 +225,11 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
         </li>
       </ul>
       <p className={P}>
-        Each term, once in the record, is enforceable as a judgment: a transfer that does not
-        happen is enforced, not re-litigated; support unpaid for two months can be deducted at
-        source from a salary in Korea (Family Litigation Act art. 63-2); a performance order
-        with fines sits behind the rest (arts. 64, 67). That is what &ldquo;ending the
-        dispute&rdquo; means in practice: the questions that usually resurface a year later —
-        the deposit, the holidays, the travel consent — have already been answered in a
-        document the court will act on, from either side of the ocean.
+        Specific payment or transfer obligations recorded in mediation may be enforceable without
+        a new suit. Salary deduction for child support requires a separate application and order.
+        Generally, the creditor needs an enforceable title, two or more missed payments without
+        good reason and a qualifying employer paying regular wages (Family Litigation Act art.
+        63-2). State amounts, dates and responsibilities clearly in the mediation record.
       </p>
 
       <h2 id="judicial" className={H2}>
@@ -254,8 +245,7 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
         Korea is routine. The party-appearance rule applies to hearings as to mediation (art.
         7): permission for a representative is applied for, and a court may still want you
         present for a stage — a family-court investigator&rsquo;s interview where custody is
-        contested, or the final hearing. Expect the possibility of one trip, planned around
-        the dates the court sets.
+        contested, or the final hearing. More than one appearance may be required.
       </p>
       <p className={P}>
         The court will almost always send the case to mediation first anyway (art. 50), so a
@@ -281,8 +271,8 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
           <tbody>
             <tr>
               <td className={TD}>Consensual divorce (guidance and confirmation)</td>
-              <td className={TD}>Consular variant exists for Korean nationals; unreliable for a foreign spouse.</td>
-              <td className={TD}>Yes, in practice — twice, together.</td>
+              <td className={TD}>Check the consular procedure for Korean nationals abroad with the competent court.</td>
+              <td className={TD}>Normally both spouses attend. Confirm any exception before travel.</td>
             </tr>
             <tr>
               <td className={TD}>Power of attorney, documents, draft terms</td>
@@ -292,7 +282,7 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
             <tr>
               <td className={TD}>Mediation application and session</td>
               <td className={TD}>Filed by counsel. Representative with the judge&rsquo;s permission, or video where the court allows.</td>
-              <td className={TD}>Sometimes — if permission is refused, one trip timed to the session.</td>
+              <td className={TD}>Possibly. Confirm each appearance and whether remote participation is allowed.</td>
             </tr>
             <tr>
               <td className={TD}>Divorce suit: filing, hearings</td>
@@ -318,8 +308,8 @@ export default function DivorcingAKoreanSpouseFromAbroad() {
       </h2>
       <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-4">
         <li>
-          <strong>Waiting for a trip to start a consensual divorce.</strong> The trip never
-          fits, and the terms you agreed informally drift. Mediation can be applied for now.
+          <strong>Waiting until flights are booked.</strong> Ask the court about required
+          appearances and start collecting financial records while you are abroad.
         </li>
         <li>
           <strong>Putting only the divorce in the record.</strong> A record that says

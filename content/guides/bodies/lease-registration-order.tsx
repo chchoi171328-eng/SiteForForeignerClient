@@ -91,12 +91,10 @@ export default function LeaseRegistrationOrder() {
         1. What the order does
       </h2>
       <p className={P}>
-        Once the registration is completed, the law says two things (art. 3-3(5)): a tenant who
-        did not yet have opposing power and priority acquires them — and a tenant who had them{' '}
-        <strong>keeps them even after giving up the apartment and the address
-        registration</strong>. Your place in the queue against the landlord&rsquo;s other
-        creditors is frozen as of your original move-in and fixed-date stamp, not lost with your
-        departure.
+        Under art. 3-3(5), a tenant who still holds opposing power and preferential repayment
+        rights when the entry is completed keeps them after moving out and changing address. A
+        tenant who lacks those rights can acquire them on registration. Check the actual entry
+        date against any intervening mortgages.
       </p>
       <p className={P}>
         The register entry also works on the landlord in a second way: any buyer, lender, or
@@ -214,9 +212,9 @@ export default function LeaseRegistrationOrder() {
           return the keys with a record of when and how — the handover date matters for interest.
         </li>
         <li>
-          <strong>Interest starts working for you.</strong> Once you have vacated, the landlord is
-          in plain delay: statutory interest accrues, rising to 12% a year once a court complaint
-          is served — the escalation path (payment order, lawsuit, enforcement) is in the{' '}
+          <strong>Record the handover.</strong> Keep evidence of when you returned the unit and
+          keys. Delay interest depends on when the landlord fell into default, service of court
+          papers and any reasonable dispute over the debt. For the next steps, see the{' '}
           <Link href="/guides/real-estate-lease-disputes/getting-your-housing-deposit-back" className={LINK}>
             deposit guide
           </Link>
@@ -306,10 +304,10 @@ export default function LeaseRegistrationOrder() {
             q: 'Does my foreigner registration count for the residence requirement?',
             a: (
               <p>
-                Yes — your foreigner registration and place-of-sojourn reporting stand in for the
-                resident registration the Act refers to (Immigration Act art. 88-3), for the
-                original protections and for this procedure. Bring your registration records for
-                the address history; they are part of showing what priority you hold.
+                Yes. Under Immigration Act art. 88-2(2), foreigner registration and a report of a
+                change of place of stay substitute for resident registration and the move-in
+                report. Bring your address history, signed lease, proof of handover to you and
+                fixed-date record so the court can check the dates.
               </p>
             ),
           },
@@ -339,12 +337,11 @@ export default function LeaseRegistrationOrder() {
             q: "I've already left Korea without registering. Is it too late?",
             a: (
               <p>
-                The order itself may no longer help — its point is to preserve rights{' '}
-                <em>before</em> you give up occupancy, and what was lost by moving out is not
-                revived by registering afterward. But the deposit claim survives: the money can
-                still be pursued through a payment order or lawsuit from abroad through a Korean
-                attorney. Have the file assessed; the answer depends on what was recorded before
-                you left.
+                If the lease has ended and some deposit remains unpaid, you can generally still
+                apply. Registration can give you rights from the date of entry. It cannot restore
+                priority already lost when you moved out. Obtain a fresh register extract and
+                check which creditors came ahead of you. The underlying deposit claim can also be
+                pursued from abroad.
               </p>
             ),
           },

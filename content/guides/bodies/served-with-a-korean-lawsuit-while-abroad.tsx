@@ -46,12 +46,13 @@ export default function ServedWithAKoreanLawsuitWhileAbroad() {
             The usual result is still a judgment against an absent defendant.
           </li>
           <li>
-            A judgment served by public notice becomes <strong>final 2 weeks</strong> after the
-            notice takes effect — and you may never have known the case existed.
+            The ordinary <strong>two-week appeal period</strong> generally runs from effective
+            service of the judgment, even if service was by public notice.
           </li>
           <li>
-            The door back in is the <strong>late appeal</strong>: 2 weeks from learning of the
-            judgment, <strong>30 days if you were abroad</strong> when you learned (art. 173).
+            For a missed appeal deadline beyond your control, check when the obstacle ended. The
+            period to make up the step is generally <strong>two weeks, or 30 days if abroad at
+            that point</strong> (art. 173).
             Miss that and the judgment is enforceable against anything you own in Korea.
           </li>
           <li>
@@ -136,11 +137,9 @@ export default function ServedWithAKoreanLawsuitWhileAbroad() {
       <p className={P}>
         The timing is fixed by statute. The first public notice takes effect{' '}
         <strong>2 weeks</strong> after posting; where the document was one for service abroad,{' '}
-        <strong>2 months</strong>. Any later public notice to the same party takes effect the
-        day after posting, and none of these periods can be shortened (art. 196). In plain
-        terms: once the court has gone the public-notice route with you, every subsequent step
-        — hearing dates, the judgment — reaches you by a posting you will not see, with almost
-        no delay.
+        <strong>2 months</strong>. Later public notices to the same party take effect the day
+        after posting (art. 196). Check how each document was served. Once the court has a usable
+        address, the method can change.
       </p>
       <GuideFlow
         steps={[
@@ -193,14 +192,14 @@ export default function ServedWithAKoreanLawsuitWhileAbroad() {
       <figure className="my-6">
         <Image
           src="/assets/guides/served-abroad-desk.jpg"
-          alt="A calendar page and a stack of blank court-style documents beside a phone on a desk abroad — the 30-day late-appeal window for a defendant who learns of a Korean judgment while overseas"
+          alt="Calendar and court papers for checking a judgment service date and a possible late appeal"
           width={1600}
           height={900}
           className="rounded-lg"
         />
         <Caption>
-          The day you learn of a Korean judgment is the day a short clock starts — 30 days if you
-          are abroad when you learn, 2 weeks if you are in Korea.
+          Record when you first suspected a judgment, when you obtained it and how you discovered
+          the method of service. A court may need all three dates.
         </Caption>
       </figure>
       <p className={P}>
@@ -216,24 +215,19 @@ export default function ServedWithAKoreanLawsuitWhileAbroad() {
         Korean procedure gives a party who missed a fixed deadline for reasons beyond their
         control the right to make up the missed step — here, to appeal — within{' '}
         <strong>2 weeks after the obstacle ends</strong>, extended to <strong>30 days</strong>{' '}
-        for a party who was abroad when it ended (art. 173). For a defendant who never knew of a
-        case served by public notice, the obstacle ends when they actually learn of the
-        judgment; the period runs from that day.
+        for a party who was abroad when it ended (art. 173). For service by public notice, the
+        court can examine when you learned how the judgment had been served and whether earlier
+        information required prompt inquiry.
       </p>
       <p className={P}>
-        Two things decide whether the door opens. First, <strong>fault</strong>: the rule
-        protects a party who could not have known, not one who ignored papers that reached them,
-        and a defendant who received the complaint at a Korean address and left anyway is in a
-        weaker position than one the plaintiff genuinely could not locate. Second,{' '}
-        <strong>speed</strong>: the appeal must be filed within the window, with the reasons for
-        the delay set out. A late appeal filed in time reopens the case on its merits — the
-        judgment is not automatically reversed, but you are back in the room with a defence.
+        File promptly and explain why you could not meet the original deadline through no fault of
+        your own. Provide the service record, travel dates, address history and proof of how you
+        discovered the case. The court decides whether to admit the late appeal. Filing alone does
+        not suspend enforcement.
       </p>
-      <Callout variant="warning" title="The clock starts when you learn — not when you decide">
-        A frozen account noticed on a Tuesday and looked into the following month can be a
-        missed window. If anything suggests a Korean judgment exists, record the date you first
-        learned of it and have the case file pulled immediately; the late-appeal period is short
-        and is counted from that knowledge, not from when you found a lawyer.
+      <Callout variant="warning" title="Check the court file as soon as you suspect a judgment">
+      Save any bank notice, request a copy of the judgment and obtain the service history
+      immediately. Do not wait for a translation or an appointment to start checking dates.
       </Callout>
 
       <h2 id="from-abroad" className={H2}>
@@ -261,7 +255,7 @@ export default function ServedWithAKoreanLawsuitWhileAbroad() {
             </tr>
             <tr>
               <td className={TD}>Answering a complaint that did reach you</td>
-              <td className={TD}>Your attorney files the answer within 30 days of service and appears electronically.</td>
+              <td className={TD}>Counsel can file an answer, generally within 30 days of ordinary service, and check any attendance requirements with the court.</td>
               <td className={TD}>No — hearings are attended by counsel.</td>
             </tr>
             <tr>
@@ -315,7 +309,7 @@ export default function ServedWithAKoreanLawsuitWhileAbroad() {
         items={[
           {
             when: '30 days',
-            what: 'From service of a complaint that actually reached you — the answer period; silence lets the court rule on the papers (Civil Procedure Act arts. 256, 257).',
+            what: 'After valid ordinary service of a complaint, submit an answer if contesting the claim. Service by public notice is excepted (art. 256).',
           },
           {
             when: '2 weeks / 2 months',
@@ -327,7 +321,7 @@ export default function ServedWithAKoreanLawsuitWhileAbroad() {
           },
           {
             when: '2 weeks / 30 days',
-            what: 'The late-appeal window from the day the obstacle ends — typically the day you learn of the judgment — 30 days if you were abroad at that moment (art. 173).',
+            what: 'Count from the end of the obstacle that prevented a timely appeal through no fault of your own. The 30-day period applies if abroad at that point (art. 173).',
           },
         ]}
       />
@@ -343,11 +337,11 @@ export default function ServedWithAKoreanLawsuitWhileAbroad() {
             q: 'A former housemate says court papers in my name arrived at my old address. Does that count?',
             a: (
               <p>
-                It can. Korean law allows substituted service on a person of sufficient
-                judgment living or working at the address, so a document accepted by a housemate
-                may be treated as served on you — and the 30-day answer period runs from that
-                day, not from when they forward it. Get the document and the date it arrived
-                immediately, and treat the clock as running.
+                Check the court’s service record immediately. For substituted service at a
+                residence, the address must qualify as a place of service and the recipient must
+                meet the statutory requirements. A former housemate at an old address may no
+                longer qualify. Keep evidence of when you moved, who received the document and
+                when you learned about it.
               </p>
             ),
           },
@@ -368,10 +362,10 @@ export default function ServedWithAKoreanLawsuitWhileAbroad() {
             q: 'I was served properly through the consulate. How long do I have?',
             a: (
               <p>
-                The same 30 days as a defendant in Korea, from the day the document was
-                delivered to you abroad; the law does not extend the answer period for distance.
-                What distance does buy is the late-appeal extension to 30 days if a deadline is
-                missed for reasons beyond your control — which is a safety net, not a plan.
+                For ordinary service abroad, a defendant contesting the claim generally has 30
+                days after valid service. Public notice is excepted under art. 256. The separate
+                30-day period in art. 173 concerns a missed fixed deadline if the party was abroad
+                when an obstacle beyond their control ended.
               </p>
             ),
           },

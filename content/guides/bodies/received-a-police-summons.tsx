@@ -43,8 +43,8 @@ export default function ReceivedAPoliceSummons() {
             are entitled to ask.
           </li>
           <li>
-            <strong>Do not ignore it.</strong> Repeatedly failing to appear without reason can
-            support an arrest warrant. Rescheduling by phone, by contrast, is routine.
+            Contact the investigator promptly if you cannot attend. Ask for a new date and confirm
+            that the investigator agreed to it.
           </li>
           <li>
             At the interview you have the right to <strong>remain silent</strong>, to have{' '}
@@ -52,8 +52,8 @@ export default function ReceivedAPoliceSummons() {
             record</strong> before signing it.
           </li>
           <li>
-            The signed record follows your case to the prosecutor and the court —{' '}
-            <strong>preparation before the interview matters more than eloquence during it</strong>.
+            <strong>Review the written record before signing.</strong> Signing at the station does
+            not by itself make the record admissible to prove the charge at trial.
           </li>
         </ul>
       </GuideSummary>
@@ -99,11 +99,11 @@ export default function ReceivedAPoliceSummons() {
         summonses end in the case being dropped.
       </p>
       <p className={P}>
-        Voluntary does not mean optional in the long run. If a suspect fails to comply with
-        attendance requests without good reason — or seems likely not to — that refusal itself can
-        support the issuance of an arrest warrant (art. 200-2). The practical rule: never simply
-        ignore a summons. If the date is impossible, call the investigator and move it; rescheduling
-        to prepare, or to arrange a lawyer or interpreter, is normal and unremarkable.
+        For a suspect, a judge may issue an arrest warrant if there are reasonable grounds to
+        suspect an offence and the suspect fails to appear without good reason or is likely to do
+        so, subject to statutory limits (art. 200-2). If you need time to arrange an interpreter
+        or a lawyer, ask for a different date and keep a record of the response. A request by
+        itself does not change the appointment.
       </p>
       <Callout variant="warning" title="Ignoring the summons is the one clearly wrong move">
         Silence looks like flight risk. Even one polite phone call — confirming receipt and agreeing

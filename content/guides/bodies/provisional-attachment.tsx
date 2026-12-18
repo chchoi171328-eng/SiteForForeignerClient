@@ -39,9 +39,8 @@ export default function ProvisionalAttachment() {
             something left to collect when you win (Civil Execution Act art. 276).
           </li>
           <li>
-            The court decides <strong>on paper, without a hearing</strong>, and the freeze can
-            be executed <strong>before the debtor is served</strong> — the debtor typically
-            learns of it from the bank or the property register (arts. 280, 292).
+            A court <strong>may decide without an oral hearing</strong>. Execution can occur
+            before the debtor receives the order (arts. 280, 292).
           </li>
           <li>
             You must show two things at a preliminary level: a <strong>money claim</strong> and
@@ -49,10 +48,8 @@ export default function ProvisionalAttachment() {
             difficult</strong> without the freeze (art. 277).
           </li>
           <li>
-            The filing stamp is <strong>₩10,000</strong>, but the court will require{' '}
-            <strong>security</strong> for the debtor&rsquo;s potential loss — commonly a surety
-            bond of 1/10 of the claim for real estate, 2/5 for bank-account attachments. It
-            comes back when the case ends.
+            Budget for the filing fee, service and any <strong>security</strong> the court
+            requires. Check how much cash you may have to lodge and whether a bond is acceptable.
           </li>
           <li>
             A freeze preserves; it does not collect. The main lawsuit still has to follow — an
@@ -162,22 +159,16 @@ export default function ProvisionalAttachment() {
         documents. The real number is the <strong>security</strong>.
       </p>
       <p className={P}>
-        Because the debtor is frozen without being heard, the court conditions the order on you
-        securing the debtor&rsquo;s potential loss (art. 280(2)–(3)). In standard practice the
-        security for a <strong>real-estate</strong> attachment (also cars, construction
-        machinery, small ships) can be provided as a surety-insurance bond of{' '}
-        <strong>1/10 of the claim amount</strong> — a policy premium, not cash out. For{' '}
-        <strong>monetary claims</strong> such as ordinary bank accounts, the pre-approved bond
-        route covers <strong>2/5 of the claim</strong>; wage claims and business bank accounts
-        sit outside that scheme, and the court sets security for them case by case — it may
-        order a cash deposit instead.
+        The court can require security against losses from an unjustified attachment (art.
+        280(2)–(3)). A creditor seeking to freeze a bank account should check whether the court
+        accepts a surety bond for that type of account, requires cash, or asks for both. The order
+        sets the amount and method. Check the deadline before arranging the funds.
       </p>
       <p className={P}>
-        The security is not a fee. When the matter ends — you win, settle, or release the
-        attachment — a security-cancellation procedure returns the deposit or ends the bond. It
-        exists to answer for the debtor&rsquo;s damage if the freeze turns out to have been
-        unjustified, which is also why the next number matters: what you freeze, and for how
-        much, should match what you can prove. Costs of the main lawsuit itself are a separate
+        A cash deposit may remain tied up after the dispute ends. Check whether a security
+        cancellation order is needed and whether the debtor claims damages. A bond premium is an
+        expense. Limit the freeze to assets and an amount you can justify. The main lawsuit is a
+        separate
         subject, covered in{' '}
         <Link href="/guides/civil-litigation/what-litigation-costs" className={LINK}>
           What Litigation Costs
@@ -196,11 +187,11 @@ export default function ProvisionalAttachment() {
           },
           {
             title: 'Provide the security',
-            body: 'The court fixes the security and the method — cash deposit or surety-insurance bond (art. 280). For standard targets the bond route above applies; the order issues once security is in place.',
+            body: 'Read any security order for the amount, permitted form and deadline. File proof of compliance with the court.',
           },
           {
-            title: 'The order issues — without a hearing',
-            body: 'The court decides on the papers (art. 280(1)). The debtor is not notified of the application and has no opportunity to object beforehand.',
+            title: 'The court considers the application',
+            body: 'The court can decide on the papers without an oral hearing (art. 280(1)). It can ask for more evidence before deciding.',
           },
           {
             title: 'Execute within 2 weeks',
@@ -379,11 +370,10 @@ export default function ProvisionalAttachment() {
             q: 'Do I get the security deposit back?',
             a: (
               <p>
-                In the normal course, yes. The security exists to answer for the debtor&rsquo;s
-                potential damage from the freeze; once the matter is resolved — judgment in
-                your favour, settlement, or release of the attachment — a security-cancellation
-                procedure returns a cash deposit or terminates the bond. Where the surety-bond
-                route applied, what you actually spent was only the premium.
+                For cash security, check the conditions for cancellation and recovery. The court
+                may need proof that the reason for security has ended, consent or a procedure
+                allowing the other side to assert its rights (Civil Procedure Act art. 125). A
+                surety bond premium is separate from a cash deposit.
               </p>
             ),
           },

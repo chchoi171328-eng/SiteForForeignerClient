@@ -191,20 +191,18 @@ export default function EnforcingAJudgment() {
       </p>
       <p className={P}>
         <strong>The assignment order</strong> <Term ko="전부명령">(jeonbu myeongnyeong)</Term>{' '}
-        transfers the seized claim to you outright, in place of payment, at face value (art.
-        229(3)). That exclusivity is its power — later creditors are shut out — and its price:
-        if the third party cannot actually pay, that loss is now yours, because your claim
-        against the debtor was extinguished up to the transferred amount. It is also void if
-        another creditor seized or attached the same claim before your order reached the third
-        party (art. 229(5)), and it takes effect only once final — after the 1-week
-        immediate-appeal period passes (arts. 229(7), 15(2)).
+        takes effect only when final. If the transferred claim exists, payment is then deemed made
+        to that extent as of service on the third party. You bear the risk that the third party
+        later cannot pay. If the claim never existed, the corresponding debt is not discharged. A
+        competing seizure, provisional attachment or demand for distribution by the time of
+        service can defeat the assignment (arts. 229, 231).
       </p>
       <p className={P}>
-        Wages deserve their own note. A salary seizure keeps working payday after payday until
-        the debt is cleared — steady and hard to evade — but{' '}
-        <strong>half of wage-type income is exempt</strong>, with a higher protected floor for
-        low incomes set by presidential decree (art. 246(1)4). Calculate what a monthly
-        instalment actually yields before choosing this route for a large claim.
+        Salary seizure can continue across paydays. The ordinary exemption starts at half of
+        covered pay, adjusted for lower and higher incomes. For applications subject to the rules
+        effective 1 February 2026, the monthly protected floor is ₩2.5 million, limited to the
+        wages actually payable. Bank deposits follow separate rules (art. 246 and Enforcement
+        Decree arts. 3, 4, 7). Check the filing date before estimating monthly recovery.
       </p>
 
       <h2 id="auction" className={H2}>
@@ -305,9 +303,9 @@ export default function EnforcingAJudgment() {
           actually yields proceeds.
         </li>
         <li>
-          <strong>Letting the title sleep.</strong> A judgment-confirmed claim lasts 10 years
-          and can be renewed by a fresh action — patience is legitimate strategy, but only if
-          someone is watching the calendar.
+          <strong>Missing a limitation date.</strong> A shorter period generally becomes ten years
+          for a debt already due when the judgment becomes final. Check future installments
+          separately and review interruption well before expiry.
         </li>
       </ul>
       <Callout variant="warning" title="Enforcement is not self-help">
@@ -329,7 +327,7 @@ export default function EnforcingAJudgment() {
           },
           {
             when: '10 years',
-            what: 'The life of a claim confirmed by judgment or finalized payment order (Civil Act art. 165) — renewable by a fresh action before it runs out.',
+            what: 'Ordinary period for an already-due claim confirmed by a final judgment or equivalent title. Check later-maturing amounts separately (Civil Act art. 165).',
           },
         ]}
       />

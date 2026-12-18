@@ -49,9 +49,9 @@ export default function PoliceInterviewRightsAndInterpreters() {
             interpreter</strong> — with corrections — before you sign.
           </li>
           <li>
-            Interviews run on clocks: <strong>no questioning between 9 p.m. and 6 a.m.</strong>{' '}
-            (narrow exceptions), <strong>12 hours total, 8 hours of actual questioning</strong>,
-            and 8 hours&rsquo; rest before the next session.
+            The usual limits include no questioning between 9 p.m. and 6 a.m., 12 hours in total,
+            eight hours of actual questioning and eight hours between sessions. Specific
+            exceptions apply to each rule.
           </li>
           <li>
             Video recording of the whole session is lawful and, for a foreign suspect,{' '}
@@ -90,10 +90,10 @@ export default function PoliceInterviewRightsAndInterpreters() {
       <p className={P}>
         Across the table sits the investigator, typing as you speak — because the session&rsquo;s
         real output is the <Term ko="피의자신문조서">suspect examination record</Term>, the
-        document that travels to the prosecutor and the court. You will be asked to sign it, and
-        Korean procedure gives you genuine control at that moment: the right to read it (or have
-        it read back), demand corrections, and have your objections recorded (Criminal Procedure
-        Act art. 244).
+        written account of what you said. Review it, ask for corrections and have any disagreement
+        recorded (Criminal Procedure Act art. 244). For a police suspect record to prove the
+        charge at trial under art. 312(3), it must have been prepared lawfully and the defendant
+        or defense counsel must acknowledge its contents during trial preparation or at trial.
       </p>
       <p className={P}>
         The camera is regulated too. The interview may be video-recorded, but only with{' '}
@@ -146,11 +146,10 @@ export default function PoliceInterviewRightsAndInterpreters() {
         3. The interpreter: your right, not a favor
       </h2>
       <p className={P}>
-        The police&rsquo;s own investigation rules require that a foreigner being questioned be
-        interpreted into <strong>a language they understand</strong>, and at trial the Criminal
-        Procedure Act makes interpretation mandatory for anyone not versed in Korean (art. 180).
-        The interpreter is arranged by the agency and costs you nothing — this is infrastructure,
-        not a courtesy.
+        Under art. 91 of the Police Investigation Rules, police questioning a foreign national
+        must provide interpretation in a language the person understands. At trial, Criminal
+        Procedure Act art. 180 requires an interpreter when someone who does not understand Korean
+        makes a statement. Tell the investigator which language and dialect you need.
       </p>
       <p className={P}>
         The trap is the middle ground: the foreigner whose Korean handles restaurants and
@@ -290,10 +289,10 @@ export default function PoliceInterviewRightsAndInterpreters() {
             q: 'Who pays for the interpreter?',
             a: (
               <p>
-                The state — the agency arranges and bears the cost of interpretation for the
-                investigation, and the court does the same at trial. You should never be asked to
-                pay for the official interpreter, and cost is never a reason to soldier on in
-                Korean.
+                Ask the investigator or court to arrange official interpretation. If you hire a
+                separate interpreter for private consultations or pay for a translation of your
+                own documents, agree on the cost in advance. Ask the court about any eventual
+                allocation of criminal procedure costs.
               </p>
             ),
           },

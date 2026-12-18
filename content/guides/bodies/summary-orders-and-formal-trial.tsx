@@ -48,8 +48,8 @@ export default function SummaryOrdersAndFormalTrial() {
             Decide with that trade-off on the table.
           </li>
           <li>
-            Accepting means paying <strong>within 30 days</strong> — and it means a{' '}
-            <strong>criminal conviction on your record</strong>, not a parking ticket.
+            A final fine is a <strong>criminal conviction</strong>. The usual 30-day payment
+            period runs from finality.
           </li>
           <li>
             Can&rsquo;t pay at once? Installments, deferral, and — for fines up to ₩5 million —{' '}
@@ -128,10 +128,9 @@ export default function SummaryOrdersAndFormalTrial() {
         the same day, by your lawyer or a translator, not next week by a colleague.
       </p>
       <Callout variant="warning" title="Registered mail is the trap for movers">
-        Orders are served to your registered address. If you have moved without updating your
-        address records, service can still be deemed effective in ways that start the clock — or
-        push the case down stranger paths — without you ever holding the letter. Keeping your
-        address registration current is criminal-defense hygiene, not paperwork.
+        Keep the envelope and record the date and method of delivery. If someone else received the
+        order, you moved, or you learned about it only later, ask the issuing court to confirm the
+        legal service date promptly.
       </Callout>
 
       <h2 id="the-fork" className={H2}>
@@ -146,15 +145,16 @@ export default function SummaryOrdersAndFormalTrial() {
           className="rounded-lg"
         />
         <Caption>
-          Seven days, counted from the day the order reached you — enough time for a translation,
-          one consultation, and a considered decision, but only if all three start on day one.
+          The service date is normally day zero. Count seven calendar days starting the next day.
+          If the last day is a Saturday or public holiday, continue to the next working day
+          (Criminal Procedure Act art. 66).
         </Caption>
       </figure>
       <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-4">
         <li>
-          <strong>Accept.</strong> Do nothing (or simply pay): after 7 days the order becomes
-          final with the same effect as a judgment (art. 457). The case ends, the fine is due —
-          and the conviction stands permanently.
+          <strong>Accept.</strong> If neither side makes a timely demand for trial, the order
+          becomes final and has the effect of a final judgment (art. 457). How long the conviction
+          remains effective and what a record check discloses are separate questions.
         </li>
         <li>
           <strong>Contest.</strong> File a written demand for formal trial with the court that

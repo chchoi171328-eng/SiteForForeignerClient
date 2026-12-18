@@ -44,8 +44,8 @@ export default function PropertyDivisionBasics() {
             the <strong>net</strong> estate.
           </li>
           <li>
-            Pensions are part of the picture: the <strong>National Pension can be split</strong>{' '}
-            for marriages of 5+ years, by a separate claim to the pension service.
+            National Pension division requires at least five qualifying years during the former
+            spouse’s insured period, plus other statutory conditions. A separate claim is needed.
           </li>
           <li>
             Against hidden or shifted assets, the family court can order{' '}
@@ -181,13 +181,17 @@ export default function PropertyDivisionBasics() {
         4. Pensions split too
       </h2>
       <p className={P}>
-        The National Pension has a statutory split: a divorced spouse whose marriage overlapped
-        the other&rsquo;s pension enrollment for <strong>5 years or more</strong> can claim a{' '}
-        <Term ko="분할연금">divided pension</Term> — an equal share of the marriage-period portion
-        of the ex-spouse&rsquo;s old-age pension — once the ex-spouse is drawing it and the
-        claimant reaches pension age (National Pension Act art. 64). It is claimed from the
-        National Pension Service, separately from the divorce itself; it does not happen
-        automatically.
+        For a divided National Pension, at least five qualifying years of marriage must overlap
+        the former spouse’s insured period. Time without a substantive marital relationship may be
+        excluded. The former spouse must qualify for an old-age pension and the claimant must
+        reach the applicable age. The usual share is half the portion attributable to the
+        qualifying marriage period, subject to a separate determination of the split.
+        </p>
+        <p className={P}>
+        Apply to the National Pension Service within five years of meeting all the conditions. If
+        you divorce before reaching the eligible age, an advance application may be made within
+        three years of the divorce taking effect. Filing early does not start payments early
+        (National Pension Act arts. 64 to 64-3).
       </p>
       <p className={P}>
         Occupational schemes — civil-service, teachers&rsquo;, military — run their own versions
@@ -266,7 +270,7 @@ export default function PropertyDivisionBasics() {
           },
           {
             when: '1 year / 5 years',
-            what: 'To sue to unwind a transfer made to defeat your claim: within 1 year of learning of it, and 5 years of the transfer (arts. 839-3, 406(2)).',
+            what: 'A suit to undo a transfer made to defeat property division must meet both limits. File within one year of learning of the grounds for cancellation and within five years of the transaction (arts. 839-3 and 406(2)).',
           },
           {
             when: 'After eligibility',

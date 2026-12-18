@@ -40,13 +40,13 @@ export default function YouveBeenServedFirst30Days() {
             recommendation. <strong>Identify the document first.</strong>
           </li>
           <li>
-            You count from the <strong>service date</strong> — and delivery to a family member or
-            a coworker at your address can count as service to you.
+            Confirm the <strong>effective service date</strong>. Valid delivery to someone else at
+            home or at work can start the period.
           </li>
           <li>
-            If no answer is filed, the court can treat the claim as{' '}
-            <strong>admitted and rule without a hearing</strong> (Civil Procedure Act art. 257).
-            The judgment is then enforceable against your accounts and pay.
+            After ordinary service, failing to dispute the claim can lead to a <strong>judgment
+            without a hearing</strong>. The court can treat the underlying facts as admitted,
+            subject to exceptions (art. 257).
           </li>
           <li>
             Everything runs <strong>in Korean</strong>, and being foreign pauses nothing — the
@@ -115,7 +115,8 @@ export default function YouveBeenServedFirst30Days() {
               </td>
               <td className={TD}>A full lawsuit has been filed; the court forwards you the claim.</td>
               <td className={TD}>
-                <strong>Answer within 30 days</strong> of service (Civil Procedure Act art. 256)
+                <strong>Answer within 30 days</strong> of ordinary service if contesting the
+                claim. Service by public notice is excepted (Civil Procedure Act art. 256).
               </td>
               <td className={TD}>
                 The court may deem the claim admitted and rule without a hearing (art. 257).
@@ -166,17 +167,17 @@ export default function YouveBeenServedFirst30Days() {
         2. What &ldquo;served&rdquo; actually means
       </h2>
       <p className={P}>
-        Your deadline runs from the day of <Term ko="송달">service (songdal)</Term> — the formal
-        delivery of the papers — not from the day you personally sat down and read them. Three
-        rules surprise people:
+        Start with the court’s record of <Term ko="송달">service (songdal)</Term>. For an ordinary
+        period stated in days or weeks, counting usually begins the next day. If the last day
+        falls on a Saturday or public holiday, it generally rolls forward to the next working day.
+        Confirm the filing deadline with the court.
       </p>
       <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-4">
         <li>
-          <strong>You are not the only valid recipient.</strong> If the mail carrier cannot hand
-          the papers to you at your address, delivery to a cohabiting family member — or, at a
-          workplace, to a colleague or staff member capable of understanding what it is — can
-          count as service on you (art. 186). The clock starts even if that person leaves the
-          envelope on a shelf.
+          <strong>Check who received the papers.</strong> If you cannot be found at home, delivery
+          to a cohabitant capable of understanding the situation may qualify. At a proper
+          workplace service address, an eligible person such as an employee must also accept
+          delivery (art. 186). Record the recipient, location and date.
         </li>
         <li>
           <strong>Refusing the envelope does not help.</strong> Where receipt is refused without
@@ -203,7 +204,9 @@ export default function YouveBeenServedFirst30Days() {
       </h2>
       <p className={P}>
         For a complaint, the response is an <Term ko="답변서">answer (dapbyeonseo)</Term> filed
-        with the court — in Korean — within 30 days of service (art. 256). A real answer does
+        with the court in Korean, generally within 30 days of ordinary service if contesting the
+        claim. The statutory answer period does not apply to service by public notice (art. 256).
+        A real answer does
         three things: states which of the plaintiff&rsquo;s factual allegations you admit and
         which you deny, sets out your version with the grounds, and attaches or identifies your
         evidence. Filing can be done on paper or through the electronic litigation system.
@@ -254,11 +257,10 @@ export default function YouveBeenServedFirst30Days() {
         The escape hatches are real but narrow, and each is a worse position than answering on
         time. An answer disputing the claim filed <em>before the judgment is actually
         pronounced</em> still blocks the no-hearing route (art. 257 proviso). After judgment, the
-        2-week appeal is the ordinary correction. And where you genuinely never knew — a
-        public-notice judgment discovered when your account froze — a late appeal{' '}
-        <Term ko="추완항소">(chuwan hangso)</Term> may be available within 2 weeks of the day the
-        obstacle ended, which in practice means the day you actually learned of the judgment
-        (art. 173). Those cases turn on proving what you knew and when — records again.
+        ordinary appeal period is two weeks from service. If a circumstance beyond your control
+        prevented a timely appeal, a <Term ko="추완항소">late appeal</Term> may be available within
+        two weeks after that circumstance ended, or 30 days if you were abroad at that point (art.
+        173). Obtain the service record and document what you learned and when.
       </p>
       <Callout variant="warning" title="Do not negotiate instead of filing">
         Calling the plaintiff to &ldquo;sort it out&rdquo; does not stop the court&rsquo;s clock —
@@ -334,7 +336,7 @@ export default function YouveBeenServedFirst30Days() {
         items={[
           {
             when: '30 days',
-            what: 'From service of a complaint — file the answer (Civil Procedure Act art. 256), or risk judgment without a hearing (art. 257).',
+            what: 'Answer a contested complaint after ordinary service. Public notice is excepted under art. 256. Missing the ordinary deadline risks a judgment without a hearing.',
           },
           {
             when: '2 weeks',
@@ -345,8 +347,8 @@ export default function YouveBeenServedFirst30Days() {
             what: 'From service of a judgment — the appeal window (art. 396). It is a fixed statutory period.',
           },
           {
-            when: '2 weeks',
-            what: 'From actually learning of a judgment served by public notice — the late-appeal window (art. 173), proven by records of when you learned.',
+            when: '2 weeks or 30 days',
+            what: 'To seek a late appeal, establish why the deadline was missed through no fault of your own and when the obstacle ended. The 30-day rule applies if abroad then (art. 173).',
           },
         ]}
       />
@@ -411,10 +413,9 @@ export default function YouveBeenServedFirst30Days() {
               <p>
                 Check where the case stands the same day. Until the judgment is actually
                 pronounced, an answer disputing the claim still blocks the no-hearing judgment.
-                After a judgment, the 2-week appeal runs from its service. And a judgment you
-                never knew about — served by public notice — may still be open to a late appeal
-                counted from the day you learned of it. Which door is open depends entirely on
-                dates, so establish them first.
+                Check service of the judgment for the ordinary two-week appeal period. For a
+                possible late appeal, obtain the file immediately and establish when the obstacle
+                ended and whether you were abroad at that time.
               </p>
             ),
           },

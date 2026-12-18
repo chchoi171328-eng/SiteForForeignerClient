@@ -50,9 +50,9 @@ export default function PaternityAndChildSupportFromAbroad() {
             <strong>2 years</strong> of learning of the death (art. 864).
           </li>
           <li>
-            The court can order <strong>DNA testing</strong> (Family Litigation Act art. 29);
-            refusal carries fines of up to ₩10 million and, on repeat, detention (art. 67). The
-            sampling is normally done <strong>in Korea</strong> by the appointed examiner.
+            A court may order genetic testing under Family Litigation Act art. 29. Unjustified
+            refusal can lead to a fine. Further noncompliance after a fine can lead to detention
+            under art. 67.
           </li>
           <li>
             Child support follows paternity. Enforcement tools are strong: wage deductions
@@ -61,9 +61,8 @@ export default function PaternityAndChildSupportFromAbroad() {
             name publication.
           </li>
           <li>
-            Most of the case runs through your attorney — but family courts apply a{' '}
-            <strong>party-appearance rule</strong>, and the DNA sampling needs a trip. Plan one
-            visit that covers both.
+            Ask which hearings and testing appointments require attendance. Travel may be needed,
+            and the court decides whether representation in your absence is permitted.
           </li>
         </ul>
       </GuideSummary>
@@ -88,15 +87,14 @@ export default function PaternityAndChildSupportFromAbroad() {
         ; this guide is about getting from abroad to an order, and from an order to money.
       </p>
       <p className={P}>
-        One honest line first: this is the from-abroad case that most needs a trip. The sections
-        below say exactly where.
+        Before arranging travel, check the hearing schedule and any testing instructions separately.
       </p>
 
       <GuideToc
         items={[
           { href: '#jurisdiction', label: '1. Can a Korean court hear it when you live abroad?' },
           { href: '#paternity', label: '2. Establishing paternity: acknowledgment or a court declaration' },
-          { href: '#dna', label: '3. The DNA test — and why it needs a trip' },
+          { href: '#dna', label: '3. DNA testing and travel arrangements' },
           { href: '#support-and-enforcement', label: '4. Child support: the order, and the tools behind it' },
           { href: '#from-abroad', label: '5. What can be done from abroad — and what needs you in Korea' },
           { href: '#common-mistakes', label: '6. Common mistakes' },
@@ -110,9 +108,9 @@ export default function PaternityAndChildSupportFromAbroad() {
         For cases about whether someone is a child&rsquo;s parent, Korean courts have
         jurisdiction where the child&rsquo;s habitual residence is in Korea, <em>or</em> where
         the child and the parent being sued include a Korean national (Act on Private
-        International Law art. 57). A foreign mother abroad suing a Korean father in Korea
-        therefore has a Korean forum on the second ground alone. Support and custody questions
-        attached to the same facts generally travel with the case.
+        International Law art. 57). For example, the nationality of a Korean parent sued by a
+        parent abroad can provide jurisdiction for a paternity claim. Check the separate grounds
+        for related support and custody claims (arts. 59, 60).
       </p>
       <p className={P}>
         Which country&rsquo;s law the court applies, and whether a judgment from your own
@@ -168,36 +166,32 @@ export default function PaternityAndChildSupportFromAbroad() {
       />
 
       <h2 id="dna" className={H2}>
-        3. The DNA test — and why it needs a trip
+        3. DNA testing and travel arrangements
       </h2>
       <p className={P}>
         Where other evidence does not settle the question, the family court may order the
         parties to undergo genetic testing, within limits that protect health and dignity
-        (Family Litigation Act art. 29). The order has teeth: a party who defies it without
-        good reason faces a fine of up to <strong>₩10 million</strong>, and one who defies it
-        again after being fined can be detained for up to <strong>30 days</strong> until they
-        comply (art. 67). A father who thinks silence will protect him usually learns otherwise
-        at this stage.
+        (Family Litigation Act art. 29). Unjustified refusal can lead to an administrative fine of
+        up to ₩10 million. If a person has been fined and again refuses a testing order without
+        good reason, the family court can order detention until compliance for up to 30 days (art.
+        67).
       </p>
       <p className={P}>
-        The part that matters for a parent abroad: court-ordered testing is taken by an
-        examiner the court appoints, with identity checks, and in practice that sampling is
-        done <strong>in Korea</strong>. A kit mailed from overseas is not what the court
-        orders. The child, and often you, will need to be in Korea for the sample — which is
-        why the sensible plan is one trip timed to the test, with any hearing the court wants
-        you at scheduled around it.
+        Ask the court or its appointed examiner who must give a sample, where to attend and which
+        identification is required. Plan for a possible trip to Korea. Before commissioning any
+        test overseas, confirm that the court will accept the collection method and the identity
+        checks. A home test alone may not meet the court’s requirements.
       </p>
       <figure className="my-6">
         <Image
           src="/assets/guides/paternity-abroad-desk.jpg"
-          alt="A clinical sample tube and a sealed blank envelope on a clean table in soft light — court-ordered DNA testing in a Korean paternity case is taken by the appointed examiner, in Korea"
+          alt="Sample tube and envelope for identity-verified DNA testing"
           width={1600}
           height={900}
           className="rounded-lg"
         />
         <Caption>
-          The court&rsquo;s test, not yours: a result from an examiner the court appointed is
-          what the judgment rests on, and it is taken in Korea.
+          Follow the appointed examiner’s instructions for identification, sampling and submission.
         </Caption>
       </figure>
 
@@ -267,8 +261,8 @@ export default function PaternityAndChildSupportFromAbroad() {
             </tr>
             <tr>
               <td className={TD}>DNA sampling</td>
-              <td className={TD}>—</td>
-              <td className={TD}>Yes, normally — the child, and often you, with the court-appointed examiner.</td>
+              <td className={TD}>Confirm collection and identification requirements with the examiner.</td>
+              <td className={TD}>Travel may be required. Confirm dates before booking.</td>
             </tr>
             <tr>
               <td className={TD}>Support order and enforcement</td>
@@ -302,8 +296,8 @@ export default function PaternityAndChildSupportFromAbroad() {
           gone.
         </li>
         <li>
-          <strong>Booking a short trip with no slack.</strong> The sampling and any hearing the
-          court wants you at should fall inside one visit; build in days, not hours.
+          <strong>Booking too early.</strong> A hearing and a testing appointment may fall on
+          different dates. Confirm both with the court or examiner.
         </li>
         <li>
           <strong>Stopping at the declaration.</strong> Paternity is the door; support and its
@@ -338,8 +332,8 @@ export default function PaternityAndChildSupportFromAbroad() {
         ]}
       />
       <p className={P}>
-        Start with two things you can do from your kitchen table: assemble the relationship
-        record, and begin the power of attorney. The trip comes later, and it comes once.
+        Assemble the relationship records and discuss the power of attorney before booking. The
+        court may require more than one appearance.
       </p>
 
       <h2 className={H2}>Frequently asked questions</h2>
@@ -361,11 +355,10 @@ export default function PaternityAndChildSupportFromAbroad() {
             q: 'He says he is not the father and refuses to be tested. What then?',
             a: (
               <p>
-                That is the situation the test order exists for. A party who defies a court
-                order to be tested, without good reason, faces a fine of up to ₩10 million and,
-                on continued refusal, detention of up to 30 days; and a court weighing a
-                refusal alongside the other evidence is unlikely to read it in his favour. Most
-                refusals end at the fine.
+                The court may order genetic testing when other evidence is insufficient. Refusal
+                without good reason can lead to a fine of up to ₩10 million. A further unjustified
+                refusal after a fine may lead to a court order for detention until compliance for
+                up to 30 days.
               </p>
             ),
           },

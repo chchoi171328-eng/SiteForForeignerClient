@@ -49,9 +49,8 @@ export default function ChildSupportHowAmountsAreSet() {
             arrangements change, and so can the order.
           </li>
           <li>
-            Non-payment triggers a real ladder: <strong>salary deduction at the source</strong>,
-            court compliance orders, fines, detention — and then{' '}
-            <strong>license suspension, exit bans, public naming, and criminal punishment</strong>.
+            Missed payments can justify a request for a court order. Payroll deductions,
+            detention, administrative sanctions and prosecution each have their own requirements.
           </li>
           <li>
             A government agency exists to run collection for you — custodial parents rarely have
@@ -179,25 +178,29 @@ export default function ChildSupportHowAmountsAreSet() {
       </h2>
       <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-4">
         <li>
-          <strong>Salary at the source.</strong> After two or more missed periodic payments, the
-          family court can order the payer&rsquo;s <strong>employer</strong> to deduct the support
-          from wages and send it directly to you (Family Litigation Act art. 63-2). For salaried
-          payers this is the single most effective tool. Security deposits and lump-sum orders
-          exist for payers without steady wages (art. 63-3).
+          <strong>Salary deduction.</strong> If at least two periodic payments were missed without
+          good reason, a creditor with an enforceable title for periodic support can ask the
+          family court to order a qualifying employer to withhold support from regular pay and
+          send it directly to the creditor (Family Litigation Act art. 63-2). Security and
+          lump-sum orders have separate conditions (art. 63-3).
         </li>
         <li>
-          <strong>Compliance order.</strong> The court orders performance of the duty (art. 64);
-          defying it without just cause brings a fine of up to ₩10,000,000 (art. 67) and, on the
-          statutory conditions, <strong>detention of up to 30 days</strong> (art. 68).
+          <strong>Compliance order.</strong> Unjustified breach of a court order can result in an
+          administrative fine of up to ₩10 million. If the payer then misses at least three
+          installments under a periodic payment order without good reason, the creditor can
+          request detention. The family court may order detention until compliance, for up to 30
+          days (arts. 64, 67 and 68).
         </li>
         <li>
-          <strong>Administrative sanctions.</strong> For debtors who still refuse after the court
-          stage: driver&rsquo;s-license suspension (100 days), exit bans (6-month units), and
-          public disclosure of name and arrears (3 years) under the enforcement-support law.
+          <strong>Administrative sanctions.</strong> License suspension, travel restrictions and
+          disclosure of arrears each require separate procedures. Ask the Child Support Agency
+          which remedy fits your existing order and payment history.
         </li>
         <li>
-          <strong>Criminal punishment.</strong> A debtor who, after a detention order, still fails
-          to pay within a year faces up to 1 year&rsquo;s imprisonment or a ₩10,000,000 fine.
+          <strong>Criminal proceedings.</strong> A parent who fails without good reason to pay
+          within a year of a qualifying detention order can face up to one year in prison or a
+          fine of up to ₩10 million. Prosecution cannot proceed against the victim’s express
+          wishes (Child Support Enforcement Act art. 27).
         </li>
       </ul>
       <Callout title="You do not have to run this ladder alone">
@@ -272,7 +275,7 @@ export default function ChildSupportHowAmountsAreSet() {
           },
           {
             when: 'From the 2nd missed payment',
-            what: 'The direct-payment (salary deduction) order becomes available (Family Litigation Act art. 63-2) — the practical trigger to start enforcing.',
+            what: 'If two or more installments were missed without good reason, check your enforceable title and the employer requirements before applying for direct payment (art. 63-2).',
           },
           {
             when: 'Until the child turns 19',

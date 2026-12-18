@@ -49,9 +49,8 @@ export default function WhatLitigationCosts() {
             surprise you.
           </li>
           <li>
-            <strong>The loser pays the costs</strong> (Civil Procedure Act art. 98) — but attorney
-            fees are recovered only up to a court-rule ceiling, which is usually well below what
-            representation actually costs.
+            The losing party generally bears eligible litigation costs. The court applies separate
+            rules to determine how much of an attorney’s fee can be recovered.
           </li>
           <li>
             If money is the obstacle, <strong>litigation aid</strong> can defer or waive court
@@ -174,12 +173,12 @@ export default function WhatLitigationCosts() {
               <td className={TD}>₩5,000,000 → ₩25,000</td>
             </tr>
             <tr>
-              <td className={TD}>₩10,000,000 – ₩100,000,000</td>
+              <td className={TD}>₩10,000,000 to under ₩100,000,000</td>
               <td className={TD}>claim × 0.45% + ₩5,000</td>
               <td className={TD}>₩50,000,000 → ₩230,000</td>
             </tr>
             <tr>
-              <td className={TD}>₩100,000,000 – ₩1,000,000,000</td>
+              <td className={TD}>₩100,000,000 to under ₩1,000,000,000</td>
               <td className={TD}>claim × 0.4% + ₩55,000</td>
               <td className={TD}>₩200,000,000 → ₩855,000</td>
             </tr>
@@ -192,12 +191,11 @@ export default function WhatLitigationCosts() {
         </table>
       </div>
       <p className={P}>
-        Three adjustments matter. Filing through the <strong>electronic litigation system</strong>{' '}
-        costs <strong>90%</strong> of the figure above — a straight 10% saving for doing what most
-        represented parties do anyway. An <strong>appeal</strong> costs 1.5× the first-instance
-        fee and a <strong>final appeal</strong> 2×, so the price of continuing rises with each
-        level. And the arithmetic is rounded: amounts under ₩1,000 become ₩1,000, and above that
-        the last hundreds are dropped.
+        For a paper complaint, apply a minimum fee of ₩1,000. For a calculated amount of ₩1,000 or
+        more, discard the remainder below ₩100. For example, ₩2,550 becomes ₩2,500. An appeal
+        generally costs 1.5 times the base fee for the amount appealed, and a final appeal twice
+        the base fee. Qualifying electronic filings use 90% of the applicable fee (Civil
+        Litigation Stamp Act arts. 2, 3, 16).
       </p>
       <p className={P}>
         Two related economies are worth noting. A{' '}
@@ -263,12 +261,11 @@ export default function WhatLitigationCosts() {
         defendant, 30% to the plaintiff.&rdquo;
       </p>
       <p className={P}>
-        The limit is in what &ldquo;costs&rdquo; includes. Filing fees, deposits, and case
-        expenses are recoverable as spent. Attorney fees are recoverable only{' '}
-        <strong>up to a ceiling set by Supreme Court rule</strong> (art. 109) — a scale that rises
-        with the amount in dispute but at a shrinking rate, so the recoverable figure is typically
-        well under what competent representation costs. Winning outright does not usually make you
-        whole on legal fees; it recovers a defined slice.
+        Keep the receipts and any refund records. The court determines allowable expenses. For
+        attorney fees it generally applies a schedule for each court level within the amount paid
+        or owed under the fee agreement (art. 109). Certain decisions, including judgments without
+        oral argument, use half the scheduled amount. The court can also make adjustments under
+        the Supreme Court rules on recoverable attorney fees (arts. 3, 5, 6).
       </p>
       <p className={P}>
         And recovery is its own step. The judgment fixes the <em>ratio</em>; the actual sum is
@@ -365,11 +362,10 @@ export default function WhatLitigationCosts() {
             q: 'Do I have to pay the other side’s legal fees if I lose?',
             a: (
               <p>
-                Generally yes, within limits: the losing party bears the litigation costs, and the
-                other side&rsquo;s attorney fees are included up to the court-rule ceiling rather
-                than whatever they actually agreed to pay. Where the result is split, the court
-                apportions the costs by proportion. That exposure is one reason an honest
-                assessment of your chances is worth more than an optimistic one.
+                Generally yes, to the extent ordered. On a mixed result the court decides how to
+                allocate costs. The attorney fee allowed under the court rules may differ from the
+                amount billed. Check the allocation in the judgment and the subsequent
+                determination of costs.
               </p>
             ),
           },

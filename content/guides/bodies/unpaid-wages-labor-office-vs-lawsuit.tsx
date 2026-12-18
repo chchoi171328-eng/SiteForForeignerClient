@@ -37,9 +37,9 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            When you leave a job in Korea, everything owed — wages, severance, unused leave pay —
-            must be settled <strong>within 14 days</strong>. After that, interest runs at{' '}
-            <strong>20% per year</strong> and the non-payment is a crime.
+            At the end of employment, final wages and eligible severance are generally due
+            <strong>within 14 days</strong>. Earlier missed paydays can have separate interest
+            start dates.
           </li>
           <li>
             The standard remedy is not a lawsuit but a{' '}
@@ -51,8 +51,8 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
             first — up to <strong>₩10 million</strong> — and chases the employer itself.
           </li>
           <li>
-            For the court route, workers earning under ₩4 million a month get{' '}
-            <strong>free legal aid</strong>, foreign residents included.
+            Ask the Korea Legal Aid Corporation about <strong>free legal aid</strong> and the
+            documents you need as a foreign worker.
           </li>
           <li>
             The hard limit: wage claims <strong>expire after 3 years</strong>. Everything in this
@@ -97,20 +97,24 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
           not a legal category.
         </li>
         <li>
-          <strong>The 14-day settlement rule.</strong> When you quit, are fired, or the contract
-          ends, every amount owed — final wages, statutory severance, unused annual-leave pay —
-          is due within 14 days (art. 36), extendable only by genuine agreement.
+          <strong>Final settlement.</strong> Pay owed at separation is generally due within 14
+          days. The parties can agree to extend payment in special circumstances (Labor Standards
+          Act art. 36 and Employee Retirement Benefit Security Act art. 9).
         </li>
         <li>
-          <strong>20% interest.</strong> Miss the 14 days and unpaid wages and severance for a
-          departed worker carry interest at 20% per year until paid (art. 37).
+          <strong>Delay interest.</strong> The statutory delay rate is 20% a year, subject to
+          exclusions such as periods of qualifying court disputes. For regular wages covered by
+          the rules effective 23 October 2025, interest can start the day after the missed payday
+          and continue after departure. For final wages and lump-sum severance subject to the
+          14-day rule, it generally starts the following day (Labor Standards Act art. 37 and
+          Enforcement Decree arts. 17, 18).
         </li>
         <li>
-          <strong>It is a crime.</strong> Non-payment is punishable by up to 3 years imprisonment
-          or a ₩30 million fine (art. 109). The offense cannot be prosecuted against your
-          expressed wish — which quietly makes <em>your</em> signature on a settlement the
-          employer&rsquo;s exit from criminal exposure. That is leverage; spend it only in
-          exchange for money.
+          <strong>Criminal liability.</strong> For wage violations from 8 October 2026, Labor
+          Standards Act art. 107 provides for up to five years in prison or a fine of up to ₩50
+          million. Check the law in force for earlier conduct. Express opposition by the worker
+          generally bars prosecution for these wage violations, with an exception for employers
+          who offend while publicly listed for wage arrears.
         </li>
         <li>
           <strong>Three years.</strong> Wage claims expire 3 years after each payment fell due
@@ -150,7 +154,7 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
               <td className={TD}><strong>What it produces</strong></td>
               <td className={TD}>
                 Payment, or an official <Term ko="체불 임금등 사업주 확인서">wage-arrears
-                confirmation</Term> that unlocks the fund and free legal aid
+                confirmation</Term> for a fund or legal aid application
               </td>
               <td className={TD}>An enforceable judgment (and the fund&rsquo;s judgment route)</td>
             </tr>
@@ -158,10 +162,9 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
         </table>
       </div>
       <p className={P}>
-        These are not rivals. The sequence that works for most people: complain to the labor
-        office first — it is free, fast, and most employers pay under criminal pressure — and let
-        its confirmation document power the wage fund and, if needed, a lawsuit that someone else
-        pays for.
+        A labor office complaint can help document the arrears without a filing fee. Check the
+        civil limitation period separately. If it is close or assets are at risk, consider a court
+        filing while the administrative process is still pending.
       </p>
 
       <h2 id="labor-office" className={H2}>
@@ -183,16 +186,14 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
           },
           {
             title: "If not: confirmation document + criminal referral",
-            body: 'The office issues the wage-arrears confirmation — your key to the fund and free legal aid — and refers the employer for prosecution.',
+            body: 'If arrears are established, request the confirmation for your fund or legal aid application. Ask the inspector about the status of any criminal referral.',
           },
         ]}
       />
       <Callout variant="warning" title="Do not withdraw the complaint before the money arrives">
-        Because the offense cannot be prosecuted against your wish, employers ask for the
-        withdrawal — or a &ldquo;no punishment&rdquo; signature — in exchange for a promise to
-        pay. Signed paper against future promises is how people end up with neither money nor
-        leverage. Withdraw after the transfer clears, or against a written installment agreement
-        with real dates.
+        A withdrawal, an express statement opposing punishment and a release of civil claims can
+        have different effects. Check the exact wording and confirm payment. Get specific advice
+        before signing away rights in return for promised installments.
       </Callout>
 
       <h2 id="wage-fund" className={H2}>
@@ -209,11 +210,11 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
         court judgment.
       </p>
       <p className={P}>
-        The windows are tight and worth writing down: on the confirmation route, the complaint
-        must be filed within 1 year of leaving the job and the fund claimed within 6 months of the
-        confirmation&rsquo;s issuance; on the judgment route, suit must be filed within 2 years of
-        leaving and the fund claimed within 1 year of the final judgment. A separate, larger
-        version of the fund exists for genuinely insolvent employers.
+        For former workers, count from the day after employment ends. On the confirmation route,
+        file the complaint within one year and claim the payment within six months of the first
+        issue of the confirmation. On the judgment route, start qualifying proceedings within two
+        years and claim within one year of the qualifying judgment or equivalent decision. Keep
+        proof of each date (Wage Claim Guarantee Act Enforcement Decree arts. 7, 9).
       </p>
 
       <h2 id="lawsuit" className={H2}>
@@ -222,18 +223,14 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
       <p className={P}>
         The civil route matters when the amounts exceed the fund&rsquo;s ceiling, when the
         employer disputes the debt itself, or when you need a judgment to seize assets. Claims of
-        ₩30 million or less travel the simplified small-claims track. Interest keeps running —
-        the 20% rate for a departed worker&rsquo;s wages and severance — and a final judgment can
-        be enforced against the employer&rsquo;s bank accounts and property.
+        ₩30 million or less generally qualify for the small-claims track. Claim applicable
+        interest separately. An enforceable judgment can support collection from the employer’s
+        accounts or other assets.
       </p>
       <p className={P}>
-        Here is the fact that changes the economics: workers whose average monthly wage over the
-        final three months was <strong>under ₩4 million</strong> qualify for{' '}
-        <strong>free legal aid</strong> through the Korea Legal Aid Corporation — consultation and
-        the lawsuit itself, at no cost, and the program explicitly includes foreign residents. The
-        path runs through the labor office confirmation document, then an application to the
-        Corporation (helpline 132). For most unpaid-wage cases at ordinary salaries, in other
-        words, the lawsuit does not cost you a lawyer.
+        Ask the <strong>Korea Legal Aid Corporation</strong> (132) whether your case qualifies.
+        Bring the labor office confirmation, pay records and identification. Verify income and
+        residence requirements, available representation and any costs you must cover.
       </p>
 
       <h2 id="common-mistakes" className={H2}>
@@ -286,7 +283,7 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
         items={[
           {
             when: '14 days after leaving',
-            what: 'The employer’s deadline to settle all wages and severance (art. 36); 20% annual interest runs from day 15 (art. 37).',
+            what: 'Ordinary deadline for final settlement. Identify each missed payday and check exclusions before calculating statutory delay interest.',
           },
           {
             when: '1 year from leaving',
@@ -351,11 +348,10 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
             q: "My employer offered half now if I 'drop everything.' Should I take it?",
             a: (
               <p>
-                Sometimes half now genuinely beats a long chase — but price the alternative before
-                deciding: the fund can cover up to ₩10 million of what is owed, free legal aid may
-                make the lawsuit costless, and 20% interest is accruing on your side of the table.
-                If you do settle, settle in writing, for a scheduled amount, and hand over the
-                withdrawal only as the money lands.
+                Compare the proposed payment with available fund coverage, the remaining civil
+                claim, interest and likely recovery costs. Put the amount, due dates and
+                consequences of a missed installment in writing. Check any waiver separately
+                before signing.
               </p>
             ),
           },
@@ -363,11 +359,9 @@ export default function UnpaidWagesLaborOfficeVsLawsuit() {
             q: 'Do I actually need a lawyer for this?',
             a: (
               <p>
-                Often not at the start — the labor office complaint is built for self-filing, and
-                free legal aid covers the court stage for most ordinary salaries. Where a lawyer
-                earns their fee: disputed amounts, arguments about whether you were an
-                &ldquo;employee&rdquo; at all (freelancers, contractors), larger claims above the
-                aid threshold, and employers with assets worth chasing properly.
+                You can usually submit a complaint yourself. Ask about legal aid for any court
+                proceedings. Individual advice may be useful where employee status, the total
+                amount, a proposed waiver or the location of assets is disputed.
               </p>
             ),
           },

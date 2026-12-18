@@ -36,14 +36,13 @@ export default function UnpaidWagesAfterLeavingKorea() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            Wages and severance earned in Korea remain owed after you leave. The claim lasts{' '}
-            <strong>3 years</strong> (Labor Standards Act art. 49); nothing about departure cancels
-            it.
+            Unpaid wages and severance generally have <strong>three-year limitation
+            periods</strong>. Work from each due date, even if you have left Korea (Labor
+            Standards Act art. 49 and Employee Retirement Benefit Security Act art. 10).
           </li>
           <li>
-            Everything was due <strong>within 14 days</strong> of your last day (art. 36). Since
-            then, departed workers&rsquo; wages and severance carry <strong>20% annual
-            interest</strong> (art. 37), and non-payment is a criminal offence (art. 109).
+            Final pay is generally due <strong>within 14 days</strong>. List missed regular
+            paydays separately because interest on those amounts may have started earlier.
           </li>
           <li>
             The main tool is still the <strong>labor office complaint</strong> — but the
@@ -51,9 +50,9 @@ export default function UnpaidWagesAfterLeavingKorea() {
             the complaint usually goes through a <strong>representative in Korea</strong>.
           </li>
           <li>
-            The <strong>wage fund</strong> pays up to <strong>₩10 million</strong> without a
-            lawsuit — if the complaint is filed within <strong>1 year</strong> of leaving the job.
-            That clock, not the 3-year one, is the deadline that matters.
+            For the <strong>simplified payment</strong> route using a labor office confirmation,
+            file the complaint within <strong>one year</strong> and track the separate payment
+            application deadline.
           </li>
           <li>
             Employment-permit (E-9) workers: statutory severance is largely routed through{' '}
@@ -101,14 +100,23 @@ export default function UnpaidWagesAfterLeavingKorea() {
         1. What you are owed — and what the delay costs the employer
       </h2>
       <p className={P}>
-        When employment ends, every amount owed — final wages, statutory severance for a year or
-        more of service, pay for unused annual leave — must be settled within <strong>14
-        days</strong>, extendable only by genuine agreement (art. 36). From the day after that
-        window, wages and severance owed to a departed worker accrue interest at{' '}
-        <strong>20% per year</strong> (art. 37). Non-payment is punishable by up to 3 years&rsquo;
-        imprisonment or a fine of up to ₩30 million (art. 109) — a provision that matters less for
-        its punishment than for its leverage, because the offence cannot be prosecuted against
-        the worker&rsquo;s wish, which makes a signed settlement the thing an employer wants.
+        Final wages, any unused leave pay owed and qualifying severance are generally due within
+        14 days of separation. Special circumstances and agreement can extend the payment deadline
+        (Labor Standards Act art. 36 and Employee Retirement Benefit Security Act art. 9).
+        </p>
+        <p className={P}>
+        The statutory delay rate is 20% a year, subject to exclusions such as periods of
+        qualifying court disputes. For regular wages covered by the rules effective 23 October
+        2025, interest can start the day after the missed payday and continue after departure. For
+        final wages and lump-sum severance subject to the 14-day rule, it generally starts the
+        following day (Labor Standards Act art. 37 and Enforcement Decree arts. 17, 18).
+        </p>
+        <p className={P}>
+        For wage violations from 8 October 2026, Labor Standards Act art. 107 provides for up to
+        five years in prison or a fine of up to ₩50 million. Check the law in force for earlier
+        conduct. Express opposition by the worker generally bars prosecution for these wage
+        violations, with an exception for employers who offend while publicly listed for wage
+        arrears.
       </p>
       <p className={P}>
         None of this depends on where you now live or on the status you held while working.
@@ -123,10 +131,10 @@ export default function UnpaidWagesAfterLeavingKorea() {
         2. The labor office complaint, from abroad
       </h2>
       <p className={P}>
-        The standard remedy is a <Term ko="진정">complaint (jinjeong)</Term> to the regional
-        labor office: an inspector summons the employer, establishes the arrears, and issues an
-        official confirmation of the amount — the document that unlocks the wage fund and free
-        legal aid. It is free and, for a worker in Korea, designed to be filed personally.
+        The regional labor office accepts a <Term ko="진정">complaint (jinjeong)</Term> without a
+        fee. The inspector can review records and question the parties. If arrears are confirmed,
+        request the official confirmation for any application to the wage fund or legal aid
+        program. Each program checks eligibility separately.
       </p>
       <p className={P}>
         From abroad the practical obstacle is identity. The ministry&rsquo;s online portal is
@@ -155,7 +163,7 @@ export default function UnpaidWagesAfterLeavingKorea() {
           },
           {
             title: 'Settlement, or not',
-            body: 'Because the offence cannot proceed against your wish, employers often offer payment in exchange for a withdrawal. Sign when the money has arrived, not when it is promised.',
+            body: 'Read any withdrawal, release of civil claims and statement opposing prosecution separately. Verify payment before signing and check what rights the document would affect.',
           },
         ]}
       />
@@ -174,12 +182,11 @@ export default function UnpaidWagesAfterLeavingKorea() {
         by your last day.
       </p>
       <p className={P}>
-        The condition that bites from abroad is timing. On the confirmation route, the labor
-        office complaint must be filed <strong>within 1 year of the day after you left the
-        job</strong>; on the judgment route, suit must be filed <strong>within 2 years</strong>.
-        A worker who waits for the employer&rsquo;s promises, then for a convenient trip, then
-        for a lawyer, can arrive at a valid 3-year claim that the fund will no longer pay. If
-        you remember one number from this guide, make it the year.
+        For former workers, count from the day after employment ends. On the confirmation route,
+        file the complaint within one year and claim the payment within six months of the first
+        issue of the confirmation. On the judgment route, start qualifying proceedings within two
+        years and claim within one year of the qualifying judgment or equivalent decision. Keep
+        proof of each date (Wage Claim Guarantee Act Enforcement Decree arts. 7, 9).
       </p>
       <figure className="my-6">
         <Image
@@ -196,11 +203,9 @@ export default function UnpaidWagesAfterLeavingKorea() {
         </Caption>
       </figure>
       <p className={P}>
-        Where the arrears exceed the fund&rsquo;s ceiling, the balance is pursued against the
-        employer — by the civil claim in section 5, or by the fund itself, which steps into your
-        shoes for what it paid. Payment from the fund is by bank transfer; a Korean account you
-        kept open simplifies it, and remittance to a foreign account is a question to raise with
-        the paying agency at the outset rather than after approval.
+        You retain the claim against the employer for the unpaid balance. The fund takes over your
+        rights only to the extent of its payment. Ask the paying agency in advance what account
+        and identity documents it accepts from abroad.
       </p>
 
       <h2 id="e9-insurance" className={H2}>
@@ -232,15 +237,13 @@ export default function UnpaidWagesAfterLeavingKorea() {
         case: a complaint filed through a representative, the confirmation, and the fund can
         recover the money without a lawsuit. Representation here is a modest fixed task rather
         than litigation, and for a few million won of back pay it is often the whole job.
-        Korea&rsquo;s free legal aid for wage claimants earning under ₩4 million a month is
-        designed around residents and runs through the labor office confirmation; whether a
-        departed worker still qualifies is worth asking before assuming either way.
+        Ask the Korea Legal Aid Corporation to check your eligibility from abroad, including the
+        current income limit and required confirmation documents.
       </p>
       <p className={P}>
-        <strong>Arrears above the ceiling, or a disputed debt.</strong> A judgment is then needed
-        — for the balance, for interest at 20%, and to seize the employer&rsquo;s accounts. Claims
-        of ₩30 million or less run on the small-claims track; your attorney files and appears
-        electronically; enforcement follows{' '}
+        <strong>Uncovered or disputed amounts.</strong> A court claim can establish the balance
+        and any applicable interest. Money claims up to ₩30 million generally qualify for the
+        small-claims track. Once you have an enforceable title, see{' '}
         <Link href="/guides/debt-collection/enforcing-a-judgment" className={LINK}>
           the usual route
         </Link>
@@ -335,7 +338,7 @@ export default function UnpaidWagesAfterLeavingKorea() {
         items={[
           {
             when: '14 days',
-            what: 'After your last day — the settlement deadline for wages, severance and leave pay (Labor Standards Act art. 36); 20% interest runs from the day after (art. 37). For E-9 workers, departure-guarantee insurance is payable within 14 days of departure (Employment of Foreign Workers Act art. 13).',
+            what: 'Ordinary deadline for final settlement after employment ends. Interest on earlier missed paydays may already be running. E-9 departure insurance has a separate timetable.',
           },
           {
             when: '1 year',

@@ -189,26 +189,21 @@ export default function ExitBansDuringInvestigation() {
         months, or the validity period of a warrant, in defined situations (art. 4(2)).
       </p>
       <p className={P}>
-        Fixed does not mean final: periods can be <strong>extended</strong> while the ground
-        persists, on a renewed request before the period ends (art. 4-2). The mirror image is
-        just as important — when the ground disappears, the law is not discretionary: the
-        requesting agency must seek the lifting, and the Minister{' '}
-        <strong>must lift the ban immediately</strong> (art. 4-3). Paying the fine, resolving
-        the tax arrears, or the case ending is not just progress; it is the legal trigger for
-        release.
+        A restriction may be extended if the grounds continue. Once the legal ground ceases, the
+        requesting agency must seek cancellation and the Minister must lift the restriction
+        without delay (arts. 4-2, 4-3 and 29). Resolving one matter may leave another restriction
+        in place. Confirm the current status before booking travel.
       </p>
 
       <h2 id="finding-out" className={H2}>
         5. Finding out — and fighting back
       </h2>
       <p className={P}>
-        The rule is <strong>written notice</strong> to the person banned (art. 4-4). The
-        exceptions are the part to understand: notice may be withheld where it would seriously
-        endanger public interests, where it would <strong>obstruct an investigation</strong>,
-        or where your whereabouts are unknown — though an investigation-based silence has its
-        own limit, and notice becomes mandatory once the ban runs past 3 months. This is the
-        legal reason the airport-counter surprise exists: in a live investigation, the ban may
-        lawfully arrive before the letter does.
+        Written notice is the rule. Article 4-4 permits exceptions, including a serious and clear
+        risk of obstructing an investigation. That particular ground for withholding notice ends
+        when the total period, including extensions, exceeds three months. Separate exceptions
+        cover serious harm to public interests or unknown whereabouts. Keep the date you first
+        learned of the restriction.
       </p>
       <figure className="my-6">
         <Image
@@ -233,14 +228,11 @@ export default function ExitBansDuringInvestigation() {
         resolving the underlying matter.
       </p>
       <p className={P}>
-        Against a ban you believe is wrong, the statute gives one direct remedy: an{' '}
-        <strong>objection</strong> <Term ko="이의신청">(ui-i sincheong)</Term> to the Minister
-        of Justice within <strong>10 days</strong> of receiving notice or learning of the ban;
-        a decision is due within 15 days, extendable once (art. 4-5). Beyond it, the decision
-        is an administrative act, and administrative challenges exist for the cases that
-        warrant them. In parallel — often more productively — work the ground itself: the
-        fine, the tax, the case. Section 4&rsquo;s mandatory-lifting rule makes that the
-        surest road out.
+        You can object to the Minister of Justice within <strong>10 days</strong> of receiving
+        notice of the decision or extension, or learning of it. The Minister generally has 15 days
+        from receipt to decide. Unavoidable circumstances allow one extension of up to 15 more
+        days (art. 4-5). Separately, send the requesting agency any evidence that the grounds have
+        ended.
       </p>
       <p className={P}>
         One special variant deserves a paragraph: the <strong>emergency ban</strong> (art.
@@ -305,7 +297,7 @@ export default function ExitBansDuringInvestigation() {
           },
           {
             when: '3 months',
-            what: 'The point past which a ban can no longer be kept unnotified on investigation grounds — notice becomes mandatory (art. 4-4).',
+            what: 'Once the total period exceeds this threshold, investigation concerns alone no longer justify withholding notice (art. 4-4).',
           },
           {
             when: '6 months',

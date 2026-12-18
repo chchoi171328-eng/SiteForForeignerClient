@@ -36,9 +36,9 @@ export default function TenantStoppedPayingRentFromAbroad() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            Once unpaid rent reaches <strong>two months&rsquo; worth</strong> (cumulative, not
-            necessarily consecutive), you may terminate the lease (Civil Act art. 640) — and the
-            tenant loses the right to demand renewal (Housing Lease Protection Act art. 6-3).
+            For a home rented monthly, check whether the <strong>outstanding balance</strong>
+            still equals at least two months of rent before terminating. Renewal rules require a
+            separate check.
           </li>
           <li>
             The deposit is your security, not your solution: arrears are deducted from it at the
@@ -115,26 +115,24 @@ export default function TenantStoppedPayingRentFromAbroad() {
         2. Terminating the lease: the two-months&rsquo; rent rule
       </h2>
       <p className={P}>
-        For a building lease, the landlord may terminate once the tenant&rsquo;s arrears{' '}
-        <strong>reach the amount of two periods&rsquo; rent</strong> (Civil Act art. 640). The
-        test is the total, not a streak: a tenant who pays half for four months reaches two
-        months&rsquo; worth just as surely as one who pays nothing for two. Reaching it is what
-        unlocks termination; it is not automatic — you must declare termination, and the
-        declaration must reach the tenant to take effect (Civil Act art. 111).
+        For a residential building, check the unpaid balance when the termination notice reaches
+        the tenant (Civil Act arts. 111, 640). It must reach <strong>two rental periods</strong>.
+        Four half-payments on a monthly lease can qualify if the shortfalls remain unpaid. Credit
+        any catch-up payments. Termination requires notice. For a commercial unit covered by the
+        Commercial Building Lease Protection Act, check the separate three-period rule in art.
+        10-8.
       </p>
       <p className={P}>
-        The same threshold removes the tenant&rsquo;s strongest protections. A tenant who has
-        fallen two months&rsquo; rent behind cannot force a renewal (Housing Lease Protection
-        Act art. 6-3(1)1), and the automatic renewal that normally catches a silent landlord
-        does not apply to them (art. 6(3)). In practice this means a landlord abroad who missed
-        the usual notice window is not trapped in another term by a non-paying tenant.
+        For a residential renewal request, a past shortfall of two rental periods can be a ground
+        for refusal (Housing Lease Protection Act art. 6-3(1)1). For tacit renewal, check the
+        arrears and any material breach under art. 6(3). Reconstruct the ledger and notice dates
+        before assuming the lease has ended.
       </p>
       <p className={P}>
-        Send the termination in a form that proves receipt — in Korea that is{' '}
-        <Term ko="내용증명">certified content mail</Term>, which your attorney can send from
-        Korea on your behalf: a formal declaration that creates a dated record of termination
-        and demand; it sometimes prompts payment or a move-out, but it cannot compel either. Its
-        drafting and effects are covered in{' '}
+        Send a clear declaration identifying the lease, overdue rent and termination. Use <Term
+        ko="내용증명">certified content mail</Term> to document what you sent. Request delivery
+        certification separately and keep the tracking record. For drafting and legal effects,
+        see{' '}
         <Link href="/guides/civil-litigation/certified-content-mail" className={LINK}>
           Certified Content Mail (내용증명)
         </Link>

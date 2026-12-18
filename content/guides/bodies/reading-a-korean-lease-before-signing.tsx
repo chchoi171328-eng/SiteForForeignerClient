@@ -257,9 +257,9 @@ export default function ReadingAKoreanLeaseBeforeSigning() {
           final-payment day — the dangerous mortgage is the one registered between your visits.
         </li>
         <li>
-          <strong>Stopping at the signature.</strong> The contract protects nothing until the
-          move-in steps — handover, address registration, fixed-date stamp — are done, same day
-          (the sequence lives in{' '}
+          <strong>Stopping at the signature.</strong> The lease binds the parties, but protection
+          against subsequent buyers generally starts the day after both possession and address
+          registration. Obtain a fixed date as well for preferential repayment. (See{' '}
           <Link href="/guides/real-estate-lease-disputes/jeonse-explained" className={LINK}>
             Jeonse, Explained
           </Link>
@@ -279,7 +279,7 @@ export default function ReadingAKoreanLeaseBeforeSigning() {
           },
           {
             when: 'Move-in day',
-            what: 'Handover, address registration (15 days for the foreigner report), and the fixed-date stamp — the trio that turns the paper into protection.',
+            what: 'Take possession, register the address promptly and get a fixed date. Registered foreigners generally have 15 days to report a move, but waiting can affect priority.',
           },
         ]}
       />

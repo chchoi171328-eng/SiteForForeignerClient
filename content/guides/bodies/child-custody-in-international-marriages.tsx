@@ -41,7 +41,8 @@ export default function ChildCustodyInInternationalMarriages() {
           </li>
           <li>
             Courts decide by the <strong>child&rsquo;s welfare</strong>: continuity of care and
-            stability, not nationality. Children <strong>13 and older must be heard</strong>.
+            stability. In custody proceedings, courts generally hear a child aged 13 or older,
+            subject to exceptions.
           </li>
           <li>
             Korean courts can hear the custody case when{' '}
@@ -110,9 +111,9 @@ export default function ChildCustodyInInternationalMarriages() {
         2. How Korean courts decide custody
       </h2>
       <p className={P}>
-        In a consensual divorce the parents must file a written agreement covering custody, child
-        support, and visitation — the court reviews it and can refuse confirmation if it sells
-        the children short (see{' '}
+        In a consensual divorce involving children who need care, the parents submit an agreement
+        covering custody, support, contact and parental authority, or the relevant family court
+        ruling with a certificate of finality (see
         <Link href="/guides/divorce-family-law/divorce-in-korea-consensual-vs-judicial" className={LINK}>
           the divorce guide
         </Link>
@@ -130,9 +131,10 @@ export default function ChildCustodyInInternationalMarriages() {
           adjectives.
         </li>
         <li>
-          <strong>The child&rsquo;s own view</strong> — a child 13 or older must be heard by the
-          court (Family Litigation Rules art. 100, with a welfare exception), and younger
-          children&rsquo;s views reach the court through the investigators.
+          <strong>The child’s views.</strong> In the proceedings covered by Family Litigation
+          Rules art. 100, a court generally hears a child aged 13 or older before deciding.
+          Exceptions apply if hearing the child is impossible or special circumstances make it
+          harmful to the child’s welfare. A younger child’s views may also be considered.
         </li>
         <li>
           <strong>Not the passport.</strong> Being the foreign parent is not a disqualification —

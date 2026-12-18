@@ -89,9 +89,9 @@ export default function SomeoneOwesYouMoneyInKorea() {
         1. The two questions that come first
       </h2>
       <p className={P}>
-        <strong>Is the claim alive?</strong> Every debt expires — 10 years for an ordinary
-        private loan, 5 where the deal was commercial, 3 for wages and many working debts. If
-        time has passed, start with{' '}
+        <strong>When is the deadline?</strong> Start with each due date. Ordinary private loans
+        generally carry ten years, commercial claims often five and wages three. Check for shorter
+        rules and events affecting the period in{' '}
         <Link href="/guides/civil-litigation/statutes-of-limitations" className={LINK}>
           Statutes of Limitations
         </Link>{' '}
@@ -123,7 +123,7 @@ export default function SomeoneOwesYouMoneyInKorea() {
         steps={[
           {
             title: 'Demand, on the record',
-            body: 'A certified content mail letter stating the debt, a deadline, and what follows. Many debts are paid at this step — and the letter holds the limitation clock for 6 months while you prepare the next one.',
+            body: 'Identify the debt, amount and payment deadline. Retain proof of receipt. A timely demand needs a qualifying step within six months of receipt to preserve its effect.',
           },
           {
             title: 'Freeze first if assets may vanish',
@@ -139,7 +139,7 @@ export default function SomeoneOwesYouMoneyInKorea() {
           },
           {
             title: 'Enforce',
-            body: 'Seize what the search found: bank accounts, wages, deposits, vehicles, real estate. Enforcement is its own procedure with its own costs, and a title is good for 10 years — patience is a strategy.',
+            body: 'Choose the asset and check exemptions, competing claims and costs. Calendar the limitation period for the specific title before waiting for assets to appear.',
           },
         ]}
       />
@@ -185,13 +185,11 @@ export default function SomeoneOwesYouMoneyInKorea() {
         enforcement, three court tools open up.
       </p>
       <p className={P}>
-        <strong>Asset disclosure</strong> <Term ko="재산명시">(jaesan myeongsi)</Term>. On your
-        application, the court orders the debtor to appear and submit a sworn list of their
-        assets (Civil Execution Act art. 61). The oath has teeth: failing to appear, refusing to
-        submit the list, or refusing the oath can be punished with{' '}
-        <strong>detention of up to 20 days</strong>, and submitting a false list is a crime
-        carrying up to <strong>3 years&rsquo; imprisonment</strong> or a fine (art. 68). Many
-        debtors who shrugged at the judgment become cooperative when the summons arrives.
+        <strong>Asset disclosure</strong> <Term ko="재산명시">(jaesan myeongsi)</Term>. If you have a
+        qualifying enforceable title, you can apply for a court order requiring a sworn list of
+        assets (Civil Execution Act art. 61). Failure to appear, provide the list or take the oath
+        without good cause can lead to court-ordered detention for up to 20 days. Submitting a
+        false list is a separate criminal matter (art. 68).
       </p>
       <figure className="my-6">
         <Image
@@ -291,7 +289,7 @@ export default function SomeoneOwesYouMoneyInKorea() {
           },
           {
             when: '6 months',
-            what: 'After a demand letter that held the limitation clock — file within this window or the protection lapses (Civil Act art. 174).',
+            what: 'After a demand reaches the debtor before expiry, take a qualifying step within six months to preserve the interruption (Civil Act art. 174).',
           },
           {
             when: '6 months',
@@ -299,7 +297,7 @@ export default function SomeoneOwesYouMoneyInKorea() {
           },
           {
             when: '10 years',
-            what: 'The life of a claim confirmed by judgment or finalized payment order — the window in which disclosure, inquiry, and enforcement can wait for the debtor to acquire something worth taking.',
+            what: 'An already-due claim with a shorter limitation period generally has ten years once a judgment or payment order is final. Check future installments separately.',
           },
         ]}
       />

@@ -36,9 +36,10 @@ export default function GettingYourHousingDepositBack() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            The strongest protection comes <strong>before the keys change hands</strong>: get the
-            deposit back before you hand over the unit, and if you must leave first, register your
-            claim on the property. Everything after that point runs through court.
+            <strong>Plan the handover before you return the keys.</strong> Arrange to exchange
+            possession for the balance of the deposit. If the lease has ended and you must leave
+            unpaid, check that your lease has actually been entered on the property register
+            first.
           </li>
           <li>
             Your deposit becomes due when the lease <strong>ends properly</strong> — and under
@@ -46,7 +47,8 @@ export default function GettingYourHousingDepositBack() {
           </li>
           <li>
             <strong>Do not move out or transfer your registration</strong> before the deposit is
-            secured. Staying registered in the unit is what protects your priority.
+            secured. Keep both possession and your registered address until the exchange or
+            registration is complete.
           </li>
           <li>
             If you must move first, complete a{' '}
@@ -56,9 +58,9 @@ export default function GettingYourHousingDepositBack() {
             before vacating — it preserves your rights after you leave.
           </li>
           <li>
-            The sequence that works: written demand → lease registration order (if moving) →{' '}
-            <strong>payment order or lawsuit</strong>. After a complaint is served, statutory
-            interest of <strong>12% per year</strong> runs on the unpaid deposit.
+            Keep proof of your written demand. If the landlord still owes you money, compare a
+            <strong>payment order and a lawsuit</strong>. The date you hand back the unit can
+            affect your interest claim.
           </li>
           <li>
             Foreign tenants get the same core protections — your{' '}
@@ -340,14 +342,13 @@ export default function GettingYourHousingDepositBack() {
         .
       </p>
       <p className={P}>
-        In a lawsuit, the economics favor you. While you still occupy the unit, interest generally
-        does not run, because the deposit and the hand-over of the unit are treated as owed
-        simultaneously. But once you have vacated (with a lease registration order in place) the
-        unpaid deposit carries statutory interest — 5% per year under the Civil Act (art. 379), and{' '}
-        <strong>12% per year</strong> from the day after the complaint is served, under the Act on
-        Special Cases Concerning Expedition, etc. of Legal Proceedings (art. 3). Claims of ₩30
-        million or less qualify for the simplified small-claims track (Trial of Small Claims Act
-        art. 2), though most housing deposits exceed it.
+        Returning the unit and refunding the balance are generally due together. Document when you
+        completed or properly offered handover. Once the landlord is in default, the ordinary
+        civil rate is generally 5% a year absent an applicable agreement (Civil Act art. 379). A
+        <strong>12% annual rate</strong> can apply from the day after service of the complaint or
+        equivalent demand for payment in court, provided default has begun. A court can defer that
+        rate for the period and amount reasonably disputed (Expedition of Legal Proceedings Act
+        art. 3). Money claims up to ₩30 million generally qualify for the small-claims track.
       </p>
 
       <h2 id="is-a-lawyer-worth-it" className={H2}>
@@ -379,10 +380,8 @@ export default function GettingYourHousingDepositBack() {
       </ul>
       <p className={P}>
         <strong>Large deposits — jeonse-scale, tens of millions of won and up.</strong> Here the
-        economics usually turn: a registered claim, interest at 12% from service of the complaint,
-        and enforcement against the property make representation a reasonable cost against the sum
-        at stake. Whether it is reasonable in <em>your</em> case is a judgment about the amount, the
-        landlord&rsquo;s assets, and the register.
+        compare the likely recovery with fees and enforcement costs. Check for earlier mortgages
+        and other claims on the register before relying on the value of the property.
       </p>
       <p className={P}>
         We&rsquo;ll tell you at the consultation if it isn&rsquo;t worth it — that&rsquo;s the
@@ -466,12 +465,12 @@ export default function GettingYourHousingDepositBack() {
             q: 'Do foreign tenants get the same protection as Korean tenants?',
             a: (
               <p>
-                For the core protections, yes. The Immigration Act (art. 88-3) provides that your
-                foreigner registration and place-of-sojourn reporting stand in for the resident
-                registration the Housing Lease Protection Act requires — so a registered foreign
-                tenant with a fixed-date stamp holds the same opposing power and priority as a
-                Korean tenant. What changes in practice is proof: keep your registration records
-                from each address.
+                Yes, if you meet the requirements. Under Immigration Act art. 88-2(2), foreigner
+                registration and a report of a change of place of stay substitute for resident
+                registration and a move-in report. Protection against a subsequent buyer generally
+                starts the day after both delivery of the home and address registration. For
+                ordinary preferential repayment, obtain a fixed date on the lease as well. Retain
+                a record of each address and date.
               </p>
             ),
           },

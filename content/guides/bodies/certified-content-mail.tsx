@@ -47,9 +47,8 @@ export default function CertifiedContentMail() {
             statute of limitations</strong>.
           </li>
           <li>
-            That interruption survives only if you <strong>escalate within 6 months</strong> —
-            lawsuit, payment order, or attachment (Civil Act art. 174). A letter with no
-            follow-up preserves nothing.
+            Make sure the demand reaches the recipient before time expires. Take a qualifying
+            follow-up step <strong>within six months of receipt</strong> (Civil Act art. 174).
           </li>
           <li>
             Anyone can send one from any post office or online, <strong>no lawyer required</strong>
@@ -147,8 +146,8 @@ export default function CertifiedContentMail() {
               <td className={TD}>
                 Many legal acts — terminating a contract, refusing a lease renewal, setting a
                 cure deadline — take effect when the notice <em>reaches</em> the other side.
-                Certified mail plus delivery certification proves both the notice and its
-                arrival.
+                Content certification records the words sent. Delivery certification helps
+                establish when the envelope arrived. Neither decides whether the claim is valid.
               </td>
               <td className={TD}>Civil Act art. 111 (arrival principle)</td>
             </tr>
@@ -282,12 +281,11 @@ export default function CertifiedContentMail() {
         6. After you send: the 6-month rule
       </h2>
       <p className={P}>
-        A demand letter opens a window, and the window closes. If the letter served as your{' '}
-        <Term ko="최고">formal demand</Term> to preserve a claim near its limitation period, the
-        interruption holds only if, <strong>within 6 months</strong>, you follow with a lawsuit,
-        participation in bankruptcy proceedings, a summons for settlement, or a provisional
-        attachment or injunction (Civil Act art. 174). Miss the window and the clock behaves as
-        if the letter never existed.
+        For a <Term ko="최고">formal demand</Term>, check the original deadline and the date the
+        demand actually reached the debtor. If it arrived in time, take a qualifying step such as
+        filing suit or obtaining a provisional attachment <strong>within six months of
+        receipt</strong> (Civil Act art. 174). Repeated letters do not keep extending the
+        deadline. If delivery is disputed or time is short, protect the claim in court promptly.
       </p>
       <p className={P}>
         So decide the follow-up before you send. The usual escalation paths — the payment order
@@ -332,7 +330,7 @@ export default function CertifiedContentMail() {
         items={[
           {
             when: '6 months',
-            what: 'After a demand letter that interrupts prescription — file a lawsuit, payment order, or attachment within this window, or the interruption evaporates (Civil Act art. 174).',
+            what: 'Count from receipt of a timely demand. Take a qualifying step under Civil Act art. 174. Do not rely on another mailing.',
           },
           {
             when: 'Your deadline in the letter',

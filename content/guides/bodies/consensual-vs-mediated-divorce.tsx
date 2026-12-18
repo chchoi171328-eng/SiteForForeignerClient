@@ -43,10 +43,9 @@ export default function ConsensualVsMediatedDivorce() {
             divorce recorded by it. They differ in what you walk away holding.
           </li>
           <li>
-            <strong>Consensual divorce</strong> confirms the divorce and the children&rsquo;s
-            arrangements after a <strong>cooling-off period</strong> of 3 months (minor
-            children) or 1 month. Your property deal is a private contract — the court does not
-            record or enforce it.
+            In a consensual divorce, confirmation normally follows three months of reflection if
+            there is a child to care for, including an unborn child, or one month otherwise.
+            Property terms need a separate agreement or decision.
           </li>
           <li>
             <strong>Mediated divorce</strong> has <strong>no cooling-off period</strong>, and the
@@ -55,9 +54,9 @@ export default function ConsensualVsMediatedDivorce() {
             art. 59).
           </li>
           <li>
-            The divorce takes effect when the mediation record is drawn up; the report within
-            1 month is bookkeeping. A consensual divorce exists only once it is reported — and
-            either spouse can withdraw until then.
+            A completed mediation takes effect when the agreement is entered in the court record.
+            The family registration report is still due within one month. A consensual divorce
+            takes effect upon registration.
           </li>
           <li>
             Mediation&rsquo;s limit is the same as its strength: it needs both of you at the
@@ -125,18 +124,18 @@ export default function ConsensualVsMediatedDivorce() {
         2. Consensual divorce: what the court confirms, and what it does not
       </h2>
       <p className={P}>
-        You apply together at the family court, attend its guidance session, wait out the
-        cooling-off period — 3 months with minor children, 1 month without (Civil Act art.
-        836-2) — then appear together before a judge who confirms the intention to divorce. The
-        court can shorten or waive the period only for an urgent reason such as violence; plan
-        on the full period.
+        Spouses normally apply together and receive court guidance. The usual waiting period from
+        guidance is three months if there is a child to care for, including an unborn child, or
+        one month otherwise. Urgent circumstances such as violence may justify a shorter period or
+        a waiver (Civil Act art. 836-2). Ask the court about special arrangements for an eligible
+        Korean national living overseas.
       </p>
       <p className={P}>
-        With minor children you file a written agreement on custody and child support, and the
-        court draws up a <Term ko="양육비부담조서">child-support record (yangyukbi budam
-        joseo)</Term> — the one financial item consensual divorce does enforce. It has the force
-        of an executable court order (art. 836-2 para. 5, applying Family Litigation Act art.
-        41), so unpaid support can be collected without a new lawsuit.
+        Where children need care, submit an agreement on their care and parental authority or the
+        relevant family court ruling and certificate of finality. For agreed child support, the
+        court prepares a <Term ko="양육비부담조서">child support record</Term> that can support
+        enforcement without a new lawsuit (Civil Act art. 836-2 and Family Litigation Act art.
+        41).
       </p>
       <p className={P}>
         Everything else is outside the court&rsquo;s paperwork. A property division agreed at
@@ -234,7 +233,7 @@ export default function ConsensualVsMediatedDivorce() {
           <tbody>
             <tr>
               <td className={TD}>Cooling-off period</td>
-              <td className={TD}>3 months with minor children, 1 month without; shortened only for urgent reasons</td>
+              <td className={TD}>Normally three months with a child to care for, including an unborn child, or one month otherwise. The court may shorten or waive the period in urgent cases.</td>
               <td className={TD}>None</td>
               <td className={TD}>Civil Act art. 836-2</td>
             </tr>
@@ -264,7 +263,7 @@ export default function ConsensualVsMediatedDivorce() {
             </tr>
             <tr>
               <td className={TD}>Attendance</td>
-              <td className={TD}>Both spouses in person, twice (guidance and confirmation)</td>
+              <td className={TD}>Normally both spouses attend for guidance and confirmation. If attendance is difficult for a Korean national abroad or a spouse in prison, check the special application procedure.</td>
               <td className={TD}>Both spouses at the session; representative only with the judge&rsquo;s permission</td>
               <td className={TD}>Family Litigation Act art. 7</td>
             </tr>
@@ -350,7 +349,7 @@ export default function ConsensualVsMediatedDivorce() {
         items={[
           {
             when: '3 months / 1 month',
-            what: 'Cooling-off period before a consensual divorce can be confirmed — with or without minor children (Civil Act art. 836-2).',
+            what: 'Usual waiting period from guidance. A child to care for includes an unborn child (Civil Act art. 836-2).',
           },
           {
             when: '3 months',

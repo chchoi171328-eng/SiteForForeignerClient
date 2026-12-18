@@ -26,7 +26,7 @@ const LINK = 'text-navy-900 underline decoration-gold-400 underline-offset-2 hov
 // The direct PDF address returns 404; the USFK Publications page lists the current file.
 const REG_URL =
   'https://www.usfk.mil/Resources/Publications/'
-const USC_URL = 'https://www.law.cornell.edu/uscode/text/10/1037'
+const USC_URL = 'https://uscode.house.gov/us/usc/t10/s1037/'
 const AR_URL = 'https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/r27_50.pdf'
 const DODI_URL = 'https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/552501p.pdf'
 
@@ -63,8 +63,8 @@ export default function WhoPaysForAKoreanLawyerSofa() {
             to be your own cost.
           </li>
           <li>
-            <strong>You choose the Korean lawyer</strong> either way, and that lawyer owes their
-            duties to you, whoever pays.
+            You may choose qualified Korean counsel. Ask the legal office about any restrictions
+            on selection for a U.S.-funded engagement before signing.
           </li>
         </ul>
       </GuideSummary>
@@ -114,7 +114,8 @@ export default function WhoPaysForAKoreanLawyerSofa() {
         </a>{' '}
         states that people with SOFA status may select a qualified Korean civilian attorney for
         every stage of the proceedings. Your legal office can help with the process of retaining
-        one. The choice is yours.
+        one. Confirm whether your proposed counsel meets the program’s requirements before relying
+        on government payment.
       </p>
       <p className={P}>
         <strong>Who pays.</strong> That is a funding decision made on the U.S. side, described in
@@ -267,11 +268,11 @@ export default function WhoPaysForAKoreanLawyerSofa() {
           },
           {
             title: 'Start choosing your Korean lawyer at the same time',
-            body: 'The choice is yours and does not wait on the funding answer. Tell the lawyer at the first contact that a funding request is being made, so the fee arrangement can be written with that in mind.',
+            body: 'Tell the lawyer you are seeking funding. Ask your installation legal office whether an approved list or other selection requirements apply and which fees, if any, you would owe personally.',
           },
           {
             title: 'Ask the legal office the timing question directly',
-            body: 'Ask what happens to fees for work done before a decision is made. Do not assume that fees already paid will be picked up later; get the answer from the office that decides.',
+            body: 'Ask whether work performed before approval can be covered. Get the decision in writing before relying on reimbursement.',
           },
           {
             title: 'Keep the Korean dates in view',
@@ -280,17 +281,14 @@ export default function WhoPaysForAKoreanLawyerSofa() {
         ]}
       />
       <p className={P}>
-        If funding is approved, the contract is not between you and the lawyer. Under the joint
-        service regulation that the USFK regulation points to (
+        If funding is authorized, confirm the scope of the government contract separately from any
+        private agreement you signed. Under the joint service regulation referenced by USFK (
         <a href={AR_URL} target="_blank" rel="noopener noreferrer" className={LINK}>
           AR 27-50 / SECNAVINST 5820.4G
         </a>
-        ), the command enters into a written contract, on behalf of the United States, with the
-        lawyer you selected. That contract covers the case in the court of first instance only;
-        an appeal needs a supplemental agreement. The same regulation says fees should not exceed
-        what a Korean client would pay in similar circumstances. So expect the lawyer you choose
-        to have registration and payment paperwork to complete with the legal office — and none
-        of it changes whose lawyer it is.
+        ), the command contracts in writing on behalf of the United States. Check which lawyer,
+        proceedings and expenses the agreement covers. An appeal requires a supplemental
+        agreement. Ask who will pay for any work outside the authorized scope.
       </p>
       <p className={P}>
         This guide does not describe how long a decision takes or how often requests are granted

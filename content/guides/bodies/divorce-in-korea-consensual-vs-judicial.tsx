@@ -44,9 +44,9 @@ export default function DivorceInKoreaConsensualVsJudicial() {
             grounds.
           </li>
           <li>
-            Consensual divorce requires a <strong>cooling-off period</strong>: 3 months if you
-            have minor children, 1 month if not — and with children, a{' '}
-            <strong>written custody and support agreement</strong> is mandatory.
+            Consensual divorce normally involves a three-month waiting period if there is a child
+            to care for, including an unborn child, or one month otherwise. A family court ruling
+            can resolve child arrangements where the parents cannot agree.
           </li>
           <li>
             Judicial divorce needs one of <strong>six statutory grounds</strong> (Civil Act art.
@@ -121,11 +121,11 @@ export default function DivorceInKoreaConsensualVsJudicial() {
           },
           {
             title: 'Wait out the cooling-off period',
-            body: 'From the guidance date: 3 months if you have minor children, 1 month if not (Civil Act art. 836-2). Courts can shorten it in urgent cases, but plan on the full period.',
+            body: 'Count from court guidance. The normal period is three months if there is a child to care for, including an unborn child, and one month otherwise. The court can shorten or waive it in urgent cases (Civil Act art. 836-2).',
           },
           {
             title: 'Appear before the judge — together',
-            body: 'On the assigned date both spouses appear and confirm the intention to divorce. Couples with minor children must submit a written agreement on custody and child support; the court reviews it and can refuse confirmation if it shortchanges the children.',
+            body: 'Both spouses normally confirm their intention before the court. Where there are children to care for, submit an agreement on care and parental authority or the relevant family court ruling with a certificate of finality.',
           },
           {
             title: 'Report the divorce within 3 months',
@@ -263,9 +263,11 @@ export default function DivorceInKoreaConsensualVsJudicial() {
           .
         </li>
         <li>
-          <strong>Solatium</strong> <span lang="ko">(위자료)</span> — separate, fault-based
-          compensation from the spouse (or a third party) responsible for the breakdown. A
-          different claim from property division, with its own shorter limitation period.
+          <strong>Compensation for emotional harm</strong> <span lang="ko">(위자료)</span> is
+          separate from property division. For harm caused by the divorce itself, the three-year
+          limitation period runs from dissolution of the marriage. A claim for a separate wrongful
+          act may begin earlier, when you learn of both the harm and the responsible person (Civil
+          Act arts. 766 and 843).
         </li>
         <li>
           <strong>Debts count too.</strong> Division looks at the marital estate as a whole —
@@ -335,7 +337,7 @@ export default function DivorceInKoreaConsensualVsJudicial() {
           },
           {
             when: '3 years',
-            what: 'The general limitation period claimed for solatium as a tort claim (art. 766) — shorter than the property window; treat it as the earlier alarm.',
+            what: 'For harm from divorce itself, count from dissolution. For a separate wrongful act, count from knowledge of the damage and the person responsible. Check the ten-year outer limit and any suspension separately (art. 766).',
           },
         ]}
       />

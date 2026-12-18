@@ -52,9 +52,9 @@ export default function FilingACriminalComplaintFromAbroad() {
             withdrawn complaint cannot be filed again (art. 232).
           </li>
           <li>
-            A &ldquo;no&rdquo; is reviewable: <strong>objection within 3 months</strong> of a police
-            non-referral, <strong>appeal within 30 days</strong> of a prosecutor&rsquo;s
-            non-indictment, then a court application within <strong>10 days</strong>.
+            For police non-referral notices under the rules effective October 2, 2026, a
+            complainant generally has <strong>three months from receipt</strong> to object. A
+            prosecutor’s decision requires a separate challenge.
           </li>
           <li>
             A complaint punishes; it does not repay. For money, the tools are a compensation
@@ -196,20 +196,28 @@ export default function FilingACriminalComplaintFromAbroad() {
         4. When the police or prosecutor say no
       </h2>
       <p className={P}>
-        <strong>A police non-referral</strong> is not the end. As complainant you may object to
-        the head of the police unit within <strong>3 months</strong> of receiving the notice —
-        extendable for good cause, but never beyond 6 months of the record&rsquo;s forwarding —
-        and the case must then be sent to the Public Prosecution Service (art. 245-7). The prosecutor,
-        in turn, can require the police to reinvestigate.
+        For a non-referral notice issued under the amended rules from October 2, 2026, a
+        complainant generally has <strong>three months from receipt</strong> to object to the head
+        of the investigating police office. Earlier notices require a separate check. For good
+        cause the head may grant an extension, limited to six months from the date police
+        forwarded the records to the prosecutor. A valid objection triggers referral (Criminal
+        Procedure Act art. 245-7 and transitional art. 7).
       </p>
       <p className={P}>
-        <strong>A prosecutor&rsquo;s non-indictment</strong> has its own ladder. First, an appeal
-        within <strong>30 days</strong> of the notice, filed through the office that decided and
-        heard by the regional office above it (Prosecution Service Act{' '}
-        <span lang="ko">(공소청법)</span> art. 57). If that is rejected, a complainant may apply to the High Court within{' '}
-        <strong>10 days</strong> of the rejection notice for a judicial order to prosecute
-        (Criminal Procedure Act art. 260). Each step is a written filing your representative
-        makes; none requires you in Korea.
+        A complainant or an accuser generally has <strong>30 days from receipt</strong> of a
+        non-indictment notice to appeal through the issuing office to the regional prosecution
+        office (Prosecution Service Act art. 57). If the appeal is rejected, a person entitled to
+        file a complaint who did so can generally seek High Court review. File through the
+        district prosecution office or branch within <strong>10 days of receiving the
+        rejection</strong> (Criminal Procedure Act art. 260).
+        </p>
+        <p className={P}>
+        A person who only reported an offence as a third party may have a different remedy. Where
+        judicial review is unavailable, a further prosecution appeal may be available within 30
+        days of receiving the rejection. Special rules apply to prolonged inaction, a second
+        non-indictment after reopening and imminent expiry of the prosecution period. In the last
+        case, if no charge has been brought by 30 days before expiry, an eligible applicant may
+        file up to the day before expiry.
       </p>
       <figure className="my-6">
         <Image
@@ -237,14 +245,12 @@ export default function FilingACriminalComplaintFromAbroad() {
         5. Getting money back inside the criminal case
       </h2>
       <p className={P}>
-        A conviction does not transfer a won to you. Three routes do. The first is the{' '}
-        <Term ko="배상명령">compensation order (baesang myeongnyeong)</Term>: for listed offences
-        — theft, robbery, assault and injury, fraud, embezzlement, breach of trust, sexual
-        offences, property damage, among others — the victim may apply within the criminal trial
-        itself, up to the close of the second-instance hearing, and the court can order the
-        defendant to pay damages in the judgment (Act on Special Cases Concerning Expedition of
-        Legal Proceedings art. 25). It is cheap and fast, but limited to amounts the trial record
-        makes clear; disputed or complicated losses are sent back to the civil track.
+        A conviction alone does not reimburse you. One possible route is a <Term
+        ko="배상명령">compensation order</Term>. For eligible offences such as fraud or bodily injury,
+        the victim can apply in a first or second instance criminal trial before argument closes
+        at that instance (Expedition Act arts. 25–26). A separate rule covers amounts agreed with
+        the defendant. A pending civil action for the same loss can prevent an application.
+        Complex or disputed losses may require a civil claim.
       </p>
       <p className={P}>
         The second is the settlement in section 3 — in practice the most common way money
@@ -334,8 +340,8 @@ export default function FilingACriminalComplaintFromAbroad() {
           itself. Decide on the facts, then file.
         </li>
         <li>
-          <strong>Letting review deadlines pass.</strong> 3 months, 30 days, 10 days — each
-          notice starts a clock, and a client abroad who reads mail late loses the step.
+          <strong>Letting a deadline pass.</strong> Keep the envelope and the date of service.
+          Identify who issued the decision before choosing a remedy.
         </li>
         <li>
           <strong>Withdrawing on a promise.</strong> The withdrawal is final; the money must be
@@ -351,7 +357,7 @@ export default function FilingACriminalComplaintFromAbroad() {
           },
           {
             when: '3 months',
-            what: 'The police’s in-principle period to decide on referral — and your window to object to a non-referral after notice (art. 245-7; up to 6 months for good cause).',
+            what: 'Police investigation target from acceptance of a complaint. Separately, the objection period generally runs from receipt of a qualifying non-referral notice under the rules effective October 2, 2026 (art. 245-7).',
           },
           {
             when: '30 days',
@@ -359,7 +365,7 @@ export default function FilingACriminalComplaintFromAbroad() {
           },
           {
             when: '10 days',
-            what: 'From notice that the appeal was rejected — the application to the High Court for an order to prosecute (art. 260).',
+            what: 'Usual High Court review deadline for an eligible complainant after receipt of an appeal rejection (art. 260). Check statutory exceptions separately.',
           },
           {
             when: 'Before the first-instance judgment',

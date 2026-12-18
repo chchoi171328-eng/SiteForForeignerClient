@@ -53,13 +53,14 @@ export default function SofaFamilyCiviliansContractorsKoreanPolice() {
             routes it.
           </li>
           <li>
-            A <strong>U.S. representative (&ldquo;SOFA rep&rdquo;)</strong> sits in on your
-            questioning as a suspect, on the same terms as for a service member. They are not
-            your adviser.
+            When Korean authorities question a covered person as a suspect, the USFK regulation
+            calls for a U.S. representative. The representative observes the interview on behalf
+            of the command. Your defense lawyer advises you.
           </li>
           <li>
-            You may <strong>choose your own Korean lawyer</strong>. What differs by status is{' '}
-            <strong>who pays</strong> — and for contractors, U.S. funding is not available.
+            You may select a qualified Korean lawyer. U.S. payment depends on status and approval.
+            The USFK regulation excludes invited contractor employees and their dependents from
+            U.S. payment of counsel fees.
           </li>
           <li>
             Whether you hold SOFA status at all is a question to{' '}
@@ -123,9 +124,9 @@ export default function SofaFamilyCiviliansContractorsKoreanPolice() {
           .
         </li>
         <li>
-          <strong>The right to choose a lawyer is the same.</strong> The regulation says persons
-          with SOFA status are entitled to select qualified Korean civilian attorneys to
-          represent them at all stages of the proceedings.
+          <strong>Choosing counsel.</strong> People with SOFA status may select qualified Korean
+          civilian counsel. If you seek U.S. funding, ask your installation legal office which
+          selection and contracting requirements apply before committing to fees.
         </li>
       </ul>
 

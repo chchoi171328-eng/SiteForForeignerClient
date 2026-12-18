@@ -277,24 +277,24 @@ export default function HapuiSettlementInCriminalCases() {
           className="rounded-lg"
         />
         <Caption>
-          A criminal deposit is filed with the court&rsquo;s deposit office — since a statutory
-          amendment it can be made even without the victim&rsquo;s personal details, using the case
-          number instead.
+          For an eligible criminal deposit, the court, case details and an identifier from the
+          record help identify the victim.
         </Caption>
       </figure>
       <p className={P}>
-        Some victims refuse every offer; some cannot be contacted at all. The fallback is the{' '}
-        <Term ko="형사공탁">criminal deposit</Term>: paying the compensation into the court&rsquo;s
-        deposit office for the victim to collect (Deposit Act art. 5-2). A defendant in a pending
-        criminal case may deposit even without knowing the victim&rsquo;s identity details,
-        identifying them through the case number and court instead.
+        Under Deposit Act art. 5-2, a defendant whose criminal trial is pending can use a special
+        deposit procedure when the law or applicable rules prevent access to the victim’s personal
+        details. File at the deposit office for the location of the trial court. Give the court,
+        case number, case name and an identifier for the victim from the record. Describe when the
+        damage occurred and the obligation involved. A failed negotiation alone does not meet
+        these requirements.
       </p>
       <p className={P}>
-        A deposit is not a settlement — the victim has made no declaration, and courts weigh a
-        deposit more cautiously than a genuine agreement, sometimes asking for the victim&rsquo;s
-        view. But it converts &ldquo;he never even tried to make it right&rdquo; into an
-        objectively recorded attempt at repair, which matters at sentencing. It is the second-best
-        tool, used when the best one is unavailable.
+        A deposit does not express the victim’s agreement or wish about punishment. Before
+        judgment, the court generally hears the victim or their legal representative about the
+        payment. Exceptions include cases where the victim has already given a view and a second
+        inquiry is unnecessary (Criminal Procedure Act art. 294-6 and Criminal Procedure Rules
+        art. 134-13). Its weight at sentencing depends on the circumstances.
       </p>
 
       <h2 id="common-mistakes" className={H2}>

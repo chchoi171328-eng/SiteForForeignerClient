@@ -54,17 +54,18 @@ export default function TrafficAccidentsTheCriminalSide() {
             <strong>comprehensive insurance</strong>.
           </li>
           <li>
-            Neither rule applies if you left the scene, refused a breath test, or committed one
-            of <strong>12 listed violations</strong>. With a serious injury, insurance alone is
-            not enough. <strong>A death is always prosecutable.</strong>
+            For injury cases, fleeing without aid, unlawful test refusal or interference, or
+            causing injury through one of <strong>12 listed violations</strong> can defeat both
+            protections. Insurance alone is insufficient for certain serious injuries. Neither
+            protection bars a charge for a negligent death.
           </li>
           <li>
             <strong>Do not leave.</strong> Stop, help, identify yourself, report. Leaving after
             someone is hurt is a separate offense with far heavier penalties.
           </li>
           <li>
-            Driving <strong>without a valid license or international permit</strong> is one of
-            the 12 — the one foreign drivers most often overlook.
+            Driving without valid authority for your vehicle in Korea is one of the 12 listed
+            violations. Check the document, vehicle class and dates before driving.
           </li>
         </ul>
       </GuideSummary>
@@ -187,8 +188,9 @@ export default function TrafficAccidentsTheCriminalSide() {
           person and abandoned them.
         </li>
         <li>
-          <strong>You refused or obstructed a breath test</strong> after the accident. Asking
-          for or agreeing to a blood test instead is not a refusal.
+          <strong>Unlawful refusal or interference with alcohol testing.</strong> The refusal
+          provision here excludes a driver who requests or consents to a blood test. Deliberately
+          obstructing measurement is a separate ground.
         </li>
         <li>
           <strong>One of the 12 listed violations caused the accident</strong> (items 1–12):
@@ -220,12 +222,11 @@ export default function TrafficAccidentsTheCriminalSide() {
       </p>
       <Callout title="The license item, for foreign drivers">
         <p>
-          Item 7 covers driving without a Korean license <em>or without holding an international
-          driving permit</em>, and treats a suspended license as no license. An international
-          permit or a mutually recognized foreign license is valid for driving in Korea for one
-          year from the date you entered (Road Traffic Act art. 96(1)). Driving on a permit
-          whose validity has run out is punished as unlicensed driving — up to 1 year or
-          ₩3 million (art. 152) — and puts an otherwise ordinary insured accident among the 12.
+          Item 7 concerns driving without valid authorization, including during a suspension. A
+          qualifying international permit or a foreign license recognized under a reciprocal
+          arrangement can authorize driving for up to one year from entry, within the document’s
+          validity and vehicle classes (Road Traffic Act art. 96). A foreign license alone is not
+          universally recognized. Check any separate SOFA rules that apply to you.
         </p>
       </Callout>
       <p className={P}>
@@ -396,9 +397,9 @@ export default function TrafficAccidentsTheCriminalSide() {
           through your command and the legal office, not through a Korean lawyer.
         </li>
         <li>
-          <strong>Your lawyer.</strong> You may choose your own Korean lawyer, and in certain
-          serious or official-duty cases the U.S. Government may pay for one — a decision made
-          case by case by your command&rsquo;s Staff Judge Advocate. Details are in{' '}
+          <strong>Your lawyer.</strong> Ask your installation legal office about eligibility,
+          authorization and counsel selection before assuming that U.S. funds will cover a private
+          retainer. Details are in
           <Link href="/guides/criminal-defense/who-pays-for-a-korean-lawyer-sofa" className={LINK}>
             Who Pays for a Korean Lawyer?
           </Link>

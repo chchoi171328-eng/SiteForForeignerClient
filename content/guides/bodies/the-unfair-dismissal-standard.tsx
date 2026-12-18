@@ -53,9 +53,9 @@ export default function TheUnfairDismissalStandard() {
             ask for <strong>money instead of your job back</strong> (art. 30).
           </li>
           <li>
-            The big exception: workplaces with <strong>fewer than 5 employees</strong> are outside
-            the just-cause rule and the Commission remedy — though 30 days&rsquo; notice pay and
-            severance still apply.
+            The standard unfair dismissal remedy generally requires <strong>five or more regular
+            employees</strong> under the statutory headcount test. Notice pay and severance have
+            separate eligibility rules.
           </li>
         </ul>
       </GuideSummary>
@@ -300,20 +300,23 @@ export default function TheUnfairDismissalStandard() {
         Relations Commission.
       </p>
       <p className={P}>
-        What survives at any size: <strong>30 days&rsquo; notice or notice pay</strong> (art. 26
-        applies regardless of headcount), statutory{' '}
+        At smaller workplaces, check the general <strong>30-day notice or notice pay</strong> rule
+        and its exceptions, including continuous service of less than three months (art. 26).
+        Check eligibility for statutory{' '}
         <Link href="/guides/labor-employment/severance-pay-who-qualifies" className={LINK}>
           severance
         </Link>{' '}
-        after a year, and all unpaid-wage protections. A contract-based civil claim for a
-        termination that breached your written contract can also remain open — a narrower and
-        slower road, worth a professional look rather than an assumption either way.
+        based on length of service and agreed hours. You can still claim unpaid wages. If your
+        employer broke a contractual termination clause, a civil claim may also be available.
       </p>
       <p className={P}>
-        The headcount itself is a common battleground: it is an average of workers ordinarily
-        employed — part-timers included — not whoever happened to be in the room, and payroll
-        records rather than the owner&rsquo;s say-so decide it. If the number hovers near five,
-        do not concede the point without the records.
+        For the ordinary headcount test, add the daily employee counts for the month preceding the
+        dismissal and divide by operating days. For a newer business, use the period since
+        opening. Count part-time employees and exclude workers dispatched to the host under the
+        dispatch statute. Check each operating day too. If fewer than half were below five,
+        coverage can apply even with a lower average. If at least half were below five, a higher
+        average alone is insufficient (Enforcement Decree art. 7-2). Save payroll records and
+        shift rosters.
       </p>
 
       <h2 id="common-mistakes" className={H2}>

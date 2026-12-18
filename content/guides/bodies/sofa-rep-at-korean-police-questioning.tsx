@@ -37,8 +37,8 @@ export default function SofaRepAtKoreanPoliceQuestioning() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            When Korean authorities question someone with SOFA status, a{' '}
-            <strong>U.S. representative</strong> — the &ldquo;SOFA rep&rdquo; — must be present.
+            The USFK regulation requires a <strong>U.S. representative</strong> when Korean
+            authorities question a person covered by SOFA as a suspect or accused.
           </li>
           <li>
             The SOFA rep <strong>represents the command, not you</strong>. The published USFK
@@ -50,8 +50,8 @@ export default function SofaRepAtKoreanPoliceQuestioning() {
             what you cannot read.
           </li>
           <li>
-            The SOFA rep is <strong>not JAG</strong>, and JAG cannot represent you before Korean
-            police or courts either.
+            The SOFA representative and a judge advocate have different duties. For representation
+            in Korean proceedings, arrange qualified Korean counsel.
           </li>
           <li>
             The one person in the room whose job is your defense is the{' '}
@@ -129,7 +129,7 @@ export default function SofaRepAtKoreanPoliceQuestioning() {
         <li>you have the right not to make statements that could incriminate you;</li>
         <li>anything you say or write may be used against you;</li>
         <li>you have the right to legal counsel;</li>
-        <li>a U.S. representative must be present during all questioning;</li>
+        <li>a U.S. representative must be present for the covered suspect interview,</li>
         <li>you have the right to a competent interpreter if you consider one necessary; and</li>
         <li>you should not sign any statement written in a language you cannot understand.</li>
       </ul>
@@ -177,8 +177,8 @@ export default function SofaRepAtKoreanPoliceQuestioning() {
         one of them by role.
       </p>
       <p className={P}>
-        Judge advocates cannot represent you before Korean police, prosecutors, or courts:
-        military attorneys are not licensed to appear there. What the legal office does do is
+        A U.S. military legal appointment alone does not qualify a lawyer to practice before
+        Korean courts. Your installation legal office can
         explain your rights under the SOFA and the U.S.-side process, help you select and retain
         a Korean attorney, and handle any request for U.S.-funded counsel — covered in{' '}
         <Link href="/guides/criminal-defense/who-pays-for-a-korean-lawyer-sofa" className={LINK}>

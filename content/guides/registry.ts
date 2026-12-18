@@ -127,7 +127,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       "Jeonse, Explained — How Korea's Lump-Sum Deposit Lease Works and How to Protect Your Money",
     metaDescription:
-      "What jeonse (전세) is, how Korea's lump-sum deposit lease compares to wolse, and the steps that keep your deposit safe — explained for foreign residents.",
+      'Jeonse and wolse in Korea explained for foreign tenants. Check the property register, address report, fixed date and deposit guarantee before moving in.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/jeonse-hero.jpg',
     related: ['getting-your-housing-deposit-back', 'reading-a-korean-lease-before-signing', 'tenant-stopped-paying-rent-from-abroad'],
@@ -204,7 +204,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Unpaid Wages in Korea — Labor Office Complaint vs. Lawsuit, and How to Actually Get Paid',
     metaDescription:
-      'What to do about unpaid wages in Korea: the 14-day rule, the labor office complaint, the government wage fund (대지급금), free legal aid, and the 3-year deadline.',
+      'Unpaid wages in Korea? Compare a labor office complaint and a lawsuit, check delay interest and identify the deadlines for simplified wage payments.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/unpaid-wages-hero.jpg',
     related: ['severance-pay-who-qualifies', 'the-unfair-dismissal-standard', 'unpaid-wages-after-leaving-korea'],
@@ -242,7 +242,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Served with a Korean Lawsuit — What the Papers Mean, the 30-Day Answer, and What Happens If You Ignore It',
     metaDescription:
-      'Served with Korean court papers? How to tell a complaint from a payment order, the 30-day answer, the 2-week objection windows, and how default judgments happen.',
+      'Received Korean court papers? Identify the document, verify service and check the deadlines for an answer, objection, appeal or late appeal.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/served-hero.jpg',
     related: ['certified-content-mail', 'payment-orders', 'statutes-of-limitations', 'served-with-a-korean-lawsuit-while-abroad'],
@@ -255,7 +255,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       "Certified Content Mail in Korea (내용증명) — What It Does, What It Can't, and How to Write One",
     metaDescription:
-      'What Korean certified content mail (내용증명) actually does: proof of content and date, the 6-month escalation rule, how to write one, and when to skip it.',
+      'How to send certified content mail in Korea, prove delivery and follow up within six months of a timely demand to protect a claim.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/content-mail-hero.jpg',
     related: ['youve-been-served-first-30-days', 'payment-orders', 'statutes-of-limitations'],
@@ -268,7 +268,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Payment Orders in Korea (지급명령) — The Fast Track for Undisputed Money Claims, and Its One Weakness',
     metaDescription:
-      "Korea's payment order (지급명령): a fast, cheap court order for undisputed money claims — how it works, the 2-week objection, and when a lawsuit is better.",
+      'When a Korean payment order is available, how domestic service works and what happens if the debtor objects to all or part of the claim within two weeks.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/payment-order-hero.jpg',
     related: ['youve-been-served-first-30-days', 'statutes-of-limitations', 'what-litigation-costs'],
@@ -281,7 +281,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Statutes of Limitations in Korea — How Long You Have to Claim, and What Stops the Clock',
     metaDescription:
-      'Korean limitation periods: 10 years by default, 5 for commercial claims, 3 for wages, 1 for some debts — when the clock starts, what interrupts it, and what happens after it expires.',
+      'Which limitation period applies to a claim in Korea? Check due dates, exceptions, demands, court filings and the effect of a final judgment.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/limitations-hero.jpg',
     related: ['youve-been-served-first-30-days', 'payment-orders', 'what-litigation-costs'],
@@ -294,7 +294,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'What Litigation Costs in Korea — Filing Fees, Deposits, and What "The Loser Pays" Really Covers',
     metaDescription:
-      'Korean litigation costs explained: the filing-fee formula with worked examples, service deposits, appraisal expenses, the loser-pays rule and its ceiling, and litigation aid.',
+      'Estimate Korean civil court fees using worked examples, electronic filing discounts and appeal rates. Check how much of a legal bill may be recovered.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/litigation-costs-hero.jpg',
     related: ['youve-been-served-first-30-days', 'payment-orders', 'statutes-of-limitations'],
@@ -320,7 +320,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       "Provisional Attachment (가압류) in Korea — Freezing a Debtor's Assets Before the Lawsuit",
     metaDescription:
-      "How a Korean provisional attachment freezes bank accounts and property before judgment — requirements, security deposits, the 2-week execution window, and how to respond if you're frozen.",
+      'How provisional attachment works in Korea, what security the court may require, the two-week execution period and options for the debtor.',
     reviewed: '2026-09',
     thumbnail: '/assets/guides/attachment-hero.jpg',
     related: ['someone-owes-you-money-in-korea', 'enforcing-a-judgment', 'payment-orders'],
@@ -333,7 +333,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Enforcing a Judgment in Korea (강제집행) — Turning a Court Title into Money, Asset by Asset',
     metaDescription:
-      'How compulsory execution works in Korea: the enforceable title, seizing bank accounts and wages, collection vs. assignment orders, real-estate auctions, and debtor protections.',
+      'How to enforce a Korean judgment against accounts, wages or property. Compare collection and assignment orders and check what assets are protected.',
     reviewed: '2026-09',
     thumbnail: '/assets/guides/enforcement-hero.jpg',
     related: ['someone-owes-you-money-in-korea', 'provisional-attachment', 'payment-orders'],
@@ -359,7 +359,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       "Your Tenant in Korea Stopped Paying Rent — and You're Abroad: Termination, Eviction, and Collection Without Flying In",
     metaDescription:
-      "What a landlord abroad can do about a non-paying tenant in Korea: the two-months' rent termination rule, the eviction lawsuit and bailiff, collecting arrears, and what truly needs you there.",
+      'Managing a Korean rental from abroad? Check outstanding rent, termination and renewal rules, proof of notice and court procedures for recovering possession.',
     reviewed: '2026-10',
     thumbnail: '/assets/guides/rent-abroad-hero.jpg',
     related: ['getting-your-housing-deposit-back', 'lease-registration-order', 'left-korea-without-your-deposit'],
@@ -373,7 +373,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'You Left Korea Without Your Deposit — What Survives Your Departure, and How to Collect From Abroad',
     metaDescription:
-      'Left Korea with your housing deposit unpaid? The claim survives for 10 years. What leverage you lost, how a lease registration order still helps, and how to collect from abroad.',
+      'Left Korea without your housing deposit? Check your limitation period, priority after moving out and how to pursue repayment from abroad.',
     reviewed: '2026-10',
     thumbnail: '/assets/guides/deposit-abroad-hero.jpg',
     related: ['getting-your-housing-deposit-back', 'lease-registration-order', 'tenant-stopped-paying-rent-from-abroad'],
@@ -387,7 +387,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'You Left Korea With a Case Still Open — What Happened to the File, and Whether You Can Come Back',
     metaDescription:
-      'Left Korea with a police matter open? The file is suspended, not closed; the limitation clock can stop; the file may carry a warrant or a notice. What the border does, and what to do before you fly.',
+      'Left Korea during a criminal investigation? Check case status, possible suspension, warrants and limitation periods before planning a return.',
     reviewed: '2026-11',
     thumbnail: '/assets/guides/case-open-hero.jpg',
     related: ['exit-bans-during-investigation', 'received-a-police-summons', 'hapui-settlement-in-criminal-cases'],
@@ -401,7 +401,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Served With a Korean Lawsuit While Abroad — Service by Public Notice, the Default Judgment Risk, and the Late Appeal',
     metaDescription:
-      'How a Korean civil case proceeds against a defendant abroad: service through consulates, service by public notice and its 2-week/2-month effect, what the judgment can reach, and the 30-day late appeal.',
+      'Served with a Korean lawsuit abroad? Check service by public notice, the ordinary appeal deadline and when a late appeal may be possible.',
     reviewed: '2026-10',
     thumbnail: '/assets/guides/served-abroad-hero.jpg',
     related: ['youve-been-served-first-30-days', 'payment-orders', 'what-litigation-costs'],
@@ -415,7 +415,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Unpaid Wages After Leaving Korea — The 3-Year Claim, the 1-Year Wage-Fund Clock, and How to Collect From Abroad',
     metaDescription:
-      'Left Korea with wages or severance unpaid? The claim lasts 3 years, but the wage fund needs a complaint within 1 year. Filing through a representative, E-9 departure insurance, and what needs you in Korea.',
+      'How to pursue unpaid Korean wages from abroad. Compare wage claims, labor office and court deadlines, simplified payments and E-9 departure insurance.',
     reviewed: '2026-10',
     thumbnail: '/assets/guides/wages-abroad-hero.jpg',
     related: ['unpaid-wages-labor-office-vs-lawsuit', 'severance-pay-who-qualifies', 'the-unfair-dismissal-standard'],
@@ -429,7 +429,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Paternity and Child Support in Korea When You Live Abroad — Jurisdiction, the DNA Order, and How Support Is Enforced',
     metaDescription:
-      'Living abroad with a child whose Korean father pays nothing? Korean courts have jurisdiction, can declare paternity and order DNA testing, and enforce support through wage deductions and sanctions. What needs a trip.',
+      'How to check Korean jurisdiction for paternity and child support, arrange court-directed DNA testing and pursue a support order while living abroad.',
     reviewed: '2026-10',
     thumbnail: '/assets/guides/paternity-abroad-hero.jpg',
     related: ['child-support-how-amounts-are-set', 'which-countrys-court-international-divorce', 'child-custody-in-international-marriages'],
@@ -443,7 +443,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Consensual Divorce vs. Mediated Divorce in Korea — What Each Settles, and What Only Mediation Enforces',
     metaDescription:
-      'Both routes need agreement. Consensual divorce confirms the divorce after a cooling-off period; mediated divorce records property, support and custody in one enforceable document, with no waiting period.',
+      'Compare consensual and mediated divorce in Korea, including required appearances, cooling-off periods, financial terms and the effect of a court record.',
     reviewed: '2026-11',
     thumbnail: '/assets/guides/mediated-divorce-hero.jpg',
     related: ['divorce-in-korea-consensual-vs-judicial', 'divorcing-a-korean-spouse-from-abroad', 'property-division-basics', 'child-support-how-amounts-are-set'],
@@ -456,7 +456,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Divorcing a Korean Spouse While You Live Abroad — Why Mediation Works From a Distance, and What to Put in the Record',
     metaDescription:
-      'Living abroad with a spouse in Korea? Consensual divorce needs you in court twice. Mediated or judicial divorce runs through counsel, and the mediation record can settle property, support and cross-border visitation in one enforceable document.',
+      'Divorcing a spouse in Korea from abroad? Check attendance, consular procedures, remote participation and how to record property and parenting terms.',
     reviewed: '2026-11',
     thumbnail: '/assets/guides/divorce-abroad-hero.jpg',
     related: ['consensual-vs-mediated-divorce', 'which-countrys-court-international-divorce', 'child-custody-in-international-marriages'],
@@ -470,7 +470,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'Filing a Criminal Complaint in Korea From Abroad — Who Can File, Where It Goes, and What Follows',
     metaDescription:
-      'How to file a Korean criminal complaint from abroad: filing through a representative, the police investigation, the 3-month and 30-day review deadlines, compensation orders, and what needs you in Korea.',
+      'How to file a criminal complaint in Korea from abroad, document the loss, check a police non-referral notice and identify the applicable review deadline.',
     reviewed: '2026-11',
     thumbnail: '/assets/guides/complaint-abroad-hero.jpg',
     related: ['hapui-settlement-in-criminal-cases', 'received-a-police-summons', 'summary-orders-and-formal-trial'],
@@ -523,7 +523,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       "Child Support in Korea — The Court Guidelines Table, Enforcement, and Cross-Border Cases",
     metaDescription:
-      "How Korean child support is set: the court guidelines table, the income-ratio split, changing the amount, and the enforcement ladder from salary deduction to exit bans.",
+      'How Korean courts calculate child support, when an amount can change and which conditions apply to wage deductions and other enforcement measures.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/child-support-hero.jpg',
     related: ['divorce-in-korea-consensual-vs-judicial', 'child-custody-in-international-marriages', 'paternity-and-child-support-from-abroad'],
@@ -562,7 +562,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       "Who Pays for a Korean Lawyer in a SOFA Criminal Case — U.S.-Funded Counsel, Who Qualifies, and What It Doesn't Cover",
     metaDescription:
-      'In a Korean criminal case under SOFA, the U.S. Government may pay for your Korean lawyer. Who may qualify by status, who decides, and what it never covers.',
+      'Who may qualify for U.S. funding of a Korean lawyer in a SOFA criminal case? Check approval, lawyer selection and personal costs before signing.',
     reviewed: '2026-11',
     thumbnail: '/assets/guides/who-pays-hero.jpg',
     related: ['received-a-police-summons', 'hapui-settlement-in-criminal-cases', 'police-interview-rights-and-interpreters'],
@@ -576,7 +576,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       'The SOFA Rep at Korean Police Questioning — Who They Are, What They Do, and Why They Are Not Your Lawyer (or JAG)',
     metaDescription:
-      'When Korean police question someone with SOFA status, a U.S. representative sits in. Who the SOFA rep is, what they do, why you still need a Korean lawyer.',
+      'When is a U.S. representative required at Korean police questioning under SOFA? Compare the roles of the command representative, JAG and Korean counsel.',
     reviewed: '2026-11',
     thumbnail: '/assets/guides/sofa-rep-hero.jpg',
     related: ['police-interview-rights-and-interpreters', 'who-pays-for-a-korean-lawyer-sofa', 'received-a-police-summons'],
@@ -618,7 +618,7 @@ export const GUIDES: Guide[] = [
     metaTitle:
       "Moving Out of a Korean Lease — The Checklist, the Deadlines, and the Money You're Owed",
     metaDescription:
-      'Moving out of a Korean lease: notice deadlines, the deposit-first order of operations, repair-reserve refunds, utility settlement, and the 15-day address rule.',
+      'Moving out of a Korean rental home? Plan notice, deposit repayment, handover and address reporting, including what to do if the deposit is outstanding.',
     reviewed: '2026-08',
     thumbnail: '/assets/guides/move-out-hero.jpg',
     related: ['getting-your-housing-deposit-back', 'lease-registration-order', 'jeonse-explained'],

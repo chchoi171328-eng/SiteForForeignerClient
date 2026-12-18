@@ -47,9 +47,9 @@ export default function DuiInKorea() {
             out.
           </li>
           <li>
-            The criminal case is only half of it: <strong>your license</strong> is suspended from
-            0.03% and revoked from 0.08%, on a separate administrative track with its own short
-            appeal deadlines.
+            A first DUI without aggravating circumstances generally means suspension at 0.03% to
+            below 0.08% and revocation at 0.08% or above. Separate rules apply to injury crashes,
+            prior violations, refusal and interference with testing.
           </li>
           <li>
             An accident with injury moves the case to an aggravated statute with{' '}
@@ -157,15 +157,15 @@ export default function DuiInKorea() {
               <td className={TD}>art. 148-2(3)1</td>
             </tr>
             <tr>
-              <td className={TD}>Refusing the breath test</td>
+              <td className={TD}>Unlawful refusal or interference with testing</td>
               <td className={TD}>1–5 years imprisonment or fine of ₩5,000,000–20,000,000</td>
               <td className={TD}>art. 148-2(2)</td>
             </tr>
             <tr>
-              <td className={TD}>Repeat offense within 10 years of a prior conviction</td>
+              <td className={TD}>Qualifying repeat violation within 10 years after the earlier sentence became final</td>
               <td className={TD}>
-                Aggravated ranges — up to 6 years imprisonment or fines up to ₩30,000,000
-                depending on the level
+                The sentence depends on the new violation. Refusal or test interference can carry
+                one to six years in prison or a fine of ₩5 million to ₩30 million.
               </td>
               <td className={TD}>art. 148-2(1)</td>
             </tr>
@@ -183,11 +183,11 @@ export default function DuiInKorea() {
         3. Your license: the second, faster track
       </h2>
       <p className={P}>
-        Separately from the criminal case, the police commissioner acts against your license (Road
-        Traffic Act art. 93): from 0.03% the license is <strong>suspended</strong>; from 0.08% —
-        or on refusal, or with an accident — it is <strong>revoked</strong>. Revocation carries a
-        waiting period before you can retake the license, commonly a year for a simple first
-        offense and longer with accidents or repeat offenses.
+        For an ordinary first offence involving a car, suspension generally starts at 0.03% and
+        revocation at 0.08%. Causing personal injury, prior alcohol-related violations, refusal or
+        interference with testing can change the result (Road Traffic Act art. 93). The criminal
+        ten-year rule runs from finality of a qualifying sentence of a fine or more. Check licence
+        consequences and the period before reapplying separately.
       </p>
       <p className={P}>
         This administrative track moves faster than the criminal one and has its own remedies: an
@@ -216,10 +216,10 @@ export default function DuiInKorea() {
         right worth knowing, since breath machines have margins and the blood result then governs.
       </p>
       <Callout variant="warning" title="Refusing the test is not a strategy">
-        Refusal is its own crime, punished at the level of a serious DUI (1–5 years or
-        ₩5–20 million), and it usually costs the license too. People refuse imagining they are
-        denying the police evidence; in practice they are converting an uncertain low-tier case
-        into a certain high-tier one.
+        Unlawful refusal and deliberate interference with testing can each be charged. The law
+        covers conduct such as drinking more alcohol after driving to obstruct a test. For a car
+        driver, the ordinary range is one to five years in prison or a ₩5 million to ₩20 million
+        fine (arts. 44 and 148-2).
       </Callout>
       <p className={P}>
         Beyond the test itself, the usual interview rules apply: you can decline to answer

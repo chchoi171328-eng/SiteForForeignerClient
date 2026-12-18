@@ -46,13 +46,12 @@ export default function PaymentOrders() {
             weeks, not months.
           </li>
           <li>
-            Its one weakness: a <strong>2-week objection kills it</strong> — the debtor needs no
-            reason, and the case then converts into an ordinary lawsuit.
+            A timely objection shifts the <strong>contested portion</strong> into litigation. The
+            debtor has two weeks after service to object.
           </li>
           <li>
-            Unobjected, it gains <strong>the force of a final judgment</strong>: enforceable
-            against accounts and property, with a limitation period extended to{' '}
-            <strong>10 years</strong>.
+            A final payment order is enforceable. An already-due claim with a shorter limitation
+            period generally gains a <strong>ten-year period</strong> on finality.
           </li>
           <li>
             It only works where the debtor <strong>can be served in Korea</strong> without
@@ -100,12 +99,9 @@ export default function PaymentOrders() {
       </p>
       <p className={P}>
         That design explains both the speed and the limits. Because no one is heard, the
-        procedure is reserved for claims for <strong>money or other fungible things in a fixed
-        amount</strong> (art. 462) — the kinds of claims where the paper either supports the
-        number or it does not. And because the debtor&rsquo;s only protection is the objection,
-        the order must actually reach them: it is available only where the debtor can be served
-        in Korea by ordinary means, <strong>not by public-notice service</strong>. A debtor with
-        no known address takes this tool off the table.
+        procedure covers a fixed quantity of <strong>money, other fungible items or
+        securities</strong> (art. 462). Service must be possible in Korea by a method other than
+        public notice. Verify the service address before filing.
       </p>
 
       <h2 id="right-tool" className={H2}>
@@ -133,8 +129,8 @@ export default function PaymentOrders() {
             <tr>
               <td className={TD}>The debtor&rsquo;s Korean address is known and serviceable.</td>
               <td className={TD}>
-                The debtor&rsquo;s whereabouts are unknown or they are abroad — a lawsuit can use
-                public-notice service; a payment order cannot.
+                Only foreign service or service by public notice is possible. An ordinary lawsuit
+                allows the court to consider those methods when their conditions are met.
               </td>
             </tr>
             <tr>
@@ -179,7 +175,7 @@ export default function PaymentOrders() {
           },
           {
             title: 'Two weeks decide everything',
-            body: 'No objection within 2 weeks of service: the order becomes final with the force of a judgment (arts. 470, 474). An objection — no reasons required — voids the order and the case proceeds as an ordinary lawsuit (art. 472).',
+            body: 'After valid service, the debtor has two weeks to object. A timely objection removes the effect of the order only to the extent contested. That part proceeds as a lawsuit (arts. 470, 472, 474).',
           },
         ]}
       />
@@ -231,11 +227,10 @@ export default function PaymentOrders() {
       </p>
       <p className={P}>
         Two properties make the finalized order more valuable than people expect. First,{' '}
-        <strong>the clock resets long</strong>: a claim confirmed by a finalized payment order
-        runs on a 10-year limitation period, even if the underlying debt had a short one (Civil
-        Act art. 165) — wages&rsquo; 3 years, for instance, becomes 10 once confirmed. Second,
-        it is <strong>reusable leverage</strong>: a debtor with nothing to seize today may have
-        salary or property within those 10 years, and the title waits.
+        <strong>check the new deadline</strong>. For a claim due when the order becomes final, a
+        shorter limitation period generally becomes ten years (Civil Act art. 165). Amounts
+        falling due later need a separate calculation. Second, keep the order and proof of
+        finality so you can act if the debtor later acquires assets.
       </p>
 
       <h2 id="common-mistakes" className={H2}>
@@ -299,7 +294,7 @@ export default function PaymentOrders() {
           },
           {
             when: '10 years',
-            what: 'The limitation period of a claim confirmed by a finalized payment order (Civil Act art. 165) — the window for enforcement against present and future assets.',
+            what: 'Ordinary limitation period for already-due claims confirmed by a final payment order where the original period was shorter (Civil Act art. 165).',
           },
         ]}
       />

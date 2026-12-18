@@ -36,9 +36,9 @@ export default function LeftKoreaWithoutYourDeposit() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            <strong>The claim survives your departure.</strong> A deposit-return claim is an
-            ordinary money claim with a <strong>10-year</strong> limitation period (Civil Act
-            art. 162); leaving Korea does not forfeit it.
+            <strong>Leaving Korea does not cancel your claim.</strong> An ordinary civil deposit
+            claim generally has a ten-year limitation period. Confirm the start date and whether a
+            shorter rule applies.
           </li>
           <li>
             What you may have lost is <strong>leverage, not the right</strong>: once you moved
@@ -51,9 +51,9 @@ export default function LeftKoreaWithoutYourDeposit() {
             (Housing Lease Protection Act art. 3-3).
           </li>
           <li>
-            Demand letter, payment order, lawsuit, enforcement — <strong>all run from abroad</strong>{' '}
-            under a power of attorney, on Korea&rsquo;s electronic filing system. Statutory
-            interest rises to <strong>12%</strong> once a complaint is served.
+            You can usually instruct a Korean lawyer from abroad. Ask what original documents or
+            personal participation the court may require. Keep proof of handover for any claim for
+            delay interest.
           </li>
           <li>
             For a small deposit, fees can exceed recovery; for a jeonse-scale one, pursuing it is
@@ -101,11 +101,11 @@ export default function LeftKoreaWithoutYourDeposit() {
         1. What survived your departure — and what didn&rsquo;t
       </h2>
       <p className={P}>
-        <strong>The claim itself.</strong> A deposit becomes repayable when the lease ends, and
-        the right to demand it lasts 10 years (Civil Act art. 162). Nothing about leaving Korea,
-        deregistering, or closing your Korean bank account touches that. A lease signed and paid
-        for is evidence; so are the transfer records and the messages in which the landlord
-        acknowledged what is owed.
+        <strong>The claim itself.</strong> The balance is normally due when the lease ends against
+        return of the unit. The ordinary civil period is ten years from when the right can be
+        exercised (Civil Act arts. 162, 166). Commercial claims may have a shorter period. Check
+        your lease, any renewal, the handover date and any acknowledgments of the debt. Keep the
+        transfer records even if you close your Korean account.
       </p>
       <p className={P}>
         <strong>The two protections tied to living there.</strong> A tenant in occupation who
@@ -182,12 +182,11 @@ export default function LeftKoreaWithoutYourDeposit() {
         ]}
       />
       <p className={P}>
-        Two numbers travel with this sequence. Once you have vacated and the landlord is in
-        delay, the deposit carries civil statutory interest of <strong>5% per year</strong>{' '}
-        (Civil Act art. 379), and from the day after a court complaint is served it rises to{' '}
-        <strong>12% per year</strong> (Act on Special Cases Concerning Expedition of Legal
-        Proceedings art. 3). On a deposit of tens of millions of won, a landlord who stalls for a
-        year is paying for the privilege — a point worth putting in the demand letter.
+        Document when you returned or properly offered to return possession. Where the landlord is
+        in default, ordinary civil delay interest generally runs at 5% a year absent a different
+        applicable rate (Civil Act art. 379). A rate of 12% may apply from the day after service
+        of a complaint seeking payment if default has begun. A reasonable dispute can delay that
+        rate for the amount in dispute (Expedition of Legal Proceedings Act art. 3).
       </p>
       <figure className="my-6">
         <Image
@@ -331,8 +330,8 @@ export default function LeftKoreaWithoutYourDeposit() {
       <GuideDeadlines
         items={[
           {
-            when: '10 years',
-            what: 'The limitation period for the deposit-return claim (Civil Act art. 162) — generous, but the evidence ages faster than the right.',
+            when: 'Check immediately',
+            what: 'Calculate the deadline from the date the claim became enforceable. Ten years is the ordinary civil period. Check whether a shorter rule applies.',
           },
           {
             when: 'From the registration date',

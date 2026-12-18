@@ -40,9 +40,9 @@ export default function SeverancePayWhoQualifies() {
             average wages per year of continuous service.
           </li>
           <li>
-            You qualify after <strong>1 year of continuous work at 15+ hours a week</strong> —
-            regardless of company size, your nationality, your visa type, or whether you quit or
-            were let go.
+            For statutory severance, first check employee status, <strong>at least one year of
+            continuous service</strong> and agreed working hours averaging at least 15 a week over
+            four weeks.
           </li>
           <li>
             What controls is <strong>substance, not the label</strong>: &ldquo;freelance&rdquo;
@@ -153,8 +153,8 @@ export default function SeverancePayWhoQualifies() {
             <tr>
               <td className={TD}><strong>15+ hours per week</strong></td>
               <td className={TD}>
-                Averaged over 4 weeks. Below it, the entitlement does not arise — the main reason
-                very-part-time work is excluded.
+                Use the agreed regular working hours averaged over four weeks. If your schedule
+                changed, keep each contract and roster so qualifying periods can be assessed.
               </td>
               <td className={TD}>art. 4</td>
             </tr>
@@ -192,9 +192,10 @@ export default function SeverancePayWhoQualifies() {
       </h2>
       <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-4">
         <li>
-          <strong>Within 14 days of leaving</strong> (art. 9), extendable only by genuine
-          agreement — and unpaid severance for a departed worker accrues 20% annual interest, the
-          same as wages.
+          <strong>Generally within 14 days of retirement</strong> (art. 9). In special
+          circumstances the parties can agree to extend the payment deadline. A separate 20%
+          annual delay rate may apply after the statutory period, subject to exceptions under
+          Labor Standards Act art. 37 and its Enforcement Decree.
         </li>
         <li>
           <strong>Into an IRP account, as a rule.</strong> For most workers under 55, the employer
@@ -204,14 +205,16 @@ export default function SeverancePayWhoQualifies() {
           part of getting paid on time.
         </li>
         <li>
-          <strong>Pension plans change the shape, not the substance.</strong> Employers running
-          DB/DC retirement-pension plans meet the duty through the plan; the value must be at
-          least equivalent to the statutory lump sum.
+          <strong>Check the plan type.</strong> Defined-benefit plans have a statutory benefit
+          floor. In a defined-contribution plan the employer generally contributes at least one
+          twelfth of annual wages. The eventual account value also depends on investment
+          performance.
         </li>
         <li>
-          <strong>Leaving Korea for good</strong> does not forfeit anything — the money is yours,
-          and departure-related withdrawal of the IRP is handled through the financial
-          institution. Sort the account mechanics before you fly, not after.
+          <strong>Leaving Korea.</strong> A foreign worker who worked under a qualifying
+          employment status and has since retired and left Korea may be exempt from the IRP
+          transfer requirement (Enforcement Decree art. 3-2). Confirm eligibility, proof of
+          departure and bank details with the payer.
         </li>
       </ul>
 
@@ -288,7 +291,7 @@ export default function SeverancePayWhoQualifies() {
         items={[
           {
             when: '14 days after leaving',
-            what: 'The employer’s deadline to pay severance (art. 9); 20% annual interest accrues after it.',
+            what: 'Ordinary deadline for statutory severance (art. 9). Check any agreed extension and the separate rules for delay interest.',
           },
           {
             when: '14 days after departure',

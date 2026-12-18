@@ -48,13 +48,12 @@ export default function MoveOutChecklistAndDeadlines() {
             the owner&rsquo;s bill, and it is refundable at move-out.
           </li>
           <li>
-            On the day: <strong>deposit in your account before keys out of your hand</strong>,
-            with photos, meter readings, and nothing broad signed in a hurry.
+            At handover, <strong>exchange the keys for the deposit balance</strong>. Record meter
+            readings, take photos and check the settlement before signing.
           </li>
           <li>
-            After the move, foreign residents report the new address{' '}
-            <strong>within 15 days</strong> — and if the deposit is unpaid, the registration
-            order comes <em>before</em> any address change.
+            Registered foreign residents generally have <strong>15 days after moving in</strong>
+            to report their new address. Arrange protection for an unpaid deposit before the move.
           </li>
         </ul>
       </GuideSummary>
@@ -123,12 +122,12 @@ export default function MoveOutChecklistAndDeadlines() {
         2. Two months out: end the lease properly
       </h2>
       <p className={P}>
-        The lease only owes you the deposit when it actually ends — and Korean leases renew
-        silently. Your non-renewal notice must reach the landlord{' '}
-        <strong>no later than 2 months before expiry</strong>; on a lease that already renewed
-        implicitly, your termination takes effect <strong>3 months after notice arrives</strong>
-        (Housing Lease Protection Act arts. 6, 6-2). Send it provably — certified mail, or a
-        message thread with the landlord&rsquo;s reply — and calendar the date it was received.
+        For an ordinary fixed-term residential lease, have your notice of non-renewal reach the
+        landlord <strong>at least two months before expiry</strong>. If the lease has already
+        renewed by silence, the tenant can terminate it with effect <strong>three months after the
+        landlord receives notice</strong>. Arrears of two rental periods or another serious breach
+        can prevent tacit renewal (Housing Lease Protection Act arts. 6, 6-2). Save proof of
+        receipt.
       </p>
       <p className={P}>
         This is also the moment to read the landlord&rsquo;s financial weather. Slow replies,
@@ -241,17 +240,15 @@ export default function MoveOutChecklistAndDeadlines() {
         With the deposit safely returned, move your address promptly — the protections you no
         longer need at the old unit are the ones you now want at the new one. For foreign
         residents that means the <Term ko="체류지 변경신고">sojourn-address change report</Term>:
-        registered foreigners must report a change of residence{' '}
-        <strong>within 15 days of moving in</strong>, at the local district office or immigration
-        office (Immigration Act art. 36). It doubles as the move-in report that starts your new
-        lease&rsquo;s opposing power, and missing it risks fines and needless visa friction.
+        registered foreign residents must generally report <strong>within 15 days of moving
+        in</strong> (Immigration Act art. 36). At the new home, protection against later buyers
+        generally begins the day after both delivery and address registration. Report promptly.
       </p>
       <p className={P}>
-        If the deposit was <em>not</em> fully returned, the order flips — registration order
-        first, address move second — and if you are leaving Korea entirely, the checklist gains
-        one more line: get the claim secured and a Korean attorney authorized{' '}
-        <em>before</em> the flight, while documents and signatures are easy. Deposit-guarantee
-        policyholders should also notify their insurer on the timeline the policy sets (see{' '}
+        If any deposit is still outstanding, plan for registration of the old lease before giving
+        up possession or changing address. If you have already moved, meet the reporting deadline
+        and check your remaining rights promptly. Before going overseas, gather signed documents
+        for any representative. Notify your guarantor within the policy deadlines (see{' '}
         <Link href="/guides/real-estate-lease-disputes/jeonse-explained" className={LINK}>
           Jeonse, Explained
         </Link>
