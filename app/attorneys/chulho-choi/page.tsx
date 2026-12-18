@@ -221,7 +221,10 @@ export default function AttorneyProfilePage() {
           <h2 id="other-service-heading" className="mb-4 text-lg font-semibold text-navy-900">Other public and professional service</h2>
           <ul className="space-y-2 text-sm leading-relaxed text-gray-700">
             <li>Appointed to the faculty disciplinary committee at the University of Suwon in 2022.</li>
-            <li>Served on the Gyeonggi steering committee for regional lawyers at the consumer advocacy group 소비자와함께 (December 2017 to December 2019).</li>
+            <li>
+              Served on the Gyeonggi steering committee for regional lawyers at{' '}
+              <span lang="ko" className="whitespace-nowrap">소비자와함께</span>, a consumer advocacy group (December 2017 to December 2019).
+            </li>
             <li>Assigned to Siheung 3-dong, Geumcheon-gu, as a neighborhood lawyer in Seoul’s public interest law program in 2016.</li>
             <li>Served on the International Committee of the Korean Intellectual Property Lawyers Association (KIPLA) in 2015 and 2016.</li>
           </ul>
