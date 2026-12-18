@@ -21,6 +21,12 @@
     scroll-behavior: smooth;
   }
 
+  @media (width < 64rem) {
+    html:has(.guide-body) {
+      scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom));
+    }
+  }
+
   html:has(dialog.fee-dialog[open], dialog.credential-dialog[open]) {
     overflow: hidden;
     scrollbar-gutter: stable;
