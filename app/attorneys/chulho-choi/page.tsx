@@ -186,7 +186,7 @@ export default function AttorneyProfilePage() {
           </section>
 
           <section>
-            <h2 className="text-2xl font-serif font-bold text-navy-900 mb-4">Experience</h2>
+            <h2 id="experience" className="scroll-mt-28 text-2xl font-serif font-bold text-navy-900 mb-4">Experience</h2>
             <ul className="space-y-3">
               {ATTORNEY.career.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-gray-700">
@@ -215,19 +215,6 @@ export default function AttorneyProfilePage() {
             ))}
           </dl>
           <CredentialGallery />
-        </section>
-
-        <section className="mb-12" aria-labelledby="other-service-heading">
-          <h2 id="other-service-heading" className="mb-4 text-lg font-semibold text-navy-900">Other public and professional service</h2>
-          <ul className="space-y-2 text-sm leading-relaxed text-gray-700">
-            <li>Appointed to the faculty disciplinary committee at the University of Suwon in 2022.</li>
-            <li>
-              Served on the Gyeonggi steering committee for regional lawyers at{' '}
-              <span lang="ko" className="whitespace-nowrap">소비자와함께</span>, a consumer advocacy group (December 2017 to December 2019).
-            </li>
-            <li>Assigned to Siheung 3-dong, Geumcheon-gu, as a neighborhood lawyer in Seoul’s public interest law program in 2016.</li>
-            <li>Served on the International Committee of the Korean Intellectual Property Lawyers Association (KIPLA) in 2015 and 2016.</li>
-          </ul>
         </section>
 
         {/* Background note (factual, from firm profile) */}

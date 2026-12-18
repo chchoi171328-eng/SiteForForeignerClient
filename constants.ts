@@ -57,6 +57,8 @@ export const ATTORNEY = {
     "Attorney, Law Firm Suho (former)",
     "In-house Counsel, GS Engineering & Construction (former)",
     "In-house Counsel, Lotte Engineering & Construction (former)",
+    "Member, Faculty Disciplinary Committee, University of Suwon (appointed in 2022)",
+    "Member, International Committee, Korean Intellectual Property Lawyers Association (KIPLA), 2015 and 2016",
     "Judicial Trainee, Seoul High Court",
     "Judicial Trainee, Seoul Northern District Court",
     "KATUSA, 102nd MI Battalion, 2nd Infantry Division, U.S. Army (Camp Essayons, Uijeongbu) · 2001–2003"
