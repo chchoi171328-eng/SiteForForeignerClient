@@ -124,11 +124,20 @@ export default async function GuidePage({
             {CONSULTATION.SHORT_DURATION_MIN} minutes. The same fee in Korean or English, conducted
             by the attorney who would handle your case.
           </p>
-          <nav aria-label="Consultation information" className="mt-4 flex flex-wrap gap-x-5 border-t border-white/20 pt-2 text-sm underline underline-offset-4">
-            <Link className="py-2" href="/blog/how-to-prepare-for-a-legal-consultation">What to prepare</Link>
-            <Link className="py-2" href="/fees">Consultation and legal fees</Link>
-            <Link className="py-2" href="/attorneys/chulho-choi">Meet Attorney Chulho Choi</Link>
-          </nav>
+          <div className="mt-4 border-t border-white/20 pt-2 text-sm">
+            <details>
+              <summary className="cursor-pointer py-2 font-medium">What to prepare</summary>
+              <p className="pb-3 leading-relaxed text-gray-300">
+                Write down key dates and questions. If you have any notices, contracts or messages
+                related to your case, keep them handy for the consultation. You can request an
+                appointment before you have all the documents.
+              </p>
+            </details>
+            <nav aria-label="Consultation information" className="flex flex-wrap gap-x-5 underline underline-offset-4">
+              <Link className="py-2" href="/fees">Consultation and legal fees</Link>
+              <Link className="py-2" href="/attorneys/chulho-choi">Meet Attorney Chulho Choi</Link>
+            </nav>
+          </div>
           <div className="mt-6 hidden gap-4 lg:flex">
             <Link
               href="/contact"
