@@ -7,6 +7,7 @@
 
 export type RetainerRange = {
   area: string
+  href?: string
   range: string
   dependsOn: string
 }
@@ -14,11 +15,13 @@ export type RetainerRange = {
 export const RETAINER_RANGES: RetainerRange[] = [
   {
     area: 'Criminal defense',
+    href: '/practice-areas/criminal-defense',
     range: '₩4–12 million',
     dependsOn: 'stage of the case and factual complexity',
   },
   {
     area: 'Divorce & family',
+    href: '/practice-areas/divorce-family-law',
     range: '₩4–7 million',
     dependsOn: 'property division and custody issues',
   },
@@ -29,11 +32,13 @@ export const RETAINER_RANGES: RetainerRange[] = [
   },
   {
     area: 'Real estate & leases',
+    href: '/practice-areas/real-estate-lease-disputes',
     range: 'From ₩3 million',
     dependsOn: 'type of dispute and the amount in issue',
   },
   {
     area: 'Labor & employment',
+    href: '/practice-areas/labor-employment',
     range: 'From ₩3 million',
     dependsOn: 'the route chosen and the complexity of the dispute',
   },

@@ -36,9 +36,8 @@ export default function DuiInKorea() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            Korea&rsquo;s DUI threshold is <strong>0.03% blood alcohol</strong> — well below the
-            0.08% many English-speaking countries use. A single drink can put a smaller person
-            over.
+            Korea&rsquo;s DUI threshold is <strong>0.03% blood alcohol</strong>. After a stop,
+            note the time of the stop and each test. Keep any test results you received.
           </li>
           <li>
             Penalties scale with the level: from a fine at the bottom tier to{' '}
@@ -56,18 +55,16 @@ export default function DuiInKorea() {
             <strong>far heavier ranges</strong> — and makes settlement with the victim central.
           </li>
           <li>
-            Korea&rsquo;s <strong>designated-driver services (대리운전)</strong> are cheap and
-            everywhere. Against a 0.03% limit, they are the only sensible plan.
+            Keep all police and license notices and note the dates you received them.
           </li>
         </ul>
       </GuideSummary>
 
       <p className={P}>
-        DUI in Korea catches foreign residents off guard for one simple reason: the number is
-        lower than the one they grew up with. If your mental benchmark is 0.08% — the limit in
-        most U.S. states and the U.K. — Korea&rsquo;s 0.03% means roughly a third of that, a level
-        one glass can reach. People who would never describe themselves as drunk drivers get
-        arrested at Korean checkpoints believing they were fine.
+        What did you receive after the stop? If the notice mentions suspension or revocation,
+        start with <a href="#license" className={LINK}>your driving license</a>. If the police
+        have asked you to come in, see <a href="#the-process" className={LINK}>what happens in
+        the criminal case</a>. If you have both notices, check the dates on each.
       </p>
       <p className={P}>
         The governing statute is the <strong>Road Traffic Act</strong>{' '}

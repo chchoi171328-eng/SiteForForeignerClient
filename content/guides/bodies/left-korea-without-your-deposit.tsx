@@ -41,6 +41,11 @@ export default function LeftKoreaWithoutYourDeposit() {
             shorter rule applies.
           </li>
           <li>
+            You can usually <a href="#from-abroad" className={LINK}>instruct a Korean lawyer from
+            abroad</a>. Ask which original documents you may need and whether the court may
+            require you to attend in person. Keep proof of handover for any claim for delay interest.
+          </li>
+          <li>
             What you may have lost is <strong>leverage, not the right</strong>: once you moved
             out and deregistered, the priority that attached to your occupancy ended — unless a
             lease registration order was completed first.
@@ -51,11 +56,6 @@ export default function LeftKoreaWithoutYourDeposit() {
             (Housing Lease Protection Act art. 3-3).
           </li>
           <li>
-            You can usually instruct a Korean lawyer from abroad. Ask what original documents or
-            personal participation the court may require. Keep proof of handover for any claim for
-            delay interest.
-          </li>
-          <li>
             For a small deposit, fees can exceed recovery; for a jeonse-scale one, pursuing it is
             usually rational. The amount, the landlord&rsquo;s assets, and the property register
             decide which you are in.
@@ -64,26 +64,22 @@ export default function LeftKoreaWithoutYourDeposit() {
       </GuideSummary>
 
       <p className={P}>
-        The move happened on a deadline — a posting ended, a contract finished, a flight was
-        booked — and the landlord said the deposit would follow &ldquo;once the next tenant
-        comes in.&rdquo; Now you are in another country, the next tenant has apparently never
-        come, and the messages have thinned out. The question underneath is simple: is money you
-        left behind in Korea money you have lost?
+        If you are abroad, gather copies of your signed lease, deposit transfer receipt and
+        messages confirming the handover. Note the dates you returned the keys, changed your
+        registered address and left Korea. List any partial refunds and the balance still unpaid.
       </p>
       <p className={P}>
-        No. The deposit <Term ko="보증금">(bojeunggeum)</Term> is a debt the landlord owes you
+        The deposit <Term ko="보증금">(bojeunggeum)</Term> is a debt the landlord owes you
         under the lease and the Housing Lease Protection Act{' '}
-        <span lang="ko">(주택임대차보호법)</span>, and a debt does not evaporate because the
-        creditor changed address. What changed when you left is the <em>strength of your
-        position</em>, and the honest work of this guide is to show exactly what weakened, what
-        can be rebuilt, and what it costs to collect from a distance.
+        <span lang="ko">(주택임대차보호법)</span>. Moving abroad can affect your position.
+        Before committing to legal fees, compare the unpaid balance with the likely{' '}
+        <a href="#worth-it" className={LINK}>cost of recovery</a>.
       </p>
       <p className={P}>
-        If you are still in Korea with the keys in your hand, stop here and read{' '}
+        If you still have the keys and are planning to leave Korea, start with{' '}
         <Link href="/guides/real-estate-lease-disputes/getting-your-housing-deposit-back" className={LINK}>
           Getting Your Housing Deposit Back
-        </Link>{' '}
-        instead — the order of moves there is what this guide is written for people who missed.
+        </Link>.
       </p>
 
       <GuideToc

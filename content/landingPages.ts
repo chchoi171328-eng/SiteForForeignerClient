@@ -42,6 +42,8 @@ export type LandingPage = {
   hookNote?: { text: string; linkText: string; href: string }
   /** Render the "What's your situation?" component before the CTA (brief §C). */
   showSituationNav?: boolean
+  /** Link directly to police interview help and the DUI guide in the situation list. */
+  directPoliceLinks?: boolean
   /**
    * Nationwide-finish brief §2-4: render the SituationNav right after the
    * section at this index instead of at the bottom (requires showSituationNav).
@@ -59,6 +61,7 @@ export type LandingPage = {
 export const LANDING_PAGES: LandingPage[] = [
   {
     slug: 'english-speaking-lawyer-pyeongtaek',
+    directPoliceLinks: true,
     centralQuestion: 'Is there a lawyer in Pyeongtaek I can consult with in English?',
     title: 'English-Speaking Lawyer in Pyeongtaek',
     showSituationNav: true,
@@ -102,6 +105,7 @@ export const LANDING_PAGES: LandingPage[] = [
   },
   {
     slug: 'camp-humphreys-legal-help',
+    directPoliceLinks: true,
     centralQuestion:
       'I live near Camp Humphreys and have a legal problem in Korea — what should I do?',
     title: 'Legal Help Near Camp Humphreys',

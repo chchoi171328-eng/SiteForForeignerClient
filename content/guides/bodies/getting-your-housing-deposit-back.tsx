@@ -36,10 +36,18 @@ export default function GettingYourHousingDepositBack() {
       <GuideSummary>
         <ul className="list-disc pl-5">
           <li>
-            <strong>Plan the handover before you return the keys.</strong> Arrange to exchange
+            <strong>Still have the keys?</strong> <a href="#before-the-keys" className={LINK}>Plan
+            the handover</a> before returning them. Arrange to exchange
             possession for the balance of the deposit. If the lease has ended and you must leave
             unpaid, check that your lease has actually been entered on the property register
             first.
+          </li>
+          <li>
+            <strong>Already moved out?</strong> Keep proof of when you returned the keys.
+            If you have left Korea, see{' '}
+            <Link href="/guides/real-estate-lease-disputes/left-korea-without-your-deposit" className={LINK}>
+              how to pursue an unpaid deposit from abroad
+            </Link>.
           </li>
           <li>
             Your deposit becomes due when the lease <strong>ends properly</strong> — and under
@@ -58,7 +66,7 @@ export default function GettingYourHousingDepositBack() {
             before vacating — it preserves your rights after you leave.
           </li>
           <li>
-            Keep proof of your written demand. If the landlord still owes you money, compare a
+            Keep proof of your written demand. If the landlord still owes you money, compare a{' '}
             <strong>payment order and a lawsuit</strong>. The date you hand back the unit can
             affect your interest claim.
           </li>
@@ -71,12 +79,9 @@ export default function GettingYourHousingDepositBack() {
       </GuideSummary>
 
       <p className={P}>
-        You handed over a large deposit when you signed your lease — often tens of millions of won —
-        and now the lease is ending and the landlord has gone quiet, or says the money will come
-        &ldquo;when the next tenant moves in.&rdquo; Getting your housing deposit back in Korea is
-        one of the most common legal problems foreign residents face. The law is firmly on the
-        tenant&rsquo;s side — but every tool it gives you after move-out runs through court, which
-        is why the order in which you act, and the size of the deposit, decide how this goes.
+        Put the key dates in order, from the notice ending the lease to the handover and any
+        change of registered address. Keep messages from the landlord with your lease and
+        payment records. Check <a href="#what-to-prepare" className={LINK}>what else to gather</a>.
       </p>
       <p className={P}>
         The key statute is the <strong>Housing Lease Protection Act</strong>{' '}

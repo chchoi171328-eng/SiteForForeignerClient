@@ -170,8 +170,21 @@ export default async function PracticeAreaDetailPage({
         {/* 1. Overview */}
         {area.overview && area.overview.length > 0 && (
           <section className="mb-10">
-            {area.overview.map((p) => (
-              <p key={p} className="text-lg text-gray-700 leading-relaxed mb-4">{p}</p>
+            {area.overview.map((p, index, paragraphs) => (
+              <p key={p} className="text-lg text-gray-700 leading-relaxed mb-4">
+                {p}
+                {index === paragraphs.length - 1 && area.overviewLink && (
+                  <>
+                    {' '}
+                    <Link
+                      href={area.overviewLink.href}
+                      className="text-navy-900 underline decoration-gold-400 underline-offset-2 hover:text-gold-600"
+                    >
+                      {area.overviewLink.label}
+                    </Link>.
+                  </>
+                )}
+              </p>
             ))}
           </section>
         )}

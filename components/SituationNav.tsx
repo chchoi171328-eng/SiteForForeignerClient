@@ -10,7 +10,7 @@ import { trackEvent } from '../lib/gtag';
  *
  * Sixteen sentence rows grouped under non-clickable signpost headers, always
  * fully expanded (no accordion), each row an individual link to its practice
- * area, plus a visually separated catch-all box linking to /contact. Mirrors
+ * area or guide, plus a visually separated catch-all box linking to /contact. Mirrors
  * the equivalent component on the firm's Korean-site home.
  */
 
@@ -21,6 +21,7 @@ type SituationRow = {
   href: string
   /** Small practice-area label shown desktop-only on the row's right. */
   field: string
+  direct?: { href: string; field: string }
 }
 
 type SituationGroup = {
@@ -34,6 +35,7 @@ const GROUPS: SituationGroup[] = [
     rows: [
       {
         id: 'criminal-summons',
+        direct: { href: '/practice-areas/korean-police-investigation', field: 'Police Investigation' },
         sentence: "The police have contacted me, or I've received a summons.",
         href: '/practice-areas/criminal-defense',
         field: 'Criminal Defense',
@@ -53,6 +55,7 @@ const GROUPS: SituationGroup[] = [
       },
       {
         id: 'criminal-dui',
+        direct: { href: '/guides/criminal-defense/dui-in-korea', field: 'DUI Guide' },
         sentence: 'I was stopped for drunk driving.',
         href: '/practice-areas/criminal-defense',
         field: 'Criminal Defense',
@@ -159,7 +162,7 @@ const GROUPS: SituationGroup[] = [
   },
 ]
 
-const SituationNav: React.FC = () => {
+const SituationNav: React.FC<{ directPoliceLinks?: boolean }> = ({ directPoliceLinks }) => {
   return (
     <div id="situations" className="scroll-mt-24">
       <h2 className="text-2xl md:text-3xl font-serif font-bold text-navy-900 mb-3">
@@ -180,14 +183,14 @@ const SituationNav: React.FC = () => {
             {group.rows.map((row) => (
               <li key={row.id}>
                 <Link
-                  href={row.href}
+                  href={directPoliceLinks && row.direct ? row.direct.href : row.href}
                   onClick={() => trackEvent('situation_click')}
                   className="group flex items-center justify-between gap-4 min-h-[44px] py-3 px-1 hover:bg-slate-50 transition-colors"
                 >
                   <span className="text-gray-800 leading-snug">&ldquo;{row.sentence}&rdquo;</span>
                   <span className="flex items-center gap-3 shrink-0">
                     <span className="hidden md:inline text-xs text-gray-400 group-hover:text-gold-600 transition-colors whitespace-nowrap">
-                      {row.field}
+                      {directPoliceLinks && row.direct ? row.direct.field : row.field}
                     </span>
                     <Icons.ArrowRight
                       className="w-4 h-4 text-gold-500 group-hover:translate-x-1 transition-transform"

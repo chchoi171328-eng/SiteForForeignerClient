@@ -40,7 +40,7 @@ const jsonLd = {
 
 function FeeTable({ title, rows, children }: {
   title: string
-  rows: { area: string; range: string }[]
+  rows: { area: string; range: string; href?: string }[]
   children?: React.ReactNode
 }) {
   return (
@@ -53,7 +53,13 @@ function FeeTable({ title, rows, children }: {
         <tbody>
           {rows.map(row => (
             <tr key={row.area} className="h-[42px] border-b border-slate-200 md:h-11">
-              <th scope="row" className="py-2 font-normal">{row.area}</th>
+              <th scope="row" className="py-2 font-normal">
+                {row.href ? (
+                  <Link href={row.href} className="underline decoration-slate-400 underline-offset-4 hover:decoration-navy-900">
+                    {row.area}
+                  </Link>
+                ) : row.area}
+              </th>
               <td className="py-2 pl-2 text-right font-bold whitespace-nowrap">{row.range}</td>
             </tr>
           ))}

@@ -38,9 +38,10 @@ export default function ReceivedAPoliceSummons() {
             investigation — it is not an arrest, and it is not a verdict on anything.
           </li>
           <li>
-            Before you go, find out two things: whether you are being asked in as a{' '}
-            <strong>suspect or as a witness</strong>, and what offense is being investigated. You
-            are entitled to ask.
+            Save the message or note the caller&rsquo;s name, station and phone number.
+            You can ask whether you are a{' '}
+            <a href="#your-status" className={LINK}>suspect or a witness</a> and what offense
+            is being investigated.
           </li>
           <li>
             Contact the investigator promptly if you cannot attend. Ask for a new date and confirm
@@ -59,12 +60,9 @@ export default function ReceivedAPoliceSummons() {
       </GuideSummary>
 
       <p className={P}>
-        A phone call from an investigator, a text message, or a letter with a police logo — a
-        police summons in Korea usually arrives as an{' '}
-        <Term ko="출석요구">attendance request</Term>, and for a foreigner it lands with extra
-        weight: an unfamiliar system, a language you may not read well, and no sense of how serious
-        it is. The honest answer is that it is serious enough to prepare for, and routine enough
-        not to panic over.
+        A Korean police <Term ko="출석요구">attendance request</Term> can come by phone, text
+        or letter. If you need an interpreter, ask the investigator how to arrange one for the
+        interview. Confirm the date, time and location before you go.
       </p>
       <p className={P}>
         The summons means an investigation exists and the police want your statement. Under the
@@ -73,9 +71,11 @@ export default function ReceivedAPoliceSummons() {
         (art. 221). Which of those you are changes everything about how to prepare.
       </p>
       <p className={P}>
-        What matters is what you do between now and the interview. This guide walks through that
-        window in order: what the summons is, what to find out, what your rights are in the room,
-        and what happens after.
+        Already have a date? Go to the <a href="#how-to-prepare" className={LINK}>interview
+        preparation checklist</a>. You can also{' '}
+        <Link href="/practice-areas/korean-police-investigation" className={LINK}>
+          discuss the summons in English
+        </Link> and ask whether an attorney can attend with you.
       </p>
 
       <GuideToc

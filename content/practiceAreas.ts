@@ -52,6 +52,7 @@ export type PracticeArea = {
   // --- Detail page sections. Optional; hidden when empty. ---
   /** 1 — Empathetic intro paragraphs. */
   overview?: string[]
+  overviewLink?: { href: string; label: string }
   /** 2 — "Is this you?" checklist. */
   commonSituations?: string[]
   /** 3 — Procedure timeline. */
@@ -107,13 +108,17 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     cardDescription:
       'Defense representation for foreign residents in Korean criminal cases and police investigations.',
     metaDescription:
-      'Criminal defense for foreign residents in Korea — police investigations, assault, DUI, fraud. How the case stages work, what you can do at each, and what it costs. English consultations in Pyeongtaek.',
+      'Follow a Korean criminal case from police questioning to trial. See what to prepare, how defense fees vary by stage and what to bring to an English consultation in Pyeongtaek.',
     showOnHome: true,
     overview: [
-      'When a Korean police station contacts you, two questions usually arrive before any others. What does this mean for my status here — and will I actually understand what is happening to me?',
-      'Those are the right questions. The honest answer is that for the same charge, the range of possible outcomes is wide. What narrows it is where your case is right now, and what you do at that stage.',
-      'Below is how a Korean criminal case moves, stage by stage, and what can still be done at each one. Find where you are first.',
+      'Where is your case now? Check who sent the latest notice and what date it gives. A request from the police, a notice from a prosecutor and a court summons each call for different preparation.',
+      'Bring the notice and a short timeline to an English consultation at our Pyeongtaek office. A Korean attorney can walk you through the next step, what representation would cover at this stage and how that affects the fee.',
+      'Use the timeline below to find your stage. For an upcoming interview, see our guidance on',
     ],
+    overviewLink: {
+      href: '/practice-areas/korean-police-investigation',
+      label: 'preparing for a Korean police interview',
+    },
     commonSituations: [
       'You received a call or a written summons asking you to attend a police station',
       'You are facing questioning over drunk driving or refusing a breath test',
@@ -302,13 +307,17 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     icon: 'Building',
     cardDescription: 'Assistance with housing leases, deposit recovery, and real estate disputes in Korea.',
     metaDescription:
-      'Real estate and lease disputes for foreigners in Korea — jeonse and wolse deposit recovery, tenant protections, and the deadlines that matter. English consultations in Pyeongtaek.',
+      'English consultations in Pyeongtaek for tenants and landlords. See which dates and records matter in a lease dispute over an unpaid jeonse or wolse deposit.',
     showOnHome: true,
     overview: [
-      'Korean housing runs on deposits. You may have handed over a sum that dwarfs the rent, on the understanding that you get it back at the end — and now the end has come and it has not come back.',
-      'For a foreign tenant this is doubly uncomfortable. The protections that exist here are real, but they attach to steps you may not know you were supposed to take, and some of them stop protecting you the moment you move out and change your registered address.',
-      'The same is true from the other side. Landlords who need a property back cannot simply take it back. Whichever side you are on, the sequence matters more than the argument.',
+      'Still waiting for your housing deposit? Tell us whether you still have the keys, have moved out or have already left Korea. The dates you move out and change your registered address can affect your protections.',
+      'If you are a landlord, note when rent payments stopped or when you asked for the property back. Keep the notices you sent and any replies from the tenant.',
+      'For an English consultation in Pyeongtaek, bring the signed lease, payment records and messages about the handover. We can review the dates with you, discuss your options and explain the likely costs.',
     ],
+    overviewLink: {
+      href: '/guides/real-estate-lease-disputes/getting-your-housing-deposit-back',
+      label: 'Getting your housing deposit back in Korea',
+    },
     commonSituations: [
       'Your lease has ended and your deposit has not been returned',
       'You need to move out but the deposit is still unpaid',
@@ -671,16 +680,22 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     cardDescription:
       'Support for foreign residents summoned or questioned by Korean police.',
     metaDescription:
-      'Help for foreigners facing a Korean police investigation — what a summons means and how an attorney can assist. English consultations in Pyeongtaek.',
+      'Asked to attend a Korean police interview? Prepare for questioning in English with a Pyeongtaek attorney and ask about availability and fees for attending with you.',
     showOnHome: false,
     overview: [
-      'Being contacted or summoned by the Korean police is alarming, particularly when you are unsure of your rights or what the process involves.',
-      'We help foreign residents understand what a police investigation means for them and represent them during questioning where appropriate.',
+      'If the Korean police have asked you to come in, you can speak directly with an attorney in English at our Pyeongtaek office before the interview. Have the message or summons ready, along with the station name and proposed interview date.',
+      'We can review the request with you and help you prepare for questioning. If you want an attorney to attend with you, ask us to confirm availability, what the representation would cover and the cost of attendance.',
     ],
+    overviewLink: { href: '/fees', label: 'See consultation fees' },
     commonSituations: [
-      'You received a police summons',
-      'You have been asked to attend questioning',
-      'You are named as a suspect or a witness',
+      'The investigator has suggested a date and you need help preparing for the interview',
+      'You are unsure whether the police want to speak to you as a suspect or a witness',
+      'You need an interpreter or want an attorney to attend questioning with you',
+    ],
+    attorneyAssistance: [
+      'What the request tells us about your role and what you still need to ask the investigator.',
+      'Which messages and records are relevant, and how to organise the events in order.',
+      'How to ask the station about interpretation and whether we can attend on the proposed date.',
     ],
   },
 ]

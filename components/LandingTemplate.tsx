@@ -149,7 +149,7 @@ export default function LandingTemplate({ page }: { page: LandingPage }) {
           {/* Mid-page SituationNav slot (nationwide-finish brief §2-4) */}
           {page.showSituationNav && page.situationNavAfterIndex === i && (
             <section className="mb-12">
-              <SituationNav />
+              <SituationNav directPoliceLinks={page.directPoliceLinks} />
             </section>
           )}
           </React.Fragment>
@@ -181,7 +181,7 @@ export default function LandingTemplate({ page }: { page: LandingPage }) {
             the page pins it after a specific section via situationNavAfterIndex. */}
         {page.showSituationNav && page.situationNavAfterIndex === undefined && (
           <section className="mb-12">
-            <SituationNav />
+            <SituationNav directPoliceLinks={page.directPoliceLinks} />
           </section>
         )}
 
