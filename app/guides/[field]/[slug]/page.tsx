@@ -112,20 +112,24 @@ export default async function GuidePage({
           {['received-a-police-summons', 'police-interview-rights-and-interpreters'].includes(guide.slug) && (
             <Link href="/practice-areas/korean-police-investigation">Help with police questioning</Link>
           )}
-          <Link href="/fees">Consultation and legal fees</Link>
         </nav>
 
         {/* Consultation CTA */}
         <section className="mt-12 bg-navy-900 text-white p-8 rounded-xl">
           <h2 className="text-xl font-serif font-bold mb-3">Talk it through with the attorney</h2>
-          <p className="text-gray-300 lg:mb-6 leading-relaxed">
+          <p className="text-gray-300 leading-relaxed">
             A {CONSULTATION.DURATION_MIN}-minute consultation is {CONSULTATION.FEE_KRW_LABEL}{' '}
             ({CONSULTATION.FEE_USD_APPROX_LABEL}), VAT included —{' '}
             {CONSULTATION.SHORT_FEE_KRW_LABEL} if it ends within{' '}
             {CONSULTATION.SHORT_DURATION_MIN} minutes. The same fee in Korean or English, conducted
             by the attorney who would handle your case.
           </p>
-          <div className="hidden gap-4 lg:flex">
+          <nav aria-label="Consultation information" className="mt-4 flex flex-wrap gap-x-5 border-t border-white/20 pt-2 text-sm underline underline-offset-4">
+            <Link className="py-2" href="/blog/how-to-prepare-for-a-legal-consultation">What to prepare</Link>
+            <Link className="py-2" href="/fees">Consultation and legal fees</Link>
+            <Link className="py-2" href="/attorneys/chulho-choi">Meet Attorney Chulho Choi</Link>
+          </nav>
+          <div className="mt-6 hidden gap-4 lg:flex">
             <Link
               href="/contact"
               className="bg-gold-400 hover:bg-gold-500 text-navy-900 px-6 py-3 rounded-sm font-bold transition-colors inline-flex items-center justify-center gap-2"
