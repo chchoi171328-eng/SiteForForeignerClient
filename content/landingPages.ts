@@ -221,7 +221,7 @@ export const LANDING_PAGES: LandingPage[] = [
       },
       {
         paragraphs: [
-          "Since 2025, Attorney Choi has served as a legal advisor at the foreign resident counseling center run by the Pyeongtaek International Exchange Foundation (PIEF) — the city's public foundation for its international community. Appointed and reappointed by the foundation, he advises foreign residents on legal matters through the center's consultation program.",
+          "The Pyeongtaek International Exchange Foundation (PIEF) appointed Attorney Choi in 2024, 2025 and 2026 to advise foreign residents at its Pyeongtaek Foreigner Information Center. His latest appointment runs from May 13, 2026 to April 12, 2029. The center arranges its own consultations separately from this law firm.",
         ],
       },
       {
@@ -344,20 +344,19 @@ export const LANDING_PAGES: LandingPage[] = [
     sections: [
       {
         paragraphs: [
-          "If you live in Anseong, your court case doesn't happen in Anseong — it happens in Pyeongtaek. Anseong falls under the jurisdiction of the Pyeongtaek branch court, the building directly across from our office window.",
+          "Our office is in Pyeongtaek, across from the Pyeongtaek branch of the Suwon District Court. Attorney Choi also serves Gongdo-eup and Anseong 1-dong in Anseong under the eighth term of the Ministry of Justice’s Village Lawyer Program. The program arranges consultations separately from our office.",
         ],
         image: {
           src: '/assets/hero-window-court.jpg',
           alt: 'The Pyeongtaek courthouse and Public Prosecution Service office — the court with jurisdiction over Anseong — seen from the SOL & LUNA office window',
           caption:
-            'The court that hears Anseong cases, photographed from our office window. When your case has a hearing, this is the building.',
+            'The Pyeongtaek courthouse as seen from our office.',
         },
       },
       {
         heading: 'What that jurisdiction means for you',
         paragraphs: [
-          'Lawsuits, family cases, and criminal trials for Anseong residents are filed and heard at this branch court, and the prosecutors reviewing an Anseong investigation sit in the building beside it. Practically, the legal center of gravity for Anseong is a 30-minute drive west — and our office in Pyeongtaek faces it.',
-          'Anseong itself has a small municipal court for minor matters, but anything substantial lands here. Choosing a lawyer next to the court that will actually hear your case is the ordinary Korean logic; we simply apply it for English speakers.',
+          'The Pyeongtaek branch serves Anseong, but the court responsible for your case depends on the type of claim and the parties involved. Anseong Municipal Court handles certain matters locally, including small civil claims. If you have received a court notice, check the court name and address on it before traveling.',
         ],
       },
       {

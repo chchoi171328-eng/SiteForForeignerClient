@@ -46,17 +46,12 @@ const AttorneyIntro: React.FC = () => {
                     registration in Civil and Criminal Law.
                 </p>
                 <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                    He also serves as a legal advisor at the foreign resident counseling center of the
-                    Pyeongtaek International Exchange Foundation (PIEF).
+                    He also advises foreign residents at the Pyeongtaek Foreigner Information Center,
+                    operated by the Pyeongtaek International Exchange Foundation (PIEF).
                 </p>
                 <p className="text-gray-600 text-lg leading-relaxed mb-6">
                     {ATTORNEY.englishService}
                 </p>
-                <p className="text-navy-900 font-medium leading-relaxed mb-10">
-                    Every credential on this site is a matter of public record in Korea.
-                    We encourage you to verify them.
-                </p>
-
                 <Link
                     href="/attorneys/chulho-choi"
                     className="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white px-8 py-4 rounded-sm font-bold text-lg transition-colors"

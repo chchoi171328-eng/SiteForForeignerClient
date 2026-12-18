@@ -21,7 +21,7 @@
     scroll-behavior: smooth;
   }
 
-  html:has(dialog.fee-dialog[open]) {
+  html:has(dialog.fee-dialog[open], dialog.credential-dialog[open]) {
     overflow: hidden;
     scrollbar-gutter: stable;
   }

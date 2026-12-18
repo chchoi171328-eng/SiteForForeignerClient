@@ -5,6 +5,7 @@ import { ATTORNEY, CONTACT_INFO } from '@/constants'
 import { Icons } from '@/components/Icons'
 import TrackView from '@/components/TrackView'
 import ConsultationFees from '@/components/ConsultationFees'
+import CredentialGallery from '@/components/CredentialGallery'
 
 const PAGE_URL = 'https://www.lsfp.co.kr/attorneys/chulho-choi'
 
@@ -47,9 +48,48 @@ const jsonLd = {
     },
     knowsAbout: ['Criminal Defense', 'Civil Litigation', 'Real Estate Law', 'Debt Collection', 'Family Law', 'Labor Law'],
     knowsLanguage: ['en', 'ko'],
+    hasCredential: ATTORNEY.kbaSpecialties.map(field => ({
+      '@type': 'EducationalOccupationalCredential',
+      name: field + ' specialist registration',
+      recognizedBy: { '@type': 'Organization', name: 'Korean Bar Association' },
+    })),
     sameAs: [ATTORNEY.koreanProfileUrl],
   },
 }
+
+const TRAINING = [
+  'Construction and real estate law course, Seoul Bar Association (2016)',
+  'Bar Council Korean Lawyers Exchange Programme, England and Wales (2015)',
+  'Construction claims course, Korean Commercial Arbitration Board (2014)',
+  'Fordham–Sungkyunkwan Summer Institute in International Law (2010–2012)',
+]
+
+const APPOINTMENTS = [
+  {
+    office: 'Pyeongtaek Foreigner Information Center',
+    role: 'Legal advisor to the center operated by the Pyeongtaek International Exchange Foundation (PIEF).',
+    dates: 'Appointed in 2024 and 2025. The latest term runs from May 13, 2026 to April 12, 2029.',
+    href: 'https://www.pief.or.kr/eng/page.do?PAGE=sub02_03_p8',
+    source: 'About the center',
+  },
+  {
+    office: 'Village Lawyer Program',
+    role: 'Appointed for the sixth, seventh and eighth terms. The eighth-term assignment covers Gongdo-eup and Anseong 1-dong in Anseong.',
+    dates: 'Eighth term, August 1, 2026 to July 31, 2028.',
+    href: 'https://www.moj.go.kr/bbs/moj/117/613175/artclView.do',
+    source: 'Ministry of Justice assignments (Korean)',
+  },
+  {
+    office: 'Pyeongtaek Police Station',
+    role: 'Provided legal consultations to members of the public at the center for investigation-related inquiries.',
+    dates: 'March 2022 to March 2025',
+  },
+  {
+    office: 'Anseong Office of Education',
+    role: 'Served on the committee that reviews school violence cases.',
+    dates: 'March 2020 to February 2022',
+  },
+]
 
 const RELATED_AREAS = [
   { name: 'Criminal Defense', icon: 'Shield' as const },
@@ -101,7 +141,7 @@ export default function AttorneyProfilePage() {
 
             <div className="mt-6 inline-flex items-center gap-2 bg-navy-50 text-navy-900 px-4 py-2 rounded-full text-sm font-medium">
               <Icons.Shield className="w-4 h-4 text-gold-600" aria-hidden="true" />
-              KBA-Registered Specialist — {ATTORNEY.kbaSpecialties.join(' & ')}
+              Korean Bar Association · {ATTORNEY.kbaSpecialties.join(' & ')} specialist registration (2018)
             </div>
           </div>
         </header>
@@ -127,6 +167,10 @@ export default function AttorneyProfilePage() {
                 </li>
               ))}
             </ul>
+            <h3 className="mt-6 mb-3 font-semibold text-navy-900">Selected training</h3>
+            <ul className="space-y-2 text-sm leading-relaxed text-gray-600">
+              {TRAINING.map(item => <li key={item}>{item}</li>)}
+            </ul>
           </section>
 
           <section>
@@ -141,6 +185,23 @@ export default function AttorneyProfilePage() {
             </ul>
           </section>
         </div>
+
+        <section id="community" aria-labelledby="community-heading" className="mb-12 scroll-mt-28">
+          <h2 id="community-heading" className="text-2xl font-serif font-bold text-navy-900 mb-5">Community service in Pyeongtaek and Anseong</h2>
+          <dl className="divide-y divide-gray-200 border-y border-gray-200">
+            {APPOINTMENTS.map(item => (
+              <div key={item.office} className="grid gap-2 py-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-7">
+                <dt className="font-semibold text-navy-900">{item.office}</dt>
+                <dd className="leading-relaxed text-gray-700">
+                  {item.role}
+                  <div className="mt-1 text-sm leading-relaxed text-gray-600">{item.dates}</div>
+                  {item.href && <a className="inline-block text-sm underline decoration-gray-300 underline-offset-4 hover:text-navy-900" href={item.href} target="_blank" rel="noopener noreferrer">{item.source}</a>}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <CredentialGallery />
+        </section>
 
         {/* Background note (factual, from firm profile) */}
         <section className="mb-12">
@@ -221,10 +282,6 @@ export default function AttorneyProfilePage() {
           .
         </p>
 
-        <p className="text-sm text-gray-500 leading-relaxed border-t border-gray-200 pt-6 mt-8">
-          KBA specialist registrations are public records maintained by the Korean Bar Association.
-          Feel free to verify before you book.
-        </p>
       </div>
     </div>
   )
