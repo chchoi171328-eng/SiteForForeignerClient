@@ -41,6 +41,7 @@ const jsonLd = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.lsfp.co.kr'),
+  verification: { other: { 'msvalidate.01': '3ADBF4CE548DD26E88E0AF764B525068' } },
   icons: { icon: '/favicon.ico' },
   referrer: 'strict-origin',
   title: {
