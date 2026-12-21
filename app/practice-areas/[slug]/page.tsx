@@ -14,7 +14,7 @@ import { CONTACT_INFO } from '@/constants'
 import { Icons } from '@/components/Icons'
 import TrackView from '@/components/TrackView'
 import ConsultationFees from '@/components/ConsultationFees'
-import { getGuidesByField, GUIDE_FIELDS, type GuideField } from '@/content/guides/registry'
+import { getGuidesByField, guidePath, GUIDE_FIELDS, type GuideField } from '@/content/guides/registry'
 import GuideRow from '@/components/guide/GuideRow'
 
 const BASE = 'https://www.lsfp.co.kr'
@@ -72,9 +72,11 @@ export default async function PracticeAreaDetailPage({
 
   const Icon = Icons[area.icon] || Icons.Scale
   const assistance = area.attorneyAssistance ?? DEFAULT_ATTORNEY_ASSISTANCE
-  // Guides share the six core field keys; korean-police-investigation has none.
+  const showPoliceLinks = ['criminal-defense', 'korean-police-investigation'].includes(area.slug)
+  const summonsPath = '/guides/criminal-defense/received-a-police-summons'
+  const linkedAbove = new Set([area.overviewLink?.href, showPoliceLinks ? summonsPath : undefined])
   const areaGuides = (GUIDE_FIELDS as readonly string[]).includes(area.slug)
-    ? getGuidesByField(area.slug as GuideField)
+    ? getGuidesByField(area.slug as GuideField).filter((g) => !linkedAbove.has(guidePath(g)))
     : []
 
   const jsonLd = {
@@ -156,9 +158,9 @@ export default async function PracticeAreaDetailPage({
           </header>
         )}
 
-        {['criminal-defense', 'korean-police-investigation'].includes(area.slug) && (
+        {showPoliceLinks && (
           <nav aria-label="Police questioning guides" className="flex flex-wrap gap-3 -mt-4 mb-8">
-            <Link href="/guides/criminal-defense/received-a-police-summons" className="rounded-md border border-gray-300 px-4 py-3 font-bold text-navy-900 hover:border-gold-500">
+            <Link href={summonsPath} className="rounded-md border border-gray-300 px-4 py-3 font-bold text-navy-900 hover:border-gold-500">
               Received a police summons?
             </Link>
             <Link href="/usfk-sofa-legal-matters-korea" className="rounded-md border border-gray-300 px-4 py-3 font-bold text-navy-900 hover:border-gold-500">
@@ -294,19 +296,6 @@ export default async function PracticeAreaDetailPage({
               ))}
             </ul>
           </section>
-        )}
-
-        {/* usfk-sofa brief PART B-5 — one-line pointer, criminal-defense only */}
-        {area.slug === 'criminal-defense' && (
-          <p className="mb-10 text-gray-700 leading-relaxed">
-            USFK or SOFA status?{' '}
-            <Link
-              href="/usfk-sofa-legal-matters-korea"
-              className="text-gold-600 hover:text-gold-700 font-bold underline underline-offset-2"
-            >
-              See who handles what — and who pays.
-            </Link>
-          </p>
         )}
 
         {/* 7. Consultation CTA */}

@@ -409,13 +409,7 @@ export default function WhatLitigationCosts() {
                 They are the fourth item in section 1 and entirely separate from what the court
                 charges. Our retainer ranges by practice area, how success fees are set, and the
                 consultation fee are published on the{' '}
-                <Link
-                  href="/fees"
-                  className="text-navy-900 underline decoration-gold-400 underline-offset-2 hover:text-gold-600"
-                >
-                  fees page
-                </Link>
-                , and an exact quote follows a review of your case — in writing, before you sign.
+                fees page, and an exact quote follows a review of your case — in writing, before you sign.
               </p>
             ),
           },

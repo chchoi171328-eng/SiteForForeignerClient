@@ -350,10 +350,7 @@ export default function PoliceInterviewRightsAndInterpreters() {
       <p className={P + ' mt-8'}>
         The interview sits inside a longer sequence — what the summons means, how to prepare, and
         what the police and prosecutor decide afterward are covered in{' '}
-        <Link href="/guides/criminal-defense/received-a-police-summons" className={LINK}>
-          Received a Police Summons
-        </Link>
-        , and the settlement lever that shapes many outcomes in{' '}
+        Received a Police Summons, and the settlement lever that shapes many outcomes in{' '}
         <Link href="/guides/criminal-defense/hapui-settlement-in-criminal-cases" className={LINK}>
           Settlement (합의) in Criminal Cases
         </Link>

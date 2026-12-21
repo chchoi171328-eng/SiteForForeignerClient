@@ -168,10 +168,7 @@ export default function EnforcingAJudgment() {
         If you do not know where the debtor banks or what sits in their name, the court-ordered
         disclosure and inquiry tools — sworn asset lists, direct searches of banks and
         registries — are covered in section 4 of{' '}
-        <Link href="/guides/debt-collection/someone-owes-you-money-in-korea" className={LINK}>
-          Someone Owes You Money in Korea
-        </Link>
-        . Running them first usually costs less than enforcing against guesses.
+        Someone Owes You Money in Korea. Running them first usually costs less than enforcing against guesses.
       </p>
 
       <h2 id="claims" className={H2}>

@@ -358,10 +358,7 @@ export default function ChildSupportHowAmountsAreSet() {
       <p className={P + ' mt-8'}>
         This completes the money-and-children side of the divorce cluster — the process itself
         lives in{' '}
-        <Link href="/guides/divorce-family-law/divorce-in-korea-consensual-vs-judicial" className={LINK}>
-          Divorce in Korea: Consensual vs. Judicial
-        </Link>
-        , and the property side in{' '}
+        Divorce in Korea: Consensual vs. Judicial, and the property side in{' '}
         <Link href="/guides/divorce-family-law/property-division-basics" className={LINK}>
           Property Division Basics
         </Link>

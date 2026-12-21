@@ -203,10 +203,7 @@ export default function PaymentOrders() {
         negotiating now, in writing) beats letting a final order attach enforcement power to it.
         If you dispute the debt or the amount — object within the 2 weeks, then prepare for the
         case to arrive as a lawsuit, with the timelines from{' '}
-        <Link href="/guides/civil-litigation/youve-been-served-first-30-days" className={LINK}>
-          You&rsquo;ve Been Served: First 30 Days
-        </Link>
-        . What you should not do is nothing: an unobjected order does not care that you
+        You&rsquo;ve Been Served: First 30 Days. What you should not do is nothing: an unobjected order does not care that you
         &ldquo;never agreed to anything.&rdquo;
       </p>
       <Callout variant="warning" title="The 2 weeks are the whole defense">

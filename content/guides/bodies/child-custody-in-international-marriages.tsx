@@ -367,10 +367,7 @@ export default function ChildCustodyInInternationalMarriages() {
           Child Support: How Amounts Are Set
         </Link>
         , and the process around both lives in{' '}
-        <Link href="/guides/divorce-family-law/divorce-in-korea-consensual-vs-judicial" className={LINK}>
-          Divorce in Korea: Consensual vs. Judicial
-        </Link>
-        .
+        Divorce in Korea: Consensual vs. Judicial.
       </p>
 
       <p className="text-sm text-gray-500 leading-relaxed mt-10">

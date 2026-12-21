@@ -107,12 +107,14 @@ export default async function GuidePage({
           <Body />
         </div>
 
-        <nav aria-label="Related services" className="mt-8 flex flex-wrap gap-x-6 gap-y-3 border-t border-gray-200 pt-5 text-sm font-bold text-navy-900 underline underline-offset-4">
-          <Link href={'/practice-areas/' + guide.field}>{FIELD_LABELS[guide.field]} services</Link>
-          {['received-a-police-summons', 'police-interview-rights-and-interpreters'].includes(guide.slug) && (
-            <Link href="/practice-areas/korean-police-investigation">Help with police questioning</Link>
-          )}
-        </nav>
+        {!guide.practiceLinkedInBody && (
+          <nav aria-label="Related services" className="mt-8 flex flex-wrap gap-x-6 gap-y-3 border-t border-gray-200 pt-5 text-sm font-bold text-navy-900 underline underline-offset-4">
+            <Link href={'/practice-areas/' + guide.field}>{FIELD_LABELS[guide.field]} services</Link>
+            {guide.slug === 'police-interview-rights-and-interpreters' && (
+              <Link href="/practice-areas/korean-police-investigation">Help with police questioning</Link>
+            )}
+          </nav>
+        )}
 
         {/* Consultation CTA */}
         <section className="mt-12 bg-navy-900 text-white p-8 rounded-xl">
@@ -134,7 +136,9 @@ export default async function GuidePage({
               </p>
             </details>
             <nav aria-label="Consultation information" className="flex flex-wrap gap-x-5 underline underline-offset-4">
-              <Link className="py-2" href="/fees">Consultation and legal fees</Link>
+              {guide.slug !== 'what-litigation-costs' && (
+                <Link className="py-2" href="/fees">Consultation and legal fees</Link>
+              )}
               <Link className="py-2" href="/attorneys/chulho-choi">Meet Attorney Chulho Choi</Link>
             </nav>
           </div>

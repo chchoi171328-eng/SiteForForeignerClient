@@ -147,7 +147,6 @@ const NON_CRIMINAL_LINKS = [
     label: 'Which Country’s Court? (international divorce)',
     href: '/guides/divorce-family-law/which-countrys-court-international-divorce',
   },
-  { label: 'Fees', href: '/fees' },
 ]
 
 const WHY_US = [

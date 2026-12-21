@@ -70,10 +70,7 @@ export default function ReadingAKoreanLeaseBeforeSigning() {
         This guide walks the reading order that works: register first, contract second, special
         clauses word by word, then the landlord&rsquo;s finances and the agent&rsquo;s paperwork.
         It pairs with{' '}
-        <Link href="/guides/real-estate-lease-disputes/jeonse-explained" className={LINK}>
-          Jeonse, Explained
-        </Link>
-        , which covers why the deposit needs this care in the first place.
+        Jeonse, Explained, which covers why the deposit needs this care in the first place.
       </p>
 
       <GuideToc

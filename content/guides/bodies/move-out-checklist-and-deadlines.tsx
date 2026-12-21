@@ -133,9 +133,7 @@ export default function MoveOutChecklistAndDeadlines() {
         This is also the moment to read the landlord&rsquo;s financial weather. Slow replies,
         &ldquo;after the next tenant&rdquo; talk, a register newly heavy with loans — any of
         these means starting the{' '}
-        <Link href="/guides/real-estate-lease-disputes/lease-registration-order" className={LINK}>
-          registration-order
-        </Link>{' '}
+        registration-order{' '}
         paperwork early, while your move-out date is still flexible.
       </p>
 
@@ -151,10 +149,7 @@ export default function MoveOutChecklistAndDeadlines() {
         must be made, with its 5% cap on increases. Decide deliberately which letter you are
         sending, because the two are opposites and both expire on the same day. The renewal
         mechanics live in{' '}
-        <Link href="/guides/real-estate-lease-disputes/jeonse-explained" className={LINK}>
-          Jeonse, Explained
-        </Link>
-        .
+        Jeonse, Explained.
       </p>
 
       <h2 id="final-weeks" className={H2}>
@@ -377,10 +372,7 @@ export default function MoveOutChecklistAndDeadlines() {
                 cannot pay on the day, do not leave empty-handed and hopeful: that is precisely
                 the situation the registration order exists for, and the escalation ladder from
                 demand letter to lawsuit is mapped in{' '}
-                <Link href="/guides/real-estate-lease-disputes/getting-your-housing-deposit-back" className={LINK}>
-                  Getting Your Housing Deposit Back
-                </Link>
-                .
+                Getting Your Housing Deposit Back.
               </p>
             ),
           },

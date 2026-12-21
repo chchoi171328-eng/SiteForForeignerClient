@@ -365,10 +365,7 @@ export default function SummaryOrdersAndFormalTrial() {
       <p className={P + ' mt-8'}>
         The summary order is one exit from the sequence that starts long before it — the
         investigation and its decision points are covered in{' '}
-        <Link href="/guides/criminal-defense/received-a-police-summons" className={LINK}>
-          Received a Police Summons
-        </Link>
-        .
+        Received a Police Summons.
       </p>
 
       <p className="text-sm text-gray-500 leading-relaxed mt-10">

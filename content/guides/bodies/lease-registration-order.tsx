@@ -131,9 +131,7 @@ export default function LeaseRegistrationOrder() {
         renewal was properly headed off — otherwise it renewed itself, and a renewed lease is not
         an ended one. The notice mechanics (your 2-month window, the 3-month rule after implied
         renewal) are covered in{' '}
-        <Link href="/guides/real-estate-lease-disputes/getting-your-housing-deposit-back" className={LINK}>
-          Getting Your Housing Deposit Back
-        </Link>{' '}
+        Getting Your Housing Deposit Back{' '}
         — confirm the lease is genuinely over, with provable notice, before you file.
       </p>
 
