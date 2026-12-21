@@ -27,6 +27,7 @@ export const RETAINER_RANGES: RetainerRange[] = [
   },
   {
     area: 'Civil disputes',
+    href: '/practice-areas/civil-litigation',
     range: 'From ₩3 million',
     dependsOn: 'claim amount and difficulty of proof in loan and contract disputes',
   },

@@ -29,7 +29,7 @@ const BEST_TIMES = ['No Preference', 'Morning', 'Afternoon', '5 PM – 7 PM'] as
 const DESCRIPTION_PROMPTS = [
     'What happened and what problem you are facing',
     'What has happened so far, such as police contact, court papers, a demand for payment, or a dispute with another person or company',
-    'Any important or urgent date you know about',
+    'Any important dates, such as a hearing date or a deadline shown on a notice you received',
     'What you would like help with',
     'Names of other people or companies involved, only if you are comfortable providing them at this stage',
 ] as const;
@@ -397,7 +397,8 @@ const ContactSection = ({ standalone = false }: { standalone?: boolean }) => {
                                 Brief Description of Your Matter <span className="text-red-500" aria-label="required">*</span>
                             </label>
                             <p id="contact-message-hint" className="text-sm text-gray-500 mb-2">
-                                Please tell us in your own words what happened and what you would like help with.
+                                Briefly describe what happened and how we can help. If you’re outside Korea,
+                                you can also include your time zone and preferred consultation times.
                             </p>
                             <textarea
                                 id="contact-message"
