@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 import Link from 'next/link'
 import Image from 'next/image'
 import TrackView from '@/components/TrackView'
@@ -21,7 +22,7 @@ const META_DESCRIPTION =
 export const metadata: Metadata = {
   title: { absolute: META_TITLE },
   description: META_DESCRIPTION,
-  openGraph: { title: META_TITLE, description: META_DESCRIPTION, url: PAGE_URL },
+  openGraph: { siteName: FIRM.name, title: META_TITLE, description: META_DESCRIPTION, url: PAGE_URL },
   twitter: { card: 'summary', title: META_TITLE, description: META_DESCRIPTION },
   alternates: { canonical: PAGE_URL },
 }

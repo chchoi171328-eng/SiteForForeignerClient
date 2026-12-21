@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { FIRM, FIRM_PUBLISHER } from '@/lib/firm'
 import Link from 'next/link'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
@@ -34,6 +35,7 @@ export async function generateMetadata({
     description: post.description,
     alternates: { canonical: url },
     openGraph: {
+      siteName: FIRM.name,
       type: 'article',
       title: `${post.title} | SOL & LUNA Law Firm`,
       description: post.description,
@@ -72,9 +74,9 @@ export default async function BlogPostPage({
     url,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt ?? post.publishedAt,
-    author: { '@type': 'Organization', name: post.author },
+    author: post.author === FIRM.name ? FIRM_PUBLISHER : { '@type': 'Organization', name: post.author },
     ...(post.reviewedBy ? { reviewedBy: { '@type': 'Person', name: post.reviewedBy } } : {}),
-    publisher: { '@type': 'Organization', name: 'SOL & LUNA Law Firm', url: BASE },
+    publisher: FIRM_PUBLISHER,
     mainEntityOfPage: url,
     ...(post.featuredImage ? { image: post.featuredImage.src } : {}),
   }

@@ -1,5 +1,6 @@
 import PracticeAreaCards from '@/components/PracticeAreaCards'
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 
 const title = 'Legal Services for Foreigners in Korea'
 const description =
@@ -8,7 +9,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  openGraph: { title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/practice-areas' },
+  openGraph: { siteName: FIRM.name, title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/practice-areas' },
   twitter: { card: 'summary', title: title + ' | SOL & LUNA Law Firm', description },
   alternates: {
     canonical: 'https://www.lsfp.co.kr/practice-areas',

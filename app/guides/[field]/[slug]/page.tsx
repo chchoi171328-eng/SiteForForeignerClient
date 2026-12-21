@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { FIRM, FIRM_PUBLISHER } from '@/lib/firm'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import {
@@ -35,7 +36,7 @@ export async function generateMetadata({
     title,
     ...(!canIndexGuide(guide) ? { robots: { index: false, follow: true } } : {}),
     description: guide.metaDescription,
-    openGraph: { type: 'article', images: [guide.thumbnail], title: `${title} | SOL & LUNA Law Firm`, description: guide.metaDescription, url },
+    openGraph: { siteName: FIRM.name, type: 'article', images: [guide.thumbnail], title: `${title} | SOL & LUNA Law Firm`, description: guide.metaDescription, url },
     twitter: { card: 'summary_large_image', images: [guide.thumbnail], title: `${title} | SOL & LUNA Law Firm`, description: guide.metaDescription },
     alternates: { canonical: url },
   }
@@ -64,8 +65,8 @@ export default async function GuidePage({
     inLanguage: 'en',
     image: new URL(guide.thumbnail, BASE).href,
     mainEntityOfPage: new URL(guidePath(guide), BASE).href,
-    author: { '@type': 'Organization', name: 'SOL & LUNA Law Firm' },
-    publisher: { '@type': 'Organization', name: 'SOL & LUNA Law Firm', url: BASE },
+    author: FIRM_PUBLISHER,
+    publisher: FIRM_PUBLISHER,
     breadcrumb: {
       '@type': 'BreadcrumbList',
       itemListElement: [

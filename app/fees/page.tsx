@@ -1,5 +1,6 @@
 import React from 'react'
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 import Link from 'next/link'
 import { ADVISORY_FEE, FLAT_FEES, RETAINER_RANGES } from '@/content/fees'
 import { CONSULTATION, CONTACT_INFO } from '@/constants'
@@ -16,7 +17,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  openGraph: { title: title + ' | SOL & LUNA Law Firm', description, url: PAGE_URL },
+  openGraph: { siteName: FIRM.name, title: title + ' | SOL & LUNA Law Firm', description, url: PAGE_URL },
   twitter: { card: 'summary', title: title + ' | SOL & LUNA Law Firm', description },
   alternates: {
     canonical: PAGE_URL,

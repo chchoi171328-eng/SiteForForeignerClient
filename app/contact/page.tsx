@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import ContactSection from '@/components/ContactSection'
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 
 const title = 'Request a Legal Consultation in English'
 const description =
@@ -9,7 +10,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  openGraph: { title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/contact' },
+  openGraph: { siteName: FIRM.name, title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/contact' },
   twitter: { card: 'summary', title: title + ' | SOL & LUNA Law Firm', description },
   alternates: {
     canonical: 'https://www.lsfp.co.kr/contact',

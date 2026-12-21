@@ -3,6 +3,7 @@ import Link from 'next/link'
 import LocationSection from '@/components/LocationSection'
 import { SERVICE_AREAS } from '@/content/serviceAreas'
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 
 const title = 'Pyeongtaek Law Office: Map and Directions'
 const description =
@@ -11,7 +12,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  openGraph: { title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/location' },
+  openGraph: { siteName: FIRM.name, title: title + ' | SOL & LUNA Law Firm', description, url: 'https://www.lsfp.co.kr/location' },
   twitter: { card: 'summary', title: title + ' | SOL & LUNA Law Firm', description },
   alternates: {
     canonical: 'https://www.lsfp.co.kr/location',

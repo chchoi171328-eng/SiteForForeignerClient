@@ -1,5 +1,6 @@
 import sitemap from './sitemap'
-import { CONTACT_INFO } from '@/constants'
+import { ATTORNEY, CONTACT_INFO } from '@/constants'
+import { FIRM } from '@/lib/firm'
 import type { Metadata } from 'next'
 import ConsultationShortcut from '../components/ConsultationShortcut'
 import { Cinzel, Lato } from 'next/font/google'
@@ -16,11 +17,10 @@ const lato = Lato({ subsets: ['latin'], weight: ['300', '400', '700'], variable:
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'LegalService',
-  name: 'SOL & LUNA Law Firm',
+  ...FIRM,
+  legalName: ATTORNEY.firmKr,
+  alternateName: [ATTORNEY.firmKr, 'Law Firm Myeong', 'SOL & LUNA'],
   image: 'https://www.lsfp.co.kr/assets/logo.png',
-  '@id': 'https://www.lsfp.co.kr',
-  url: 'https://www.lsfp.co.kr',
-  alternateName: '법무법인 명',
   sameAs: [CONTACT_INFO.KOREAN_SITE],
   telephone: '+82-31-658-6100',
   email: CONTACT_INFO.EMAIL,
@@ -40,27 +40,27 @@ const jsonLd = {
 }
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.lsfp.co.kr'),
+  metadataBase: new URL(FIRM.url),
   verification: { other: { 'msvalidate.01': '3ADBF4CE548DD26E88E0AF764B525068' } },
   icons: { icon: '/favicon.ico' },
   referrer: 'strict-origin',
   title: {
-    default: 'English-Speaking Lawyer in Korea | SOL & LUNA Law Firm',
-    template: '%s | SOL & LUNA Law Firm',
+    default: `English-Speaking Lawyer in Korea | ${FIRM.name}`,
+    template: `%s | ${FIRM.name}`,
   },
   description: 'Speak directly with a Korean lawyer in English about police questioning, housing deposits, unpaid wages or family matters. Meet in Pyeongtaek, by video or by phone.',
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://www.lsfp.co.kr',
-    siteName: 'SOL & LUNA Law Firm',
-    title: 'English-Speaking Lawyer in Korea | SOL & LUNA Law Firm',
+    url: FIRM.url,
+    siteName: FIRM.name,
+    title: `English-Speaking Lawyer in Korea | ${FIRM.name}`,
     description: 'Speak directly with a Korean lawyer in English about police questioning, housing deposits, unpaid wages or family matters. Meet in Pyeongtaek, by video or by phone.',
     images: [{ url: '/assets/logo.png', width: 512, height: 512, alt: 'SOL & LUNA Law Firm Logo' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'English-Speaking Lawyer in Korea | SOL & LUNA Law Firm',
+    title: `English-Speaking Lawyer in Korea | ${FIRM.name}`,
     description: 'Speak directly with a Korean lawyer in English about police questioning, housing deposits, unpaid wages or family matters. Meet in Pyeongtaek, by video or by phone.',
     images: ['/assets/logo.png'],
   },

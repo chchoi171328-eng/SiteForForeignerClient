@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 import Link from 'next/link'
 import { getSortedPosts, readingTimeMinutes } from '@/content/blog'
 import { Icons } from '@/components/Icons'
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   title: 'Blog',
   description: 'Legal insights and practical guides on Korean law for foreign residents — from SOL & LUNA Law Firm in Pyeongtaek.',
   openGraph: {
+    siteName: FIRM.name,
     title: 'Blog | SOL & LUNA Law Firm',
     description: 'Legal insights and practical guides on Korean law for foreign residents.',
     url: 'https://www.lsfp.co.kr/blog',

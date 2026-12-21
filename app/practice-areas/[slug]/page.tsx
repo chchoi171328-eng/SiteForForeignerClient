@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 import Link from 'next/link'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
@@ -37,7 +38,7 @@ export async function generateMetadata({
   return {
     title,
     description: area.metaDescription,
-    openGraph: { title: `${title} | SOL & LUNA Law Firm`, description: area.metaDescription, url },
+    openGraph: { siteName: FIRM.name, title: `${title} | SOL & LUNA Law Firm`, description: area.metaDescription, url },
     twitter: { card: 'summary', title: `${title} | SOL & LUNA Law Firm`, description: area.metaDescription },
     alternates: { canonical: url },
   }

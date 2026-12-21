@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 import { LISTED_GUIDES, toGuideMeta } from '@/content/guides/registry'
 import GuidesList from '@/components/guide/GuidesList'
 
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   description:
     'Practical guides to Korean law for foreign residents — deposits, police procedure, divorce, wages, and more. Written to be useful whether or not you ever contact us.',
   openGraph: {
+    siteName: FIRM.name,
     title: 'Legal Guides | SOL & LUNA Law Firm',
     description:
       'Practical guides to Korean law for foreign residents — deposits, police procedure, divorce, wages, and more.',

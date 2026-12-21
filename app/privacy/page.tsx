@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 import LegalDocumentPage from '@/components/LegalDocument'
 import { getLegalDocument } from '@/content/legal'
 
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   title: doc.title,
   description: doc.metaDescription,
   alternates: { canonical: url },
-  openGraph: { title: `${doc.title} | SOL & LUNA Law Firm`, description: doc.metaDescription, url },
+  openGraph: { siteName: FIRM.name, title: `${doc.title} | SOL & LUNA Law Firm`, description: doc.metaDescription, url },
 }
 
 export default function Page() {

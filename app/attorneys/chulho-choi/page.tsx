@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { FIRM } from '@/lib/firm'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ATTORNEY, CONTACT_INFO } from '@/constants'
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description:
     'Chulho Choi (최철호), Representative Attorney at SOL & LUNA Law Firm in Pyeongtaek. KBA-registered specialist in Civil and Criminal Law, with in-house counsel experience at GS and Lotte E&C. Consultations conducted in English.',
   openGraph: {
+    siteName: FIRM.name,
     title: 'Chulho Choi | English-Speaking Korean Attorney in Pyeongtaek',
     description:
       'Representative Attorney at SOL & LUNA Law Firm. KBA-registered specialist in Civil and Criminal Law. English consultations available.',
@@ -41,11 +43,7 @@ const jsonLd = {
     alternateName: ATTORNEY.nameKr,
     jobTitle: ATTORNEY.titleEn,
     image: 'https://www.lsfp.co.kr/assets/attorney-choi-profile.jpg',
-    worksFor: {
-      '@type': 'LegalService',
-      name: ATTORNEY.firmEn,
-      url: 'https://www.lsfp.co.kr',
-    },
+    worksFor: { '@type': 'LegalService', ...FIRM },
     knowsAbout: ['Criminal Defense', 'Civil Litigation', 'Real Estate Law', 'Debt Collection', 'Family Law', 'Labor Law'],
     knowsLanguage: ['en', 'ko'],
     hasCredential: ATTORNEY.kbaSpecialties.map(field => ({
